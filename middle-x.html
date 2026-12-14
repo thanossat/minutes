@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Middle + Χ · Paper trading</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #0f172a; color: #e2e8f0; min-height: 100vh; line-height: 1.45; }
+  a { color: #38bdf8; }
+  .header { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); padding: 18px 24px; border-bottom: 2px solid #334155; }
+  .header h1 { font-size: 24px; color: #38bdf8; }
+  .header p { color: #94a3b8; font-size: 13px; margin-top: 4px; }
+  .container { padding: 20px 24px 48px; max-width: 1100px; margin: 0 auto; }
+  .totals { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .stat { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 14px 16px; }
+  .stat h3 { font-size: 11px; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; }
+  .stat .v { font-size: 26px; font-weight: 700; margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .stat .s { font-size: 12px; color: #64748b; margin-top: 2px; }
+  details.help, details.others { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 12px 16px; margin-bottom: 20px; }
+  details summary { cursor: pointer; color: #cbd5e1; font-weight: 600; }
+  details[open] summary { margin-bottom: 10px; }
+  .help p, .help li { font-size: 14px; color: #cbd5e1; margin: 6px 0; }
+  .help ul { padding-left: 20px; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 16px 18px; margin-bottom: 16px; }
+  .card.OK { border-left: 5px solid #4ade80; }
+  .card.RISKY { border-left: 5px solid #fbbf24; }
+  .card.NO_STATS { border-left: 5px solid #64748b; }
+  .card.REJECT { border-left: 5px solid #f87171; opacity: .85; }
+  .top { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+  .match { font-size: 18px; font-weight: 700; }
+  .meta { font-size: 13px; color: #94a3b8; }
+  .badge { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+  .badge.OK { background: #14532d; color: #86efac; }
+  .badge.RISKY { background: #713f12; color: #fde68a; }
+  .badge.NO_STATS { background: #334155; color: #cbd5e1; }
+  .badge.REJECT { background: #7f1d1d; color: #fecaca; }
+  .reasons { font-size: 13px; color: #fca5a5; margin-top: 6px; }
+  .card.RISKY .reasons { color: #fde68a; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; }
+  @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } .container { padding: 14px; } }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #94a3b8; font-weight: 600; font-size: 12px; padding: 4px 6px; border-bottom: 1px solid #334155; }
+  td { padding: 5px 6px; border-bottom: 1px solid #263348; }
+  td.num, th.num { text-align: right; }
+  .pos { color: #4ade80; } .neg { color: #f87171; } .zero { color: #cbd5e1; }
+  .section-title { font-size: 12px; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+  .form { font-size: 13px; color: #cbd5e1; }
+  .form .row { margin: 3px 0; }
+  .chips span { display: inline-block; min-width: 24px; text-align: center; border-radius: 6px; padding: 1px 5px; margin: 1px; font-size: 12px; background: #334155; }
+  .chips span.over { background: #7f1d1d; color: #fecaca; }
+  .foot { font-size: 12px; color: #94a3b8; margin-top: 10px; }
+  .alt { font-size: 13px; color: #94a3b8; margin-top: 10px; border-top: 1px dashed #334155; padding-top: 8px; }
+  .warn { background: #1e293b; border: 1px solid #713f12; color: #fde68a; border-radius: 12px; padding: 12px 16px; font-size: 13px; margin-top: 24px; }
+  .empty { color: #94a3b8; padding: 24px; text-align: center; background: #1e293b; border-radius: 12px; }
+  .others table td { font-size: 13px; }
+  .filter { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .filter button { background: #1e293b; color: #cbd5e1; border: 1px solid #334155; border-radius: 8px; padding: 6px 12px; font-size: 13px; cursor: pointer; font-family: inherit; }
+  .filter button.on { border-color: #38bdf8; color: #38bdf8; }
+
+  .views { display: flex; gap: 8px; margin-bottom: 18px; }
+  .views button { flex: 1; background: #1e293b; color: #94a3b8; border: 1px solid #334155; border-radius: 10px; padding: 10px; font-size: 15px; font-weight: 600; cursor: pointer; font-family: inherit; }
+  .views button.on { background: #0c4a6e; color: #7dd3fc; border-color: #38bdf8; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .tab { background: #1e293b; color: #94a3b8; border: 1px solid #334155; border-radius: 8px; padding: 7px 14px; font-size: 14px; cursor: pointer; font-family: inherit; }
+  .tab.active { background: #0c4a6e; color: #7dd3fc; border-color: #38bdf8; }
+  .days { display: flex; flex-direction: column; gap: 10px; margin: 8px 0 24px; }
+  .day { background: #1e293b; border: 1px solid #334155; border-radius: 12px; overflow: hidden; }
+  .day-head { display: flex; align-items: center; gap: 12px; padding: 13px 16px; cursor: pointer; user-select: none; }
+  .day-head:hover { background: #24324a; }
+  .chevron { color: #64748b; font-size: 13px; transition: transform .15s; width: 14px; }
+  .day.open .chevron { transform: rotate(90deg); color: #38bdf8; }
+  .day-date { font-size: 15px; font-weight: 600; }
+  .day-dow { color: #64748b; font-weight: 400; font-size: 13px; margin-left: 6px; }
+  .day-spacer { flex: 1; }
+  .day-sum { font-size: 14px; font-variant-numeric: tabular-nums; display: flex; gap: 10px; align-items: center; }
+  .day-sum .w { color: #4ade80; font-weight: 700; } .day-sum .l { color: #f87171; font-weight: 700; } .day-sum .p { color: #64748b; }
+  .day-body { display: none; border-top: 1px solid #334155; overflow-x: auto; }
+  .day.open .day-body { display: block; }
+  .day-body table td, .day-body table th { padding: 8px 10px; white-space: nowrap; }
+  .day-foot { padding: 10px 16px; border-top: 1px solid #334155; background: #172032; font-size: 13px; color: #94a3b8; text-align: right; }
+  .sc { display: inline-block; border-radius: 6px; padding: 2px 8px; font-weight: 700; font-size: 12px; }
+  .sc.sweet, .sc.draw { background: #0f2a1e; color: #4ade80; } .sc.high { background: #2e1414; color: #f87171; }
+  .sc.zero, .sc.void { background: #0f172a; color: #cbd5e1; } .sc.pending { background: #0f172a; color: #64748b; }
+  .mini { font-size: 11px; padding: 1px 6px; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Middle + Χ</h1>
+  <p>Over 0.5 + Under N.5 + Χ · μόνο ανάλυση και paper trading · <span id="stamp">φόρτωση…</span></p>
+</div>
+<div class="container">
+  <div class="views"><button id="v-today" class="on">Σημερινή σάρωση</button><button id="v-res">Αποτελέσματα</button></div>
+  <div id="resView" style="display:none">
+    <div class="filter" id="rfilter"></div>
+    <div class="totals" id="rtotals"></div>
+    <div class="tabs" id="year-tabs"></div>
+    <div class="tabs" id="month-tabs"></div>
+    <div class="days" id="days"></div>
+    <p class="foot">Αποτέλεσμα = τελικό σκορ κανονικής διάρκειας (Sportradar). Ποσά με τις τελευταίες αποδόσεις πριν τη σέντρα, σε σύνολο <span id="rstake"></span> ανά αγώνα. Μόνο paper trading.</p>
+  </div>
+  <div id="todayView">
+  <div class="totals" id="totals"></div>
+
+  <details class="help">
+    <summary>Πώς διαβάζεται η σελίδα</summary>
+    <p>Για κάθε αγώνα μοιράζουμε <b id="tstake">8 €</b> σε τρία σκέλη:</p>
+    <ul>
+      <li><b>Under N.5</b> (το μεγάλο ποσό): κερδίζει όταν τα γκολ είναι λιγότερα από N.5.</li>
+      <li><b>Over 0.5</b>: κερδίζει όταν μπει έστω ένα γκολ. Μαζί με το Under δίνει το μικρό κέρδος του «sweet spot».</li>
+      <li><b>Χ (ισοπαλία)</b>, 0.20 €: καλύπτει το 0-0 και δίνει μπόνους σε 1-1, 2-2.</li>
+    </ul>
+    <p><b>Σενάρια:</b> <b>0-0</b> περίπου μηδέν · <b>sweet</b>: 1 έως N γκολ χωρίς ισοπαλία, μικρό κέρδος · <b>ισοπαλία</b>: sweet + μπόνους Χ · <b>high</b>: N+1 γκολ ή περισσότερα, η μεγάλη ζημιά.</p>
+    <p><b>p_high</b>: η πιθανότητα της ζημιάς, όπως τη βγάζουν οι αποδόσεις. Δεχόμαστε έως 12%.</p>
+    <p><b>Σημαίες:</b> <span class="badge OK">OK</span> περνά όλα τα φίλτρα · <span class="badge RISKY">RISKY</span> μία υπέρβαση ή insight για πολλά γκολ · <span class="badge NO_STATS">NO_STATS</span> δεν βρέθηκαν στατιστικά · <span class="badge REJECT">REJECT</span> ομάδα με μ.ό. ≥ 3 γκολ, Over 2.5 ≥ 70% ή ≥ 2 υπερβάσεις της γραμμής.</p>
+    <p><b>Υπερβάσεις:</b> σε πόσους από τους πρόσφατους αγώνες (5 + 5 + H2H) τα γκολ ξεπέρασαν τη γραμμή Under. Στη φόρμα, τα κόκκινα κουτάκια είναι αγώνες πάνω από τη γραμμή.</p>
+  </details>
+
+  <div class="filter" id="filter"></div>
+  <div id="cards"></div>
+
+  <details class="others">
+    <summary id="othersTitle">Αγώνες που δεν πέρασαν το φίλτρο αποδόσεων</summary>
+    <div id="others"></div>
+  </details>
+
+  </div>
+  <div class="warn">
+    Με αποδόσεις του ίδιου πρακτορείου, κάθε σχήμα έχει αναμενόμενη απόδοση περίπου −5% (το περιθώριο).
+    Μία αποτυχία (περίπου −7 € στα 8 €) σβήνει δεκάδες επιτυχίες των +0.10 έως +0.30 €.
+    Η κρίση γίνεται μόνο μετά από 30–50 καταγραφές paper trading. Καμία τοποθέτηση στοιχήματος.
+  </div>
+</div>
+
+<script>
+const STATUS_GR = {
+  no_profitable_line: "καμία γραμμή Under ≥ 3.5 με κέρδος",
+  p_high_too_high: "p_high πάνω από το όριο",
+  started_live_or_suspended: "ξεκίνησε ή σε αναστολή",
+  missing_or_ambiguous_goal_ladder: "χωρίς σκάλα γκολ",
+  no_1x2: "χωρίς 1Χ2",
+  no_over_0_5: "χωρίς Over 0.5",
+  event_identity_mismatch: "ασυμφωνία στοιχείων αγώνα"
+};
+const FLAG_GR = { OK: "OK", RISKY: "RISKY", NO_STATS: "NO_STATS", REJECT: "REJECT" };
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const money = v => v == null ? "—" : `<span class="${v > 0.004 ? "pos" : v < -0.004 ? "neg" : "zero"}">${v > 0 ? "+" : ""}${v.toFixed(2)} €</span>`;
+const pct = v => v == null ? "—" : (v * 100).toFixed(1) + "%";
+let DATA = null, FILTER = "ALL";
+
+function chips(totals, line) {
+  return `<span class="chips">${(totals || []).map(t => `<span class="${t > line ? "over" : ""}">${t}</span>`).join("")}</span>`;
+}
+
+function card(c) {
+  const ch = c.chosen, s = c.stats, alt = c.alternative;
+  const hf = s.home_form, af = s.away_form;
+  const formHtml = (hf && af) ? `
+    <div class="row">${esc(c.home_name || "Γηπεδούχος")}: ${chips(hf.totals, ch.line)} · μ.ό. ${hf.avg.toFixed(1)} · O2.5 ${Math.round(hf.over25_rate*100)}%${hf.scope === "all" ? " · (όλες οι διοργανώσεις)" : ""}</div>
+    <div class="row">${esc(c.away_name || "Φιλοξενούμενη")}: ${chips(af.totals, ch.line)} · μ.ό. ${af.avg.toFixed(1)} · O2.5 ${Math.round(af.over25_rate*100)}%${af.scope === "all" ? " · (όλες οι διοργανώσεις)" : ""}</div>
+    <div class="row">H2H: ${s.h2h && s.h2h.length ? chips(s.h2h, ch.line) : "—"}</div>
+    <div class="row">Υπερβάσεις της γραμμής ${ch.line}: <b>${s.exceed}</b></div>`
+    : `<div class="row">Δεν βρέθηκαν στατιστικά φόρμας.</div>`;
+  const ins = (s.insight_flags || []).length ? `<div class="foot">Insights Stoiximan: ${s.insight_flags.map(esc).join(" · ")}</div>` : "";
+  const altHtml = alt ? `<div class="alt">Εναλλακτική: Under ${alt.line} @${alt.under_odds} · ποσά ${alt.stake_over.toFixed(2)} / ${alt.stake_under.toFixed(2)} / ${alt.stake_x.toFixed(2)} · sweet ${money(alt.sweet)} · high ${money(alt.high)} · p_high ${pct(alt.p_high)}${alt.passes ? "" : " (δεν περνά)"}${alt.p_high > DATA.config.MAX_P_HIGH ? " (p_high πάνω από το όριο)" : ""}</div>` : "";
+  return `<div class="card ${c.flag}">
+    <div class="top">
+      <div><div class="match">${esc(c.match)}</div><div class="meta">${esc(c.kickoff)} · ${esc(c.league)} · κύρια γραμμή ${c.main_line}</div></div>
+      <span class="badge ${c.flag}">${FLAG_GR[c.flag]}</span>
+    </div>
+    ${s.reasons && s.reasons.length ? `<div class="reasons">${s.reasons.map(esc).join(" · ")}</div>` : ""}
+    <div class="grid2">
+      <div>
+        <div class="section-title">Σκέλη</div>
+        <table>
+          <tr><th>Σκέλος</th><th class="num">Απόδοση</th><th class="num">Ποσό</th></tr>
+          <tr><td>Over 0.5</td><td class="num">${c.over05}</td><td class="num">${ch.stake_over.toFixed(2)} €</td></tr>
+          <tr><td>Under ${ch.line}</td><td class="num">${ch.under_odds}</td><td class="num">${ch.stake_under.toFixed(2)} €</td></tr>
+          <tr><td>Χ</td><td class="num">${c.x}</td><td class="num">${ch.stake_x.toFixed(2)} €</td></tr>
+        </table>
+      </div>
+      <div>
+        <div class="section-title">Σενάρια (καθαρό)</div>
+        <table>
+          <tr><td>0-0</td><td class="num">${money(ch.zero)}</td></tr>
+          <tr><td>1–${Math.floor(ch.line)} γκολ (sweet)</td><td class="num">${money(ch.sweet)}</td></tr>
+          <tr><td>Ισοπαλία 1-1, 2-2…</td><td class="num">${money(ch.draw)}</td></tr>
+          <tr><td>${Math.ceil(ch.line)}+ γκολ (high)</td><td class="num">${money(ch.high)}</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="form"><div class="section-title">Φόρμα (σύνολο γκολ ανά αγώνα)</div>${formHtml}</div>
+      <div class="form"><div class="section-title">Κίνδυνος</div>
+        <div class="row">p_high (αγορά): <b>${pct(ch.p_high)}</b></div>
+        <div class="row">EV στατιστικών: ${c.ev_stats == null ? "—" : money(c.ev_stats)}</div>
+        <div class="row">EV αγοράς: ${c.ev_market == null ? "—" : money(c.ev_market)}</div>
+        <div class="row"><a href="${esc(c.url)}" target="_blank" rel="noopener">Ο αγώνας στη Stoiximan</a></div>
+      </div>
+    </div>
+    ${ins}${altHtml}
+  </div>`;
+}
+
+function render() {
+  const d = DATA, m = d.meta;
+  document.getElementById("stamp").textContent = `σάρωση ${m.date} στις ${m.time} · αποδόσεις εκείνης της ώρας`;
+  document.getElementById("tstake").textContent = d.config.TOTAL_STAKE.toFixed(2) + " €";
+  const f = k => d.candidates.filter(c => c.flag === k).length;
+  document.getElementById("totals").innerHTML = [
+    ["Αγώνες σαρώθηκαν", m.scanned, ""],
+    ["Πέρασαν τις αποδόσεις", d.candidates.length, "p_high ≤ " + (d.config.MAX_P_HIGH*100) + "%"],
+    ["OK", f("OK"), "χωρίς σημαία"],
+    ["RISKY", f("RISKY"), ""],
+    ["NO_STATS", f("NO_STATS"), ""],
+    ["REJECT", f("REJECT"), "από τα στατιστικά"],
+  ].map(([h, v, s]) => `<div class="stat"><h3>${h}</h3><div class="v">${v}</div><div class="s">${s}</div></div>`).join("");
+  const flags = ["ALL", "OK", "RISKY", "NO_STATS", "REJECT"];
+  document.getElementById("filter").innerHTML = flags.map(k =>
+    `<button class="${FILTER === k ? "on" : ""}" data-k="${k}">${k === "ALL" ? "Όλοι" : k}</button>`).join("");
+  document.querySelectorAll("#filter button").forEach(b => b.onclick = () => { FILTER = b.dataset.k; render(); });
+  const list = d.candidates.filter(c => FILTER === "ALL" || c.flag === FILTER);
+  document.getElementById("cards").innerHTML = list.length ? list.map(card).join("")
+    : `<div class="empty">Κανένας αγώνας σε αυτή την κατηγορία σήμερα.</div>`;
+  const others = d.others;
+  document.getElementById("othersTitle").textContent = `Αγώνες που δεν πέρασαν το φίλτρο αποδόσεων (${others.length})`;
+  document.getElementById("others").innerHTML = `<table><tr><th>Ώρα</th><th>Αγώνας</th><th>Λόγος</th><th class="num">Γραμμή</th><th class="num">p_high</th></tr>${
+    others.map(o => `<tr><td>${esc(o.kickoff)}</td><td>${esc(o.match)}<div class="meta">${esc(o.league)}</div></td><td>${esc(STATUS_GR[o.status] || o.status)}</td><td class="num">${o.line ?? "—"}</td><td class="num">${o.p_high == null ? "—" : pct(o.p_high)}</td></tr>`).join("")}</table>`;
+}
+
+fetch("middle-x-data.json?t=" + Date.now()).then(r => r.json()).then(d => { DATA = d; render(); })
+  .catch(e => { document.getElementById("stamp").textContent = "δεν φορτώθηκαν δεδομένα"; });
+
+// ------------------------------------------------------------ results
+const MONTH_NAMES = ["Ιανουάριος","Φεβρουάριος","Μάρτιος","Απρίλιος","Μάιος","Ιούνιος","Ιούλιος","Αύγουστος","Σεπτέμβριος","Οκτώβριος","Νοέμβριος","Δεκέμβριος"];
+const DOW = ["Κυρ","Δευ","Τρί","Τετ","Πέμ","Παρ","Σάβ"];
+const SCEN_GR = { sweet: "sweet", draw: "ισοπαλία", zero: "0-0", high: "high", void: "άκυρο", pending: "εκκρεμεί" };
+let RES = null, RFLAG = "OK", selYear = null, selMonth = null; const expanded = new Set();
+const rrows = () => RES.rows.filter(r => RFLAG === "ALL" || r.flag === RFLAG);
+function tally(rows) {
+  const s = rows.filter(r => r.status === "settled");
+  const w = s.filter(r => r.pl > 0.004).length, l = s.filter(r => r.pl < -0.004).length;
+  return { n: rows.length, settled: s.length, w, l, z: s.length - w - l,
+           pending: rows.filter(r => r.status === "pending").length, pl: s.reduce((a, r) => a + r.pl, 0) };
+}
+const sumHtml = t => `<span class="w">${t.w}</span><span class="p">/</span><span class="l">${t.l}</span>${t.z ? `<span class="p">· ${t.z} μηδέν</span>` : ""}${t.pending ? `<span class="p">· ${t.pending} εκκρ.</span>` : ""}<span>${money(t.pl)}</span>`;
+function renderRes() {
+  document.getElementById("rstake").textContent = RES.stake.toFixed(2) + " €";
+  document.getElementById("rfilter").innerHTML = ["OK", "RISKY", "NO_STATS", "REJECT", "ALL"].map(k =>
+    `<button class="${RFLAG === k ? "on" : ""}" data-k="${k}">${k === "ALL" ? "Όλοι" : k}</button>`).join("");
+  document.querySelectorAll("#rfilter button").forEach(b => b.onclick = () => { RFLAG = b.dataset.k; renderRes(); });
+  const all = rrows();
+  const t = tally(all);
+  const prefix = selYear && selMonth != null ? `${selYear}-${String(selMonth + 1).padStart(2, "0")}` : "";
+  const tm = tally(all.filter(r => r.date.startsWith(prefix)));
+  const stakeTot = t.settled * RES.stake;
+  document.getElementById("rtotals").innerHTML = [
+    ["Σύνολο P/L", money(t.pl), `${t.settled} διακανονισμένοι`],
+    ["P/L μήνα", money(tm.pl), selMonth != null ? `${MONTH_NAMES[selMonth]} ${selYear}` : ""],
+    ["Κέρδη / Ζημιές", `<span class="pos">${t.w}</span> / <span class="neg">${t.l}</span>`, t.z ? `${t.z} στο μηδέν` : ""],
+    ["Επιτυχία", t.settled ? (100 * (t.settled - t.l) / t.settled).toFixed(1) + "%" : "—", "χωρίς ζημιά"],
+    ["Απόδοση", stakeTot ? (100 * t.pl / stakeTot).toFixed(1) + "%" : "—", "P/L ÷ ποντάρισμα"],
+    ["Εκκρεμούν", t.pending, ""],
+  ].map(([h, v, s]) => `<div class="stat"><h3>${h}</h3><div class="v">${v}</div><div class="s">${s}</div></div>`).join("");
+  const years = [...new Set(all.map(r => +r.date.slice(0, 4)))].sort();
+  if (!years.includes(selYear)) selYear = years[years.length - 1] ?? null;
+  const months = [...new Set(all.filter(r => +r.date.slice(0, 4) === selYear).map(r => +r.date.slice(5, 7) - 1))].sort((a, b) => a - b);
+  if (!months.includes(selMonth)) selMonth = months[months.length - 1] ?? null;
+  document.getElementById("year-tabs").innerHTML = years.map(y => `<button class="tab ${y === selYear ? "active" : ""}" data-y="${y}">${y}</button>`).join("");
+  document.getElementById("month-tabs").innerHTML = months.map(m => `<button class="tab ${m === selMonth ? "active" : ""}" data-m="${m}">${MONTH_NAMES[m]}</button>`).join("");
+  document.querySelectorAll("#year-tabs .tab").forEach(b => b.onclick = () => { selYear = +b.dataset.y; selMonth = null; renderRes(); });
+  document.querySelectorAll("#month-tabs .tab").forEach(b => b.onclick = () => { selMonth = +b.dataset.m; renderRes(); });
+  const pre = selYear != null && selMonth != null ? `${selYear}-${String(selMonth + 1).padStart(2, "0")}` : "~";
+  const dates = [...new Set(all.filter(r => r.date.startsWith(pre)).map(r => r.date))].sort().reverse();
+  const el = document.getElementById("days");
+  if (!dates.length) { el.innerHTML = `<div class="empty">Καμία καταγραφή ακόμα για αυτή την επιλογή.</div>`; return; }
+  el.innerHTML = dates.map(ds => {
+    const rows = all.filter(r => r.date === ds).sort((a, b) => a.kickoff.localeCompare(b.kickoff));
+    const dt = tally(rows), d = new Date(ds + "T12:00:00");
+    const body = rows.map(r => {
+      const sc = r.status === "settled" ? r.scenario : r.status;
+      return `<tr><td>${esc(r.kickoff)}</td><td>${esc(r.match)}<div class="meta">${esc(r.league)}</div></td>
+        <td><span class="badge mini ${r.flag}">${r.flag}</span></td>
+        <td class="num">U${r.line} @${r.under_odds}</td>
+        <td class="num">${r.stake_over.toFixed(2)} / ${r.stake_under.toFixed(2)} / ${r.stake_x.toFixed(2)}</td>
+        <td class="num">${(r.p_high * 100).toFixed(1)}%</td>
+        <td class="num">${r.score ?? "—"}</td>
+        <td><span class="sc ${sc}">${SCEN_GR[sc] || sc}</span></td>
+        <td class="num">${r.status === "settled" || r.status === "void" ? money(r.pl) : "—"}</td></tr>`;
+    }).join("");
+    return `<div class="day ${expanded.has(ds) ? "open" : ""}" data-date="${ds}">
+      <div class="day-head"><span class="chevron">▶</span>
+        <span class="day-date">${ds.slice(8, 10)}/${ds.slice(5, 7)}<span class="day-dow">${DOW[d.getDay()]}</span></span>
+        <span class="day-spacer"></span><span class="day-sum">${sumHtml(dt)}</span></div>
+      <div class="day-body"><table>
+        <thead><tr><th>Ώρα</th><th>Αγώνας</th><th>Σημαία</th><th class="num">Under</th><th class="num">Over / Under / Χ €</th><th class="num">p_high</th><th class="num">Σκορ</th><th>Σενάριο</th><th class="num">P/L</th></tr></thead>
+        <tbody>${body}</tbody></table>
+        <div class="day-foot">Ημέρα: ${sumHtml(dt)}</div></div></div>`;
+  }).join("");
+  document.querySelectorAll(".day-head").forEach(h => h.onclick = () => {
+    const node = h.parentElement, ds = node.dataset.date;
+    expanded.has(ds) ? expanded.delete(ds) : expanded.add(ds); node.classList.toggle("open"); });
+}
+function showView(v) {
+  document.getElementById("todayView").style.display = v === "today" ? "" : "none";
+  document.getElementById("resView").style.display = v === "res" ? "" : "none";
+  document.getElementById("v-today").classList.toggle("on", v === "today");
+  document.getElementById("v-res").classList.toggle("on", v === "res");
+  if (v === "res" && RES) renderRes();
+}
+document.getElementById("v-today").onclick = () => showView("today");
+document.getElementById("v-res").onclick = () => showView("res");
+fetch("middle-x-results.json?t=" + Date.now()).then(r => r.json()).then(d => { RES = d; if (location.hash === "#results") showView("res"); })
+  .catch(() => { RES = { stake: 8, rows: [] }; });
+</script>
+</body>
+</html>
