@@ -84,6 +84,7 @@
   .sc.sweet, .sc.draw { background: #0f2a1e; color: #4ade80; } .sc.high { background: #2e1414; color: #f87171; }
   .sc.zero, .sc.void { background: #0f172a; color: #cbd5e1; } .sc.pending { background: #0f172a; color: #64748b; }
   .mini { font-size: 11px; padding: 1px 6px; }
+  .group-title { font-size: 15px; color: #cbd5e1; margin: 18px 0 10px; display: flex; gap: 8px; align-items: center; font-weight: 600; }
 </style>
 </head>
 <body>
@@ -149,6 +150,10 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;
 const money = v => v == null ? "—" : `<span class="${v > 0.004 ? "pos" : v < -0.004 ? "neg" : "zero"}">${v > 0 ? "+" : ""}${v.toFixed(2)} €</span>`;
 const pct = v => v == null ? "—" : (v * 100).toFixed(1) + "%";
 let DATA = null, FILTER = "ALL";
+// Kick-off sort key: matches after midnight (00:00–05:59) belong to the end of the day.
+const koKey = k => { const [h, m] = String(k || "99:99").split(":").map(Number); return (h < 6 ? h + 24 : h) * 60 + m; };
+const googleUrl = match => "https://www.google.com/search?q=" + encodeURIComponent(String(match || "").replace(" - ", " ") + " αποτέλεσμα");
+const FLAG_TITLE = { OK: "OK · περνούν όλα τα φίλτρα", RISKY: "RISKY · με επιφύλαξη", NO_STATS: "NO_STATS · χωρίς στατιστικά", REJECT: "REJECT · απορρίφθηκαν από τα στατιστικά" };
 
 function chips(totals, line) {
   return `<span class="chips">${(totals || []).map(t => `<span class="${t > line ? "over" : ""}">${t}</span>`).join("")}</span>`;
@@ -198,6 +203,7 @@ function card(c) {
         <div class="row">EV στατιστικών: ${c.ev_stats == null ? "—" : money(c.ev_stats)}</div>
         <div class="row">EV αγοράς: ${c.ev_market == null ? "—" : money(c.ev_market)}</div>
         <div class="row"><a href="${esc(c.url)}" target="_blank" rel="noopener">Ο αγώνας στη Stoiximan</a></div>
+        <div class="row"><a href="${googleUrl(c.match)}" target="_blank" rel="noopener">🔎 ${esc(c.match)} στο Google</a></div>
       </div>
     </div>
     ${ins}${altHtml}
@@ -221,13 +227,17 @@ function render() {
   document.getElementById("filter").innerHTML = flags.map(k =>
     `<button class="${FILTER === k ? "on" : ""}" data-k="${k}">${k === "ALL" ? "Όλοι" : k}</button>`).join("");
   document.querySelectorAll("#filter button").forEach(b => b.onclick = () => { FILTER = b.dataset.k; render(); });
-  const list = d.candidates.filter(c => FILTER === "ALL" || c.flag === FILTER);
-  document.getElementById("cards").innerHTML = list.length ? list.map(card).join("")
-    : `<div class="empty">Κανένας αγώνας σε αυτή την κατηγορία σήμερα.</div>`;
+  const groups = ["OK", "RISKY", "NO_STATS", "REJECT"].filter(k => FILTER === "ALL" || k === FILTER);
+  const html = groups.map(k => {
+    const list = d.candidates.filter(c => c.flag === k).sort((a, b) => koKey(a.kickoff) - koKey(b.kickoff));
+    if (!list.length) return FILTER === "ALL" ? "" : `<div class="empty">Κανένας αγώνας σε αυτή την κατηγορία σήμερα.</div>`;
+    return `<h2 class="group-title"><span class="badge ${k}">${k}</span> ${FLAG_TITLE[k].split(" · ")[1]} · ${list.length}</h2>` + list.map(card).join("");
+  }).join("");
+  document.getElementById("cards").innerHTML = html || `<div class="empty">Κανένας αγώνας σήμερα.</div>`;
   const others = d.others;
   document.getElementById("othersTitle").textContent = `Αγώνες που δεν πέρασαν το φίλτρο αποδόσεων (${others.length})`;
   document.getElementById("others").innerHTML = `<table><tr><th>Ώρα</th><th>Αγώνας</th><th>Λόγος</th><th class="num">Γραμμή</th><th class="num">p_high</th></tr>${
-    others.map(o => `<tr><td>${esc(o.kickoff)}</td><td>${esc(o.match)}<div class="meta">${esc(o.league)}</div></td><td>${esc(STATUS_GR[o.status] || o.status)}</td><td class="num">${o.line ?? "—"}</td><td class="num">${o.p_high == null ? "—" : pct(o.p_high)}</td></tr>`).join("")}</table>`;
+    others.slice().sort((a, b) => koKey(a.kickoff) - koKey(b.kickoff)).map(o => `<tr><td>${esc(o.kickoff)}</td><td>${esc(o.match)}<div class="meta">${esc(o.league)}</div></td><td>${esc(STATUS_GR[o.status] || o.status)}</td><td class="num">${o.line ?? "—"}</td><td class="num">${o.p_high == null ? "—" : pct(o.p_high)}</td></tr>`).join("")}</table>`;
 }
 
 fetch("middle-x-data.json?t=" + Date.now()).then(r => r.json()).then(d => { DATA = d; render(); })
@@ -277,11 +287,11 @@ function renderRes() {
   const el = document.getElementById("days");
   if (!dates.length) { el.innerHTML = `<div class="empty">Καμία καταγραφή ακόμα για αυτή την επιλογή.</div>`; return; }
   el.innerHTML = dates.map(ds => {
-    const rows = all.filter(r => r.date === ds).sort((a, b) => a.kickoff.localeCompare(b.kickoff));
+    const rows = all.filter(r => r.date === ds).sort((a, b) => koKey(a.kickoff) - koKey(b.kickoff));
     const dt = tally(rows), d = new Date(ds + "T12:00:00");
     const body = rows.map(r => {
       const sc = r.status === "settled" ? r.scenario : r.status;
-      return `<tr><td>${esc(r.kickoff)}</td><td>${esc(r.match)}<div class="meta">${esc(r.league)}</div></td>
+      return `<tr><td>${esc(r.kickoff)}</td><td><a href="${googleUrl(r.match)}" target="_blank" rel="noopener">${esc(r.match)}</a><div class="meta">${esc(r.league)}</div></td>
         <td><span class="badge mini ${r.flag}">${r.flag}</span></td>
         <td class="num">U${r.line} @${r.under_odds}</td>
         <td class="num">${r.stake_over.toFixed(2)} / ${r.stake_under.toFixed(2)} / ${r.stake_x.toFixed(2)}</td>
