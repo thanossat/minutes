@@ -1,8 +1,8 @@
 {
  "meta": {
   "date": "2026-12-15",
-  "time": "15:15",
-  "scanned": 95
+  "time": "18:15",
+  "scanned": 66
  },
  "config": {
   "TOTAL_STAKE": 8.0,
@@ -18,40 +18,40 @@
    "flag": "RISKY",
    "main_line": 1.5,
    "over05": 1.12,
-   "x": 2.92,
+   "x": 2.9,
    "url": "https://www.stoiximan.gr/apodoseis/tsipa-giounaited-amazoulou-derban/96838731/",
    "chosen": {
     "line": 4.5,
     "under_odds": 1.05,
-    "over_line_odds": 7.9,
+    "over_line_odds": 8.0,
     "stake_over": 0.73,
     "stake_under": 7.07,
     "stake_x": 0.2,
-    "zero": 0.01,
+    "zero": 0.0,
     "sweet": 0.24,
-    "draw": 0.83,
+    "draw": 0.82,
     "high": -7.18,
-    "p_high": 0.1173,
+    "p_high": 0.116,
     "passes": true,
     "risk_ok": true
    },
    "alternative": {
     "line": 3.5,
-    "under_odds": 1.16,
-    "over_line_odds": 4.6,
-    "stake_over": 1.4,
-    "stake_under": 6.4,
+    "under_odds": 1.15,
+    "over_line_odds": 4.7,
+    "stake_over": 1.34,
+    "stake_under": 6.46,
     "stake_x": 0.2,
     "zero": 0.01,
-    "sweet": 0.99,
-    "draw": 1.58,
-    "high": -6.43,
-    "p_high": 0.2014,
+    "sweet": 0.93,
+    "draw": 1.51,
+    "high": -6.5,
+    "p_high": 0.1966,
     "passes": true,
     "risk_ok": false
    },
-   "ev_market": -0.587,
-   "ev_stats": 0.156,
+   "ev_market": -0.578,
+   "ev_stats": 0.152,
    "stats": {
     "flag": "RISKY",
     "reasons": [
@@ -182,40 +182,40 @@
    "flag": "REJECT",
    "main_line": 2.5,
    "over05": 1.06,
-   "x": 3.45,
+   "x": 3.35,
    "url": "https://www.stoiximan.gr/apodoseis/piterboro-nots-kaoudi/96941161/",
    "chosen": {
     "line": 5.5,
     "under_odds": 1.04,
     "over_line_odds": 9.0,
-    "stake_over": 0.77,
-    "stake_under": 7.03,
+    "stake_over": 0.75,
+    "stake_under": 7.05,
     "stake_x": 0.2,
     "zero": 0.0,
     "sweet": 0.13,
-    "draw": 0.82,
-    "high": -7.18,
+    "draw": 0.8,
+    "high": -7.21,
     "p_high": 0.1036,
     "passes": true,
     "risk_ok": true
    },
    "alternative": {
     "line": 4.5,
-    "under_odds": 1.13,
-    "over_line_odds": 5.5,
-    "stake_over": 1.33,
-    "stake_under": 6.47,
+    "under_odds": 1.12,
+    "over_line_odds": 5.6,
+    "stake_over": 1.25,
+    "stake_under": 6.55,
     "stake_x": 0.2,
-    "zero": 0.0,
-    "sweet": 0.72,
-    "draw": 1.41,
-    "high": -6.59,
-    "p_high": 0.1704,
+    "zero": 0.01,
+    "sweet": 0.66,
+    "draw": 1.33,
+    "high": -6.67,
+    "p_high": 0.1667,
     "passes": true,
     "risk_ok": false
    },
-   "ev_market": -0.537,
-   "ev_stats": 0.162,
+   "ev_market": -0.539,
+   "ev_stats": 0.159,
    "stats": {
     "flag": "REJECT",
     "reasons": [
@@ -266,40 +266,40 @@
    "flag": "REJECT",
    "main_line": 2.5,
    "over05": 1.05,
-   "x": 4.15,
+   "x": 4.05,
    "url": "https://www.stoiximan.gr/apodoseis/bolonia-palermo/96002738/",
    "chosen": {
     "line": 5.5,
-    "under_odds": 1.06,
-    "over_line_odds": 9.0,
-    "stake_over": 1.03,
-    "stake_under": 6.77,
+    "under_odds": 1.07,
+    "over_line_odds": 8.5,
+    "stake_over": 1.08,
+    "stake_under": 6.72,
     "stake_x": 0.2,
-    "zero": 0.01,
-    "sweet": 0.26,
-    "draw": 1.09,
-    "high": -6.92,
-    "p_high": 0.1054,
+    "zero": 0.0,
+    "sweet": 0.32,
+    "draw": 1.13,
+    "high": -6.87,
+    "p_high": 0.1118,
     "passes": true,
     "risk_ok": true
    },
    "alternative": {
     "line": 4.5,
-    "under_odds": 1.17,
-    "over_line_odds": 5.1,
-    "stake_over": 1.67,
-    "stake_under": 6.13,
+    "under_odds": 1.19,
+    "over_line_odds": 4.75,
+    "stake_over": 1.75,
+    "stake_under": 6.05,
     "stake_x": 0.2,
-    "zero": 0.0,
-    "sweet": 0.93,
-    "draw": 1.76,
-    "high": -6.25,
-    "p_high": 0.1866,
+    "zero": 0.01,
+    "sweet": 1.04,
+    "draw": 1.85,
+    "high": -6.16,
+    "p_high": 0.2003,
     "passes": true,
     "risk_ok": false
    },
-   "ev_market": -0.407,
-   "ev_stats": 0.035,
+   "ev_market": -0.394,
+   "ev_stats": 0.086,
    "stats": {
     "flag": "REJECT",
     "reasons": [
@@ -371,7 +371,7 @@
    "alternative": {
     "line": 4.5,
     "under_odds": 1.11,
-    "over_line_odds": 6.0,
+    "over_line_odds": 5.8,
     "stake_over": 1.2,
     "stake_under": 6.6,
     "stake_x": 0.2,
@@ -379,7 +379,7 @@
     "sweet": 0.61,
     "draw": 1.29,
     "high": -6.72,
-    "p_high": 0.1561,
+    "p_high": 0.1606,
     "passes": true,
     "risk_ok": false
    },
@@ -590,6 +590,85 @@
    "away_name": "Μαρούμο Γκάλαντς"
   },
   {
+   "event_id": "97200111",
+   "match": "Αντεκέρα - Βιγιαρεάλ",
+   "league": "Ισπανία - Copa del Rey",
+   "kickoff": "22:00",
+   "flag": "REJECT",
+   "main_line": 3.5,
+   "over05": 1.025,
+   "x": 5.4,
+   "url": "https://www.stoiximan.gr/apodoseis/adekera-vigiareal/97200111/",
+   "chosen": {
+    "line": 6.5,
+    "under_odds": 1.05,
+    "over_line_odds": 8.5,
+    "stake_over": 1.2,
+    "stake_under": 6.6,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.16,
+    "draw": 1.24,
+    "high": -6.77,
+    "p_high": 0.1099,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 5.5,
+    "under_odds": 1.13,
+    "over_line_odds": 5.4,
+    "stake_over": 1.67,
+    "stake_under": 6.13,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.64,
+    "draw": 1.72,
+    "high": -6.29,
+    "p_high": 0.173,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.522,
+   "ev_stats": 0.158,
+   "stats": {
+    "flag": "REJECT",
+    "reasons": [
+     "φιλοξενούμενη: μ.ό. 3.6 γκολ",
+     "φιλοξενούμενη: Over 2.5 σε 80%"
+    ],
+    "insight_flags": [],
+    "h2h": [],
+    "exceed": 0,
+    "home_form": {
+     "scope": "all",
+     "totals": [
+      2,
+      3,
+      2,
+      1,
+      3
+     ],
+     "avg": 2.2,
+     "over25_rate": 0.4
+    },
+    "away_form": {
+     "scope": "all",
+     "totals": [
+      2,
+      6,
+      4,
+      3,
+      3
+     ],
+     "avg": 3.6,
+     "over25_rate": 0.8
+    }
+   },
+   "home_name": "Αντεκέρα",
+   "away_name": "Βιγιαρεάλ"
+  },
+  {
    "event_id": "96941200",
    "match": "Μπάρνσλεϊ - MK Ντονς",
    "league": "Αγγλία - League One",
@@ -597,19 +676,19 @@
    "flag": "REJECT",
    "main_line": 3.5,
    "over05": 1.03,
-   "x": 3.75,
+   "x": 3.85,
    "url": "https://www.stoiximan.gr/apodoseis/barnslei-mk-dons/96941200/",
    "chosen": {
     "line": 6.5,
     "under_odds": 1.04,
     "over_line_odds": 9.25,
-    "stake_over": 0.82,
-    "stake_under": 6.98,
+    "stake_over": 0.84,
+    "stake_under": 6.96,
     "stake_x": 0.2,
     "zero": 0.01,
     "sweet": 0.1,
-    "draw": 0.85,
-    "high": -7.16,
+    "draw": 0.87,
+    "high": -7.13,
     "p_high": 0.1011,
     "passes": true,
     "risk_ok": true
@@ -618,19 +697,19 @@
     "line": 5.5,
     "under_odds": 1.11,
     "over_line_odds": 5.9,
-    "stake_over": 1.26,
-    "stake_under": 6.54,
+    "stake_over": 1.28,
+    "stake_under": 6.52,
     "stake_x": 0.2,
     "zero": 0.01,
     "sweet": 0.56,
-    "draw": 1.31,
-    "high": -6.7,
+    "draw": 1.33,
+    "high": -6.68,
     "p_high": 0.1583,
     "passes": true,
     "risk_ok": false
    },
-   "ev_market": -0.524,
-   "ev_stats": -0.009,
+   "ev_market": -0.522,
+   "ev_stats": -0.005,
    "stats": {
     "flag": "REJECT",
     "reasons": [
@@ -675,73 +754,72 @@
    "away_name": "MK Ντονς"
   },
   {
-   "event_id": "95455207",
-   "match": "Αλ Χαζμ - Αλ Κουαντσίγια",
+   "event_id": "95455148",
+   "match": "Aλ Αχλί - Αλ Ετιφάκ",
    "league": "Σαουδική Αραβία - Professional League",
-   "kickoff": "16:50",
+   "kickoff": "19:00",
    "flag": "REJECT",
    "main_line": 3.5,
-   "over05": 1.02,
-   "x": 4.9,
-   "url": "https://www.stoiximan.gr/apodoseis/al-xazm-al-kouadsigia/95455207/",
+   "over05": 1.03,
+   "x": 4.7,
+   "url": "https://www.stoiximan.gr/apodoseis/al-axli-al-etifak/95455148/",
    "chosen": {
     "line": 6.5,
-    "under_odds": 1.06,
-    "over_line_odds": 9.25,
-    "stake_over": 1.17,
-    "stake_under": 6.63,
+    "under_odds": 1.04,
+    "over_line_odds": 11.75,
+    "stake_over": 1.01,
+    "stake_under": 6.79,
     "stake_x": 0.2,
-    "zero": 0.01,
-    "sweet": 0.22,
-    "draw": 1.2,
-    "high": -6.81,
-    "p_high": 0.1028,
+    "zero": 0.0,
+    "sweet": 0.1,
+    "draw": 1.04,
+    "high": -6.96,
+    "p_high": 0.0813,
     "passes": true,
     "risk_ok": true
    },
    "alternative": {
     "line": 5.5,
-    "under_odds": 1.16,
-    "over_line_odds": 5.3,
-    "stake_over": 1.74,
-    "stake_under": 6.06,
+    "under_odds": 1.1,
+    "over_line_odds": 7.1,
+    "stake_over": 1.38,
+    "stake_under": 6.42,
     "stake_x": 0.2,
-    "zero": 0.01,
-    "sweet": 0.8,
-    "draw": 1.78,
-    "high": -6.23,
-    "p_high": 0.1796,
+    "zero": 0.0,
+    "sweet": 0.48,
+    "draw": 1.42,
+    "high": -6.58,
+    "p_high": 0.1341,
     "passes": true,
     "risk_ok": false
    },
-   "ev_market": -0.395,
-   "ev_stats": -0.316,
+   "ev_market": -0.366,
+   "ev_stats": -0.082,
    "stats": {
     "flag": "REJECT",
     "reasons": [
-     "γηπεδούχος: μ.ό. 4.4 γκολ",
-     "γηπεδούχος: Over 2.5 σε 80%",
-     "φιλοξενούμενη: μ.ό. 3.4 γκολ"
+     "γηπεδούχος: μ.ό. 4.0 γκολ",
+     "γηπεδούχος: Over 2.5 σε 80%"
     ],
     "insight_flags": [],
     "h2h": [
-     2,
-     6,
      4,
-     2,
-     1
+     0,
+     4,
+     3,
+     4
     ],
     "exceed": 1,
     "home_form": {
      "scope": "league",
      "totals": [
+      2,
       3,
-      8,
-      1,
-      6,
-      4
+      4,
+      4,
+      7
      ],
-     "avg": 4.4,
+     "avg": 4.0,
      "over25_rate": 0.8
     },
     "away_form": {
@@ -749,243 +827,103 @@
      "totals": [
       3,
       1,
+      4,
       2,
-      6,
-      5
+      3
      ],
-     "avg": 3.4,
+     "avg": 2.6,
      "over25_rate": 0.6
     }
    },
-   "home_name": "Αλ Χαζμ",
-   "away_name": "Αλ Κουαντσίγια"
+   "home_name": "Aλ Αχλί",
+   "away_name": "Αλ Ετιφάκ"
+  },
+  {
+   "event_id": "97200162",
+   "match": "Καρταχένα - Σεβίλλη",
+   "league": "Ισπανία - Copa del Rey",
+   "kickoff": "22:00",
+   "flag": "REJECT",
+   "main_line": 3.5,
+   "over05": 1.03,
+   "x": 4.25,
+   "url": "https://www.stoiximan.gr/apodoseis/kartaxena-sevilli/97200162/",
+   "chosen": {
+    "line": 6.5,
+    "under_odds": 1.04,
+    "over_line_odds": 9.25,
+    "stake_over": 0.92,
+    "stake_under": 6.88,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.1,
+    "draw": 0.95,
+    "high": -7.05,
+    "p_high": 0.1011,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 5.5,
+    "under_odds": 1.11,
+    "over_line_odds": 6.0,
+    "stake_over": 1.35,
+    "stake_under": 6.45,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.55,
+    "draw": 1.4,
+    "high": -6.61,
+    "p_high": 0.1561,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.521,
+   "ev_stats": -0.957,
+   "stats": {
+    "flag": "REJECT",
+    "reasons": [
+     "γηπεδούχος: μ.ό. 4.2 γκολ",
+     "γηπεδούχος: Over 2.5 σε 80%",
+     "φιλοξενούμενη: μ.ό. 4.8 γκολ",
+     "υπερβάσεις γραμμής 6.5: 3"
+    ],
+    "insight_flags": [],
+    "h2h": [
+     4,
+     3
+    ],
+    "exceed": 3,
+    "home_form": {
+     "scope": "all",
+     "totals": [
+      1,
+      3,
+      7,
+      4,
+      6
+     ],
+     "avg": 4.2,
+     "over25_rate": 0.8
+    },
+    "away_form": {
+     "scope": "all",
+     "totals": [
+      0,
+      7,
+      9,
+      6,
+      2
+     ],
+     "avg": 4.8,
+     "over25_rate": 0.6
+    }
+   },
+   "home_name": "Καρταχένα",
+   "away_name": "Σεβίλλη"
   }
  ],
  "others": [
-  {
-   "kickoff": "15:30",
-   "match": "Βέντα Φούτμπολ Ακάντεμι - Σίποϊντ Σουίφτς FC",
-   "league": "Νότια Αφρική - Championship",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "Μαγκέσι - Ρεάλ Νέιτιβ FC",
-   "league": "Νότια Αφρική - Championship",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "Άπινγκτον Σίτι - Λέστερφορντ Σίτι",
-   "league": "Νότια Αφρική - Championship",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "16:00",
-   "match": "Μπενφίκα U23 - Πορτιμονένσε U23",
-   "league": "Πορτογαλία - Liga Revelacao U23",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "16:30",
-   "match": "Πριμέιρο Ντε Αγκόστο - Μπράβος ντο Μακίς",
-   "league": "Ανγκόλα - Girabola",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "16:45",
-   "match": "Χάποελ Χαντέρα - Tζερούσαλεμ",
-   "league": "Ισραήλ - Liga Alef",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "16:50",
-   "match": "Χάποελ Μαρμόρεκ - Σ.Κ. Ντιμόνα",
-   "league": "Ισραήλ - Liga Alef",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Εστρέλα Αμαδόρα U23 - Ζιλ Βισέντε U23",
-   "league": "Πορτογαλία - Liga Revelacao U23",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Βιζέλα U23 - Μορεϊρένσε U23",
-   "league": "Πορτογαλία - Liga Revelacao U23",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Λεϊσόες U23 - Σάντα Κλάρα U23",
-   "league": "Πορτογαλία - Liga Revelacao U23",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Mαρίτιμο U23 - Εστορίλ U23",
-   "league": "Πορτογαλία - Liga Revelacao U23",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Ακαδέμικο Βιζέου U23 - Ρίο Άβε U23",
-   "league": "Πορτογαλία - Liga Revelacao U23",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Ελ Γκούνα - Άμπο Κιρ Σεμάντ",
-   "league": "Αίγυπτος - Premier League",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1238
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Φλαμουρτάρι Βλόρε - Μπέσα Καβάγιε",
-   "league": "Αλβανία - Kategoria e Pare A",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:30",
-   "match": "Πατακόνα U19 - Σαν Φραντσίσκο U19",
-   "league": "Ισπανία - Division de Honor Juvenil",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Λέφσκι Σόφιας - Λουντογκόρετς",
-   "league": "Βουλγαρία - Kupa na Bulgaria",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1263
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Χάποελ Μπνέι Μούσμους - Χάποελ Μπέιτ Σεάν",
-   "league": "Ισραήλ - Liga Alef",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Ιρόνι Νεσέρ - Χάποελ Ουμ Αλ Φαμ",
-   "league": "Ισραήλ - Liga Alef",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Μακάμπι Νέβε Σαανάν Ελντάντ - Χάποελ Τιράτ ΧαΚάρμελ",
-   "league": "Ισραήλ - Liga Alef",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "AS Νόρντια - Μακάμπι Ιρόνι Κιριάτ Μαλάκχι",
-   "league": "Ισραήλ - Liga Alef",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Τεμπέ - Νίμπα Κβάντο",
-   "league": "Λιβερία - Second Division",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "AS Kayes - Centre Sportif de Bamako",
-   "league": "Μάλι - Premier Division",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Νουαντίμπου - Ν Ζιντάν",
-   "league": "Μαυριτανία - 1η Κατηγορία",
-   "status": "no_1x2",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Νουαντίμπου - Ν Ζιντάν",
-   "league": "Μαυριτανία - 1η Κατηγορία",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Ουμ Αλ Χασάμ - Αλ Ταντάμουν Μπούρι",
-   "league": "Μπαχρέιν - Second Division",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Αλ Σαμπάμ Μαναμά - Αλ Χάλα",
-   "league": "Μπαχρέιν - Second Division",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Εξπρές - Ουγκάντα Ρέβενιου",
-   "league": "Ουγκάντα - Premier League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Ράγιον Σπορτς - Ελ Μέρριεχ Μπεντίου",
-   "league": "Ρουάντα - First Division",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
   {
    "kickoff": "18:30",
    "match": "Ίσα Τάουν - Καλαλί",
@@ -1016,7 +954,7 @@
    "league": "Κύπρος - Cyprus League by Stoiximan",
    "status": "p_high_too_high",
    "line": 5.5,
-   "p_high": 0.1399
+   "p_high": 0.1436
   },
   {
    "kickoff": "19:00",
@@ -1064,15 +1002,7 @@
    "league": "Ρουμανία - Liga 2",
    "status": "p_high_too_high",
    "line": 5.5,
-   "p_high": 0.1475
-  },
-  {
-   "kickoff": "19:00",
-   "match": "Aλ Αχλί - Αλ Ετιφάκ",
-   "league": "Σαουδική Αραβία - Professional League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1284
+   "p_high": 0.1495
   },
   {
    "kickoff": "19:15",
@@ -1096,7 +1026,7 @@
    "league": "Νότια Αφρική - Premiership",
    "status": "p_high_too_high",
    "line": 4.5,
-   "p_high": 0.1343
+   "p_high": 0.1326
   },
   {
    "kickoff": "19:30",
@@ -1112,7 +1042,7 @@
    "league": "Ισπανία - Copa del Rey",
    "status": "p_high_too_high",
    "line": 5.5,
-   "p_high": 0.1234
+   "p_high": 0.1294
   },
   {
    "kickoff": "20:00",
@@ -1120,7 +1050,7 @@
    "league": "Ισπανία - Copa del Rey",
    "status": "p_high_too_high",
    "line": 5.5,
-   "p_high": 0.1417
+   "p_high": 0.1486
   },
   {
    "kickoff": "20:00",
@@ -1168,7 +1098,7 @@
    "league": "Αλγερία - Ligue 1",
    "status": "p_high_too_high",
    "line": 4.5,
-   "p_high": 0.1366
+   "p_high": 0.1395
   },
   {
    "kickoff": "21:00",
@@ -1358,9 +1288,9 @@
    "kickoff": "21:45",
    "match": "Μπαλιμένα Γιουνάιτεντ - Λίνφιλντ",
    "league": "Βόρεια Ιρλανδία - League Cup",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1952
   },
   {
    "kickoff": "21:45",
@@ -1392,7 +1322,7 @@
    "league": "Σκωτία - Championship",
    "status": "p_high_too_high",
    "line": 5.5,
-   "p_high": 0.132
+   "p_high": 0.1399
   },
   {
    "kickoff": "21:45",
@@ -1400,7 +1330,7 @@
    "league": "Σκωτία - League One",
    "status": "p_high_too_high",
    "line": 5.5,
-   "p_high": 0.132
+   "p_high": 0.1337
   },
   {
    "kickoff": "21:45",
@@ -1416,7 +1346,7 @@
    "league": "Αγγλία - EFL Cup",
    "status": "p_high_too_high",
    "line": 6.5,
-   "p_high": 0.1358
+   "p_high": 0.1216
   },
   {
    "kickoff": "22:00",
@@ -1425,22 +1355,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Αντεκέρα - Βιγιαρεάλ",
-   "league": "Ισπανία - Copa del Rey",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1606
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Καρταχένα - Σεβίλλη",
-   "league": "Ισπανία - Copa del Rey",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1486
   },
   {
    "kickoff": "22:15",
