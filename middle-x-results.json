@@ -489,11 +489,11 @@
    "high": -7.11,
    "p_high": 0.1099,
    "exceed": 2,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-1",
+   "goals": 1,
+   "scenario": "sweet",
+   "pl": 0.2
   },
   {
    "date": "2026-12-14",
@@ -619,11 +619,11 @@
    "high": -7.26,
    "p_high": 0.1062,
    "exceed": 1,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-0",
+   "goals": 0,
+   "scenario": "zero",
+   "pl": 0.01
   },
   {
    "date": "2026-12-15",
@@ -645,11 +645,11 @@
    "high": -7.21,
    "p_high": 0.1036,
    "exceed": 2,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-4",
+   "goals": 5,
+   "scenario": "sweet",
+   "pl": 0.13
   },
   {
    "date": "2026-12-15",
@@ -671,11 +671,11 @@
    "high": -6.87,
    "p_high": 0.1118,
    "exceed": 0,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-1",
+   "goals": 2,
+   "scenario": "draw",
+   "pl": 1.13
   },
   {
    "date": "2026-12-15",
@@ -697,11 +697,11 @@
    "high": -7.19,
    "p_high": 0.0987,
    "exceed": 0,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "2-1",
+   "goals": 3,
+   "scenario": "sweet",
+   "pl": 0.13
   },
   {
    "date": "2026-12-15",
@@ -723,11 +723,11 @@
    "high": -7.19,
    "p_high": 0.12,
    "exceed": 1,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-2",
+   "goals": 2,
+   "scenario": "sweet",
+   "pl": 0.24
   },
   {
    "date": "2026-12-15",
@@ -749,11 +749,11 @@
    "high": -7.17,
    "p_high": 0.12,
    "exceed": 3,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-2",
+   "goals": 2,
+   "scenario": "sweet",
+   "pl": 0.23
   },
   {
    "date": "2026-12-15",
@@ -775,11 +775,11 @@
    "high": -7.05,
    "p_high": 0.1196,
    "exceed": 4,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-0",
+   "goals": 1,
+   "scenario": "sweet",
+   "pl": 0.26
   },
   {
    "date": "2026-12-15",
@@ -801,11 +801,11 @@
    "high": -6.96,
    "p_high": 0.0813,
    "exceed": 1,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "3-1",
+   "goals": 4,
+   "scenario": "sweet",
+   "pl": 0.1
   },
   {
    "date": "2026-12-15",
@@ -827,11 +827,11 @@
    "high": -7.13,
    "p_high": 0.1011,
    "exceed": 3,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-1",
+   "goals": 2,
+   "scenario": "draw",
+   "pl": 0.87
   },
   {
    "date": "2026-12-15",
@@ -853,11 +853,11 @@
    "high": -7.17,
    "p_high": 0.1062,
    "exceed": 1,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-1",
+   "goals": 2,
+   "scenario": "draw",
+   "pl": 0.84
   },
   {
    "date": "2026-12-15",
@@ -879,11 +879,11 @@
    "high": -6.81,
    "p_high": 0.1028,
    "exceed": 1,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-6",
+   "goals": 7,
+   "scenario": "high",
+   "pl": -6.81
   },
   {
    "date": "2026-12-15",
@@ -905,11 +905,11 @@
    "high": -7.18,
    "p_high": 0.116,
    "exceed": 1,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-1",
+   "goals": 1,
+   "scenario": "sweet",
+   "pl": 0.24
   },
   {
    "date": "2026-12-15",
@@ -931,11 +931,11 @@
    "high": -6.77,
    "p_high": 0.1099,
    "exceed": 0,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-1",
+   "goals": 2,
+   "scenario": "draw",
+   "pl": 1.24
   },
   {
    "date": "2026-12-15",
@@ -957,11 +957,11 @@
    "high": -7.05,
    "p_high": 0.1011,
    "exceed": 3,
-   "status": "pending",
-   "score": null,
-   "goals": null,
-   "scenario": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-1",
+   "goals": 2,
+   "scenario": "draw",
+   "pl": 0.95
   }
  ]
 }
