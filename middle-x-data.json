@@ -1,8 +1,8 @@
 {
  "meta": {
   "date": "2026-12-16",
-  "time": "08:38",
-  "scanned": 183
+  "time": "08:59",
+  "scanned": 184
  },
  "config": {
   "TOTAL_STAKE": 8.0,
@@ -10,6 +10,100 @@
   "MIN_SWEET": 0.1
  },
  "candidates": [
+  {
+   "event_id": "95223273",
+   "match": "Γκάμπα Οσάκα - Κασίβα",
+   "league": "Ιαπωνία - J1 League",
+   "kickoff": "12:00",
+   "flag": "OK",
+   "main_line": 2.5,
+   "over05": 1.05,
+   "x": 3.6,
+   "url": "https://www.stoiximan.gr/apodoseis/gaba-osaka-kasiva/95223273/",
+   "chosen": {
+    "line": 5.5,
+    "under_odds": 1.06,
+    "over_line_odds": 8.0,
+    "stake_over": 0.93,
+    "stake_under": 6.87,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.26,
+    "draw": 0.98,
+    "high": -7.02,
+    "p_high": 0.117,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 4.5,
+    "under_odds": 1.16,
+    "over_line_odds": 4.75,
+    "stake_over": 1.52,
+    "stake_under": 6.28,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.88,
+    "draw": 1.6,
+    "high": -6.4,
+    "p_high": 0.1963,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.512,
+   "ev_stats": 0.243,
+   "stats": {
+    "flag": "OK",
+    "reasons": [
+     "H2H (2 ετών): 1 πάνω από 5.5"
+    ],
+    "insight_flags": [],
+    "h2h": [
+     9,
+     5,
+     1
+    ],
+    "exceed": 1,
+    "p_model": 0.0132,
+    "p_market": 0.117,
+    "warnings": [
+     "H2H (2 ετών): 1 πάνω από 5.5"
+    ],
+    "v1": {
+     "flag": "RISKY",
+     "reasons": [
+      "υπέρβαση γραμμής: 1"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      1,
+      0,
+      3,
+      1,
+      5
+     ],
+     "avg": 2.0,
+     "over25_rate": 0.4
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      0,
+      1,
+      4,
+      1,
+      3
+     ],
+     "avg": 1.8,
+     "over25_rate": 0.4
+    }
+   },
+   "home_name": "Γκάμπα Οσάκα",
+   "away_name": "Κασίβα"
+  },
   {
    "event_id": "95379373",
    "match": "Πολοκουάνε Σίτι - Γκόλντεν Άροους",
@@ -60,15 +154,17 @@
      0,
      3,
      1,
-     0,
-     1
+     0
     ],
     "exceed": 0,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
+    "p_model": 0.0237,
+    "p_market": 0.116,
+    "warnings": [],
+    "v1": {
+     "flag": "OK",
+     "reasons": []
+    },
+    "criteria": "v2",
     "home_form": {
      "scope": "league",
      "totals": [
@@ -98,115 +194,26 @@
    "away_name": "Γκόλντεν Άροους"
   },
   {
-   "event_id": "95223273",
-   "match": "Γκάμπα Οσάκα - Κασίβα",
-   "league": "Ιαπωνία - J1 League",
-   "kickoff": "12:00",
-   "flag": "RISKY",
-   "main_line": 2.5,
-   "over05": 1.05,
-   "x": 3.6,
-   "url": "https://www.stoiximan.gr/apodoseis/gaba-osaka-kasiva/95223273/",
-   "chosen": {
-    "line": 5.5,
-    "under_odds": 1.06,
-    "over_line_odds": 8.0,
-    "stake_over": 0.93,
-    "stake_under": 6.87,
-    "stake_x": 0.2,
-    "zero": 0.0,
-    "sweet": 0.26,
-    "draw": 0.98,
-    "high": -7.02,
-    "p_high": 0.117,
-    "passes": true,
-    "risk_ok": true
-   },
-   "alternative": {
-    "line": 4.5,
-    "under_odds": 1.16,
-    "over_line_odds": 4.75,
-    "stake_over": 1.52,
-    "stake_under": 6.28,
-    "stake_x": 0.2,
-    "zero": 0.0,
-    "sweet": 0.88,
-    "draw": 1.6,
-    "high": -6.4,
-    "p_high": 0.1963,
-    "passes": true,
-    "risk_ok": false
-   },
-   "ev_market": -0.512,
-   "ev_stats": 0.243,
-   "stats": {
-    "flag": "RISKY",
-    "reasons": [
-     "υπέρβαση γραμμής: 1"
-    ],
-    "insight_flags": [],
-    "h2h": [
-     9,
-     5,
-     1,
-     0,
-     3
-    ],
-    "exceed": 1,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
-    "home_form": {
-     "scope": "league",
-     "totals": [
-      1,
-      0,
-      3,
-      1,
-      5
-     ],
-     "avg": 2.0,
-     "over25_rate": 0.4
-    },
-    "away_form": {
-     "scope": "league",
-     "totals": [
-      0,
-      1,
-      4,
-      1,
-      3
-     ],
-     "avg": 1.8,
-     "over25_rate": 0.4
-    }
-   },
-   "home_name": "Γκάμπα Οσάκα",
-   "away_name": "Κασίβα"
-  },
-  {
    "event_id": "95455211",
    "match": "Αλ Σαμπάμπ Ριάντ - Νεόμ SC",
    "league": "Σαουδική Αραβία - Professional League",
    "kickoff": "16:45",
-   "flag": "REJECT",
+   "flag": "OK",
    "main_line": 2.5,
    "over05": 1.05,
-   "x": 3.6,
+   "x": 3.55,
    "url": "https://www.stoiximan.gr/apodoseis/al-sabab-riad-neom-sc/95455211/",
    "chosen": {
     "line": 5.5,
     "under_odds": 1.07,
     "over_line_odds": 8.5,
-    "stake_over": 0.99,
-    "stake_under": 6.81,
+    "stake_over": 0.98,
+    "stake_under": 6.82,
     "stake_x": 0.2,
     "zero": 0.01,
     "sweet": 0.33,
-    "draw": 1.05,
-    "high": -6.96,
+    "draw": 1.04,
+    "high": -6.97,
     "p_high": 0.1118,
     "passes": true,
     "risk_ok": true
@@ -215,23 +222,23 @@
     "line": 4.5,
     "under_odds": 1.19,
     "over_line_odds": 4.75,
-    "stake_over": 1.68,
-    "stake_under": 6.12,
+    "stake_over": 1.67,
+    "stake_under": 6.13,
     "stake_x": 0.2,
     "zero": 0.0,
     "sweet": 1.05,
-    "draw": 1.77,
-    "high": -6.24,
+    "draw": 1.76,
+    "high": -6.25,
     "p_high": 0.2003,
     "passes": true,
     "risk_ok": false
    },
    "ev_market": -0.389,
-   "ev_stats": 0.068,
+   "ev_stats": 0.066,
    "stats": {
-    "flag": "REJECT",
+    "flag": "OK",
     "reasons": [
-     "γηπεδούχος: μ.ό. 3.2 γκολ"
+     "φόρμα: 1 αγώνας/ες πάνω από 5.5"
     ],
     "insight_flags": [],
     "h2h": [
@@ -239,11 +246,18 @@
      5
     ],
     "exceed": 1,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
+    "p_model": 0.049,
+    "p_market": 0.1118,
+    "warnings": [
+     "φόρμα: 1 αγώνας/ες πάνω από 5.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.2 γκολ"
+     ]
+    },
+    "criteria": "v2",
     "home_form": {
      "scope": "league",
      "totals": [
@@ -273,11 +287,97 @@
    "away_name": "Νεόμ SC"
   },
   {
+   "event_id": "97189891",
+   "match": "Ίντερ (Γ) - Άρσεναλ (Γ)",
+   "league": "UEFA Συλλόγων - Champions League (Γ)",
+   "kickoff": "22:00",
+   "flag": "OK",
+   "main_line": 3.5,
+   "over05": 1.02,
+   "x": 5.3,
+   "url": "https://www.stoiximan.gr/apodoseis/ider-g-arsenal-g/97189891/",
+   "chosen": {
+    "line": 6.5,
+    "under_odds": 1.05,
+    "over_line_odds": 8.25,
+    "stake_over": 1.19,
+    "stake_under": 6.61,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.15,
+    "draw": 1.21,
+    "high": -6.79,
+    "p_high": 0.1129,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 5.5,
+    "under_odds": 1.14,
+    "over_line_odds": 5.2,
+    "stake_over": 1.71,
+    "stake_under": 6.09,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.69,
+    "draw": 1.75,
+    "high": -6.26,
+    "p_high": 0.1798,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.549,
+   "ev_stats": 0.068,
+   "stats": {
+    "flag": "OK",
+    "reasons": [],
+    "insight_flags": [],
+    "h2h": [],
+    "exceed": 0,
+    "p_model": 0.0335,
+    "p_market": 0.1129,
+    "warnings": [],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.6 γκολ"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      4,
+      5,
+      6,
+      2,
+      1
+     ],
+     "avg": 3.6,
+     "over25_rate": 0.6
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      2,
+      2,
+      3,
+      4,
+      1
+     ],
+     "avg": 2.4,
+     "over25_rate": 0.4
+    }
+   },
+   "home_name": "Ίντερ (Γ)",
+   "away_name": "Άρσεναλ (Γ)"
+  },
+  {
    "event_id": "96809125",
    "match": "Ατρόμητος - ΑΕΚ",
    "league": "Ελλάδα - Stoiximan Super League",
    "kickoff": "19:00",
-   "flag": "REJECT",
+   "flag": "RISKY",
    "main_line": 2.5,
    "over05": 1.05,
    "x": 4.6,
@@ -315,9 +415,10 @@
    "ev_market": -0.374,
    "ev_stats": 0.033,
    "stats": {
-    "flag": "REJECT",
+    "flag": "RISKY",
     "reasons": [
-     "φιλοξενούμενη: μ.ό. 3.0 γκολ"
+     "πιθ. high μοντέλο 5.7% / αγορά 10.9%",
+     "insights: τάση για πολλά γκολ"
     ],
     "insight_flags": [
      "4 από τα 5 τελευταία ματς μεταξύ Ατρόμητος και ΑΕΚ είχαν over 2,5 γκολ."
@@ -325,16 +426,21 @@
     "h2h": [
      4,
      5,
-     3,
-     1,
-     5
+     3
     ],
     "exceed": 0,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
+    "p_model": 0.0567,
+    "p_market": 0.109,
+    "warnings": [
+     "insights: τάση για πολλά γκολ"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "φιλοξενούμενη: μ.ό. 3.0 γκολ"
+     ]
+    },
+    "criteria": "v2",
     "home_form": {
      "scope": "league",
      "totals": [
@@ -368,7 +474,7 @@
    "match": "Ράγιο Μαχαδαόντα - Οσασούνα",
    "league": "Ισπανία - Copa del Rey",
    "kickoff": "22:00",
-   "flag": "REJECT",
+   "flag": "RISKY",
    "main_line": 2.5,
    "over05": 1.05,
    "x": 3.7,
@@ -406,21 +512,26 @@
    "ev_market": -0.545,
    "ev_stats": -0.152,
    "stats": {
-    "flag": "REJECT",
+    "flag": "RISKY",
     "reasons": [
-     "γηπεδούχος: μ.ό. 3.0 γκολ"
+     "πιθ. high μοντέλο 6.5% / αγορά 11.3%",
+     "φόρμα: 1 αγώνας/ες πάνω από 5.5"
     ],
     "insight_flags": [],
-    "h2h": [
-     3,
-     2
-    ],
+    "h2h": [],
     "exceed": 1,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
+    "p_model": 0.0651,
+    "p_market": 0.1129,
+    "warnings": [
+     "φόρμα: 1 αγώνας/ες πάνω από 5.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.0 γκολ"
+     ]
+    },
+    "criteria": "v2",
     "home_form": {
      "scope": "all",
      "totals": [
@@ -454,7 +565,7 @@
    "match": "Αλ Μοκαουλούν - Μόντερν Σπορτ Κλαμπ",
    "league": "Αίγυπτος - Premier League",
    "kickoff": "17:00",
-   "flag": "REJECT",
+   "flag": "RISKY",
    "main_line": 1.5,
    "over05": 1.14,
    "x": 2.75,
@@ -492,24 +603,29 @@
    "ev_market": -0.583,
    "ev_stats": -0.285,
    "stats": {
-    "flag": "REJECT",
+    "flag": "RISKY",
     "reasons": [
-     "υπερβάσεις γραμμής 4.5: 2"
+     "πιθ. high μοντέλο 7.2% / αγορά 10.9%",
+     "φόρμα: 2 αγώνας/ες πάνω από 4.5"
     ],
     "insight_flags": [],
     "h2h": [
      4,
-     3,
-     3,
-     4,
-     0
+     3
     ],
     "exceed": 2,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
+    "p_model": 0.0725,
+    "p_market": 0.109,
+    "warnings": [
+     "φόρμα: 2 αγώνας/ες πάνω από 4.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "υπερβάσεις γραμμής 4.5: 2"
+     ]
+    },
+    "criteria": "v2",
     "home_form": {
      "scope": "league",
      "totals": [
@@ -543,57 +659,65 @@
    "match": "Σαντ Αντρέου - Βαλένθια",
    "league": "Ισπανία - Copa del Rey",
    "kickoff": "22:00",
-   "flag": "REJECT",
+   "flag": "RISKY",
    "main_line": 2.5,
    "over05": 1.06,
    "x": 3.55,
    "url": "https://www.stoiximan.gr/apodoseis/sad-adreou-valenthia/97226636/",
    "chosen": {
     "line": 5.5,
-    "under_odds": 1.04,
-    "over_line_odds": 9.0,
-    "stake_over": 0.79,
-    "stake_under": 7.01,
+    "under_odds": 1.05,
+    "over_line_odds": 8.75,
+    "stake_over": 0.85,
+    "stake_under": 6.95,
     "stake_x": 0.2,
-    "zero": 0.0,
-    "sweet": 0.13,
-    "draw": 0.84,
-    "high": -7.16,
-    "p_high": 0.1036,
+    "zero": 0.01,
+    "sweet": 0.2,
+    "draw": 0.91,
+    "high": -7.1,
+    "p_high": 0.1071,
     "passes": true,
     "risk_ok": true
    },
    "alternative": {
     "line": 4.5,
-    "under_odds": 1.13,
-    "over_line_odds": 5.4,
-    "stake_over": 1.34,
-    "stake_under": 6.46,
+    "under_odds": 1.14,
+    "over_line_odds": 5.2,
+    "stake_over": 1.4,
+    "stake_under": 6.4,
     "stake_x": 0.2,
     "zero": 0.01,
-    "sweet": 0.72,
-    "draw": 1.43,
-    "high": -6.58,
-    "p_high": 0.173,
+    "sweet": 0.78,
+    "draw": 1.49,
+    "high": -6.52,
+    "p_high": 0.1798,
     "passes": true,
     "risk_ok": false
    },
-   "ev_market": -0.537,
-   "ev_stats": -0.432,
+   "ev_market": -0.5,
+   "ev_stats": -0.365,
    "stats": {
-    "flag": "REJECT",
+    "flag": "RISKY",
     "reasons": [
-     "γηπεδούχος: μ.ό. 3.8 γκολ",
-     "γηπεδούχος: Over 2.5 σε 80%"
+     "πιθ. high μοντέλο 9.4% / αγορά 10.7%",
+     "φόρμα: 1 αγώνας/ες πάνω από 5.5"
     ],
     "insight_flags": [],
     "h2h": [],
     "exceed": 1,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
+    "p_model": 0.0943,
+    "p_market": 0.1071,
+    "warnings": [
+     "φόρμα: 1 αγώνας/ες πάνω από 5.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.8 γκολ",
+      "γηπεδούχος: Over 2.5 σε 80%"
+     ]
+    },
+    "criteria": "v2",
     "home_form": {
      "scope": "all",
      "totals": [
@@ -627,7 +751,7 @@
    "match": "Mαρίτιμο - Λουζιτάνια ντε Λουρόσα",
    "league": "Πορτογαλία - Taca de Portugal",
    "kickoff": "20:00",
-   "flag": "REJECT",
+   "flag": "RISKY",
    "main_line": 2.5,
    "over05": 1.06,
    "x": 3.5,
@@ -665,23 +789,27 @@
    "ev_market": -0.52,
    "ev_stats": -0.479,
    "stats": {
-    "flag": "REJECT",
+    "flag": "RISKY",
     "reasons": [
-     "γηπεδούχος: μ.ό. 3.6 γκολ",
-     "γηπεδούχος: Over 2.5 σε 80%"
+     "πιθ. high μοντέλο 9.8% / αγορά 10.1%"
     ],
     "insight_flags": [],
     "h2h": [
      4,
-     1,
-     2
+     1
     ],
     "exceed": 0,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
+    "p_model": 0.098,
+    "p_market": 0.1011,
+    "warnings": [],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.6 γκολ",
+      "γηπεδούχος: Over 2.5 σε 80%"
+     ]
+    },
+    "criteria": "v2",
     "home_form": {
      "scope": "all",
      "totals": [
@@ -707,6 +835,380 @@
    },
    "home_name": "Mαρίτιμο",
    "away_name": "Λουζιτάνια ντε Λουρόσα"
+  },
+  {
+   "event_id": "97124296",
+   "match": "Παρί Σεν-Ζερμέν - Μαμελόντι Σάνταουνς",
+   "league": "FIFA Συλλόγων - Διηπειρωτικό Κύπελλο FIFA",
+   "kickoff": "18:00",
+   "flag": "RISKY",
+   "main_line": 3.5,
+   "over05": 1.015,
+   "x": 8.75,
+   "url": "https://www.stoiximan.gr/apodoseis/pari-sen-zermen-mamelodi-sadaouns/97124296/",
+   "chosen": {
+    "line": 6.5,
+    "under_odds": 1.08,
+    "over_line_odds": 8.0,
+    "stake_over": 2.01,
+    "stake_under": 5.79,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.29,
+    "draw": 2.04,
+    "high": -5.96,
+    "p_high": 0.1189,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 5.5,
+    "under_odds": 1.2,
+    "over_line_odds": 4.65,
+    "stake_over": 2.59,
+    "stake_under": 5.21,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.88,
+    "draw": 2.63,
+    "high": -5.37,
+    "p_high": 0.2051,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.392,
+   "ev_stats": 0.106,
+   "stats": {
+    "flag": "RISKY",
+    "reasons": [
+     "πιθ. high μοντέλο 8.2% / αγορά 11.9%",
+     "φόρμα: 1 αγώνας/ες πάνω από 6.5"
+    ],
+    "insight_flags": [],
+    "h2h": [],
+    "exceed": 1,
+    "p_model": 0.0818,
+    "p_market": 0.1189,
+    "warnings": [
+     "φόρμα: 1 αγώνας/ες πάνω από 6.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "φιλοξενούμενη: μ.ό. 5.0 γκολ",
+      "φιλοξενούμενη: Over 2.5 σε 100%"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "all",
+     "totals": [
+      2,
+      2,
+      2,
+      2,
+      4
+     ],
+     "avg": 2.4,
+     "over25_rate": 0.2
+    },
+    "away_form": {
+     "scope": "all",
+     "totals": [
+      9,
+      3,
+      6,
+      3,
+      4
+     ],
+     "avg": 5.0,
+     "over25_rate": 1.0
+    }
+   },
+   "home_name": "Παρί Σεν-Ζερμέν",
+   "away_name": "Μαμελόντι Σάνταουνς"
+  },
+  {
+   "event_id": "95455206",
+   "match": "Αλ Φέιχα - Αλ Νασρ",
+   "league": "Σαουδική Αραβία - Professional League",
+   "kickoff": "18:00",
+   "flag": "RISKY",
+   "main_line": 3.5,
+   "over05": 1.025,
+   "x": 5.7,
+   "url": "https://www.stoiximan.gr/apodoseis/al-feixa-al-nasr/95455206/",
+   "chosen": {
+    "line": 6.5,
+    "under_odds": 1.05,
+    "over_line_odds": 10.25,
+    "stake_over": 1.26,
+    "stake_under": 6.54,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.16,
+    "draw": 1.3,
+    "high": -6.71,
+    "p_high": 0.0929,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 5.5,
+    "under_odds": 1.13,
+    "over_line_odds": 6.0,
+    "stake_over": 1.72,
+    "stake_under": 6.08,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.63,
+    "draw": 1.77,
+    "high": -6.24,
+    "p_high": 0.1585,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.379,
+   "ev_stats": -0.022,
+   "stats": {
+    "flag": "RISKY",
+    "reasons": [
+     "πιθ. high μοντέλο 5.8% / αγορά 9.3%",
+     "φόρμα: 1 αγώνας/ες πάνω από 6.5"
+    ],
+    "insight_flags": [],
+    "h2h": [
+     4,
+     3,
+     3
+    ],
+    "exceed": 1,
+    "p_model": 0.0579,
+    "p_market": 0.0929,
+    "warnings": [
+     "φόρμα: 1 αγώνας/ες πάνω από 6.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.4 γκολ",
+      "φιλοξενούμενη: μ.ό. 3.4 γκολ"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      2,
+      4,
+      2,
+      5,
+      4
+     ],
+     "avg": 3.4,
+     "over25_rate": 0.6
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      3,
+      1,
+      1,
+      4,
+      8
+     ],
+     "avg": 3.4,
+     "over25_rate": 0.6
+    }
+   },
+   "home_name": "Αλ Φέιχα",
+   "away_name": "Αλ Νασρ"
+  },
+  {
+   "event_id": "97226812",
+   "match": "FC Ρεντίς - Ρεάλ Σοσιεδάδ",
+   "league": "Ισπανία - Copa del Rey",
+   "kickoff": "20:00",
+   "flag": "RISKY",
+   "main_line": 3.5,
+   "over05": 1.025,
+   "x": 5.5,
+   "url": "https://www.stoiximan.gr/apodoseis/fc-redis-real-sosiedad/97226812/",
+   "chosen": {
+    "line": 6.5,
+    "under_odds": 1.05,
+    "over_line_odds": 8.75,
+    "stake_over": 1.22,
+    "stake_under": 6.58,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.16,
+    "draw": 1.26,
+    "high": -6.75,
+    "p_high": 0.1071,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 5.5,
+    "under_odds": 1.12,
+    "over_line_odds": 5.6,
+    "stake_over": 1.63,
+    "stake_under": 6.17,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.58,
+    "draw": 1.68,
+    "high": -6.33,
+    "p_high": 0.1667,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.502,
+   "ev_stats": -0.271,
+   "stats": {
+    "flag": "RISKY",
+    "reasons": [
+     "πιθ. high μοντέλο 9.1% / αγορά 10.7%"
+    ],
+    "insight_flags": [],
+    "h2h": [
+     2
+    ],
+    "exceed": 0,
+    "p_model": 0.0909,
+    "p_market": 0.1071,
+    "warnings": [],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.4 γκολ",
+      "γηπεδούχος: Over 2.5 σε 80%",
+      "φιλοξενούμενη: μ.ό. 4.2 γκολ",
+      "φιλοξενούμενη: Over 2.5 σε 80%"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "all",
+     "totals": [
+      4,
+      4,
+      4,
+      2,
+      3
+     ],
+     "avg": 3.4,
+     "over25_rate": 0.8
+    },
+    "away_form": {
+     "scope": "all",
+     "totals": [
+      2,
+      5,
+      4,
+      4,
+      6
+     ],
+     "avg": 4.2,
+     "over25_rate": 0.8
+    }
+   },
+   "home_name": "FC Ρεντίς",
+   "away_name": "Ρεάλ Σοσιεδάδ"
+  },
+  {
+   "event_id": "97189890",
+   "match": "Κόγκε (Γ) - Μπενφίκα (Γ)",
+   "league": "UEFA Συλλόγων - Champions League (Γ)",
+   "kickoff": "22:00",
+   "flag": "RISKY",
+   "main_line": 3.5,
+   "over05": 1.025,
+   "x": 3.95,
+   "url": "https://www.stoiximan.gr/apodoseis/koge-g-benfika-g/97189890/",
+   "chosen": {
+    "line": 6.5,
+    "under_odds": 1.05,
+    "over_line_odds": 8.75,
+    "stake_over": 0.93,
+    "stake_under": 6.87,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.17,
+    "draw": 0.96,
+    "high": -7.05,
+    "p_high": 0.1071,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 5.5,
+    "under_odds": 1.13,
+    "over_line_odds": 5.5,
+    "stake_over": 1.41,
+    "stake_under": 6.39,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.67,
+    "draw": 1.46,
+    "high": -6.55,
+    "p_high": 0.1704,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.5,
+   "ev_stats": -0.34,
+   "stats": {
+    "flag": "RISKY",
+    "reasons": [
+     "πιθ. high μοντέλο 9.1% / αγορά 10.7%",
+     "φόρμα: 1 αγώνας/ες πάνω από 6.5"
+    ],
+    "insight_flags": [],
+    "h2h": [],
+    "exceed": 1,
+    "p_model": 0.0909,
+    "p_market": 0.1071,
+    "warnings": [
+     "φόρμα: 1 αγώνας/ες πάνω από 6.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 4.0 γκολ",
+      "φιλοξενούμενη: μ.ό. 3.6 γκολ",
+      "φιλοξενούμενη: Over 2.5 σε 100%"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      3,
+      2,
+      8,
+      6,
+      1
+     ],
+     "avg": 4.0,
+     "over25_rate": 0.6
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      5,
+      4,
+      3,
+      3,
+      3
+     ],
+     "avg": 3.6,
+     "over25_rate": 1.0
+    }
+   },
+   "home_name": "Κόγκε (Γ)",
+   "away_name": "Μπενφίκα (Γ)"
   },
   {
    "event_id": "97226816",
@@ -753,9 +1255,8 @@
    "stats": {
     "flag": "REJECT",
     "reasons": [
-     "γηπεδούχος: μ.ό. 3.0 γκολ",
-     "φιλοξενούμενη: μ.ό. 3.8 γκολ",
-     "φιλοξενούμενη: Over 2.5 σε 80%"
+     "πιθ. high μοντέλο 12.9% / αγορά 10.0%",
+     "φόρμα: 1 αγώνας/ες πάνω από 5.5"
     ],
     "insight_flags": [],
     "h2h": [
@@ -766,11 +1267,20 @@
      1
     ],
     "exceed": 1,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
+    "p_model": 0.1295,
+    "p_market": 0.1004,
+    "warnings": [
+     "φόρμα: 1 αγώνας/ες πάνω από 5.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.0 γκολ",
+      "φιλοξενούμενη: μ.ό. 3.8 γκολ",
+      "φιλοξενούμενη: Over 2.5 σε 80%"
+     ]
+    },
+    "criteria": "v2",
     "home_form": {
      "scope": "all",
      "totals": [
@@ -844,23 +1354,28 @@
    "stats": {
     "flag": "REJECT",
     "reasons": [
-     "γηπεδούχος: μ.ό. 4.2 γκολ",
-     "γηπεδούχος: Over 2.5 σε 100%"
+     "πιθ. high μοντέλο 12.9% / αγορά 8.5%",
+     "φόρμα: 1 αγώνας/ες πάνω από 5.5"
     ],
     "insight_flags": [],
     "h2h": [
      3,
-     0,
-     4,
-     5,
-     4
+     0
     ],
     "exceed": 1,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
+    "p_model": 0.1295,
+    "p_market": 0.0846,
+    "warnings": [
+     "φόρμα: 1 αγώνας/ες πάνω από 5.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 4.2 γκολ",
+      "γηπεδούχος: Over 2.5 σε 100%"
+     ]
+    },
+    "criteria": "v2",
     "home_form": {
      "scope": "all",
      "totals": [
@@ -917,7 +1432,7 @@
    "alternative": {
     "line": 4.5,
     "under_odds": 1.16,
-    "over_line_odds": 4.85,
+    "over_line_odds": 4.75,
     "stake_over": 1.52,
     "stake_under": 6.28,
     "stake_x": 0.2,
@@ -925,7 +1440,7 @@
     "sweet": 0.88,
     "draw": 1.6,
     "high": -6.4,
-    "p_high": 0.193,
+    "p_high": 0.1963,
     "passes": true,
     "risk_ok": false
    },
@@ -934,25 +1449,34 @@
    "stats": {
     "flag": "REJECT",
     "reasons": [
-     "γηπεδούχος: μ.ό. 3.2 γκολ",
-     "φιλοξενούμενη: μ.ό. 4.0 γκολ",
-     "φιλοξενούμενη: Over 2.5 σε 80%",
-     "υπερβάσεις γραμμής 5.5: 3"
+     "πιθ. high μοντέλο 15.6% / αγορά 11.7%",
+     "φόρμα: 2 αγώνας/ες πάνω από 5.5",
+     "H2H (2 ετών): 1 πάνω από 5.5"
     ],
     "insight_flags": [],
     "h2h": [
      4,
      6,
      4,
-     4,
-     1
+     4
     ],
     "exceed": 3,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
+    "p_model": 0.1559,
+    "p_market": 0.117,
+    "warnings": [
+     "φόρμα: 2 αγώνας/ες πάνω από 5.5",
+     "H2H (2 ετών): 1 πάνω από 5.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.2 γκολ",
+      "φιλοξενούμενη: μ.ό. 4.0 γκολ",
+      "φιλοξενούμενη: Over 2.5 σε 80%",
+      "υπερβάσεις γραμμής 5.5: 3"
+     ]
+    },
+    "criteria": "v2",
     "home_form": {
      "scope": "all",
      "totals": [
@@ -1026,24 +1550,31 @@
    "stats": {
     "flag": "REJECT",
     "reasons": [
-     "γηπεδούχος: μ.ό. 3.4 γκολ",
-     "γηπεδούχος: Over 2.5 σε 80%",
-     "υπερβάσεις γραμμής 4.5: 2"
+     "πιθ. high μοντέλο 13.7% / αγορά 11.2%",
+     "φόρμα: 2 αγώνας/ες πάνω από 4.5"
     ],
     "insight_flags": [],
     "h2h": [
      3,
      2,
      2,
-     1,
      1
     ],
     "exceed": 2,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
+    "p_model": 0.1371,
+    "p_market": 0.1119,
+    "warnings": [
+     "φόρμα: 2 αγώνας/ες πάνω από 4.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.4 γκολ",
+      "γηπεδούχος: Over 2.5 σε 80%",
+      "υπερβάσεις γραμμής 4.5: 2"
+     ]
+    },
+    "criteria": "v2",
     "home_form": {
      "scope": "league",
      "totals": [
@@ -1071,264 +1602,6 @@
    },
    "home_name": "Ενπί Κλαμπ",
    "away_name": "Ελ Γκαΐς"
-  },
-  {
-   "event_id": "97189891",
-   "match": "Ίντερ (Γ) - Άρσεναλ (Γ)",
-   "league": "UEFA Συλλόγων - Champions League (Γ)",
-   "kickoff": "22:00",
-   "flag": "REJECT",
-   "main_line": 3.5,
-   "over05": 1.02,
-   "x": 5.3,
-   "url": "https://www.stoiximan.gr/apodoseis/ider-g-arsenal-g/97189891/",
-   "chosen": {
-    "line": 6.5,
-    "under_odds": 1.05,
-    "over_line_odds": 8.25,
-    "stake_over": 1.19,
-    "stake_under": 6.61,
-    "stake_x": 0.2,
-    "zero": 0.0,
-    "sweet": 0.15,
-    "draw": 1.21,
-    "high": -6.79,
-    "p_high": 0.1129,
-    "passes": true,
-    "risk_ok": true
-   },
-   "alternative": {
-    "line": 5.5,
-    "under_odds": 1.14,
-    "over_line_odds": 5.2,
-    "stake_over": 1.71,
-    "stake_under": 6.09,
-    "stake_x": 0.2,
-    "zero": 0.0,
-    "sweet": 0.69,
-    "draw": 1.75,
-    "high": -6.26,
-    "p_high": 0.1798,
-    "passes": true,
-    "risk_ok": false
-   },
-   "ev_market": -0.549,
-   "ev_stats": 0.068,
-   "stats": {
-    "flag": "REJECT",
-    "reasons": [
-     "γηπεδούχος: μ.ό. 3.6 γκολ"
-    ],
-    "insight_flags": [],
-    "h2h": [],
-    "exceed": 0,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
-    "home_form": {
-     "scope": "league",
-     "totals": [
-      4,
-      5,
-      6,
-      2,
-      1
-     ],
-     "avg": 3.6,
-     "over25_rate": 0.6
-    },
-    "away_form": {
-     "scope": "league",
-     "totals": [
-      2,
-      2,
-      3,
-      4,
-      1
-     ],
-     "avg": 2.4,
-     "over25_rate": 0.4
-    }
-   },
-   "home_name": "Ίντερ (Γ)",
-   "away_name": "Άρσεναλ (Γ)"
-  },
-  {
-   "event_id": "95455206",
-   "match": "Αλ Φέιχα - Αλ Νασρ",
-   "league": "Σαουδική Αραβία - Professional League",
-   "kickoff": "18:00",
-   "flag": "REJECT",
-   "main_line": 3.5,
-   "over05": 1.025,
-   "x": 5.7,
-   "url": "https://www.stoiximan.gr/apodoseis/al-feixa-al-nasr/95455206/",
-   "chosen": {
-    "line": 6.5,
-    "under_odds": 1.05,
-    "over_line_odds": 10.25,
-    "stake_over": 1.26,
-    "stake_under": 6.54,
-    "stake_x": 0.2,
-    "zero": 0.01,
-    "sweet": 0.16,
-    "draw": 1.3,
-    "high": -6.71,
-    "p_high": 0.0929,
-    "passes": true,
-    "risk_ok": true
-   },
-   "alternative": {
-    "line": 5.5,
-    "under_odds": 1.13,
-    "over_line_odds": 6.0,
-    "stake_over": 1.72,
-    "stake_under": 6.08,
-    "stake_x": 0.2,
-    "zero": 0.01,
-    "sweet": 0.63,
-    "draw": 1.77,
-    "high": -6.24,
-    "p_high": 0.1585,
-    "passes": true,
-    "risk_ok": false
-   },
-   "ev_market": -0.379,
-   "ev_stats": -0.022,
-   "stats": {
-    "flag": "REJECT",
-    "reasons": [
-     "γηπεδούχος: μ.ό. 3.4 γκολ",
-     "φιλοξενούμενη: μ.ό. 3.4 γκολ"
-    ],
-    "insight_flags": [],
-    "h2h": [
-     4,
-     3,
-     3,
-     5,
-     4
-    ],
-    "exceed": 1,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
-    "home_form": {
-     "scope": "league",
-     "totals": [
-      2,
-      4,
-      2,
-      5,
-      4
-     ],
-     "avg": 3.4,
-     "over25_rate": 0.6
-    },
-    "away_form": {
-     "scope": "league",
-     "totals": [
-      3,
-      1,
-      1,
-      4,
-      8
-     ],
-     "avg": 3.4,
-     "over25_rate": 0.6
-    }
-   },
-   "home_name": "Αλ Φέιχα",
-   "away_name": "Αλ Νασρ"
-  },
-  {
-   "event_id": "97189890",
-   "match": "Κόγκε (Γ) - Μπενφίκα (Γ)",
-   "league": "UEFA Συλλόγων - Champions League (Γ)",
-   "kickoff": "22:00",
-   "flag": "REJECT",
-   "main_line": 3.5,
-   "over05": 1.025,
-   "x": 3.95,
-   "url": "https://www.stoiximan.gr/apodoseis/koge-g-benfika-g/97189890/",
-   "chosen": {
-    "line": 6.5,
-    "under_odds": 1.05,
-    "over_line_odds": 8.75,
-    "stake_over": 0.93,
-    "stake_under": 6.87,
-    "stake_x": 0.2,
-    "zero": 0.0,
-    "sweet": 0.17,
-    "draw": 0.96,
-    "high": -7.05,
-    "p_high": 0.1071,
-    "passes": true,
-    "risk_ok": true
-   },
-   "alternative": {
-    "line": 5.5,
-    "under_odds": 1.13,
-    "over_line_odds": 5.5,
-    "stake_over": 1.41,
-    "stake_under": 6.39,
-    "stake_x": 0.2,
-    "zero": 0.01,
-    "sweet": 0.67,
-    "draw": 1.46,
-    "high": -6.55,
-    "p_high": 0.1704,
-    "passes": true,
-    "risk_ok": false
-   },
-   "ev_market": -0.5,
-   "ev_stats": -0.34,
-   "stats": {
-    "flag": "REJECT",
-    "reasons": [
-     "γηπεδούχος: μ.ό. 4.0 γκολ",
-     "φιλοξενούμενη: μ.ό. 3.6 γκολ",
-     "φιλοξενούμενη: Over 2.5 σε 100%"
-    ],
-    "insight_flags": [],
-    "h2h": [],
-    "exceed": 1,
-    "p_model": null,
-    "p_market": null,
-    "warnings": null,
-    "v1": null,
-    "criteria": null,
-    "home_form": {
-     "scope": "league",
-     "totals": [
-      3,
-      2,
-      8,
-      6,
-      1
-     ],
-     "avg": 4.0,
-     "over25_rate": 0.6
-    },
-    "away_form": {
-     "scope": "league",
-     "totals": [
-      5,
-      4,
-      3,
-      3,
-      3
-     ],
-     "avg": 3.6,
-     "over25_rate": 1.0
-    }
-   },
-   "home_name": "Κόγκε (Γ)",
-   "away_name": "Μπενφίκα (Γ)"
   }
  ],
  "others": [
@@ -1702,6 +1975,14 @@
   },
   {
    "kickoff": "14:30",
+   "match": "Τιμ Κάιρο - Χαράς Ελ Χοντόντ",
+   "league": "Αίγυπτος - Second Division",
+   "status": "event_identity_mismatch",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:30",
    "match": "Κασκάντα SC - Αλ Κανατέρ Αλ Καϊρέγια Κλαμπ",
    "league": "Αίγυπτος - Second Division B",
    "status": "no_over_0_5",
@@ -2018,7 +2299,7 @@
    "league": "Σαουδική Αραβία - Professional League",
    "status": "p_high_too_high",
    "line": 5.5,
-   "p_high": 0.1284
+   "p_high": 0.1299
   },
   {
    "kickoff": "17:00",
@@ -2123,14 +2404,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Παρί Σεν-Ζερμέν - Μαμελόντι Σάνταουνς",
-   "league": "FIFA Συλλόγων - Διηπειρωτικό Κύπελλο FIFA",
-   "status": "p_high_too_high",
-   "line": 6.5,
-   "p_high": 0.1216
   },
   {
    "kickoff": "18:00",
@@ -2307,14 +2580,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "20:00",
-   "match": "FC Ρεντίς - Ρεάλ Σοσιεδάδ",
-   "league": "Ισπανία - Copa del Rey",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1606
   },
   {
    "kickoff": "20:00",
