@@ -4,6 +4,62 @@
   "time": "18:15",
   "scanned": 79
  },
+ "earlier": [
+  {
+   "kickoff": "18:00",
+   "match": "Πολοκουάνε Σίτι - Γκόλντεν Άροους",
+   "flag": "OK",
+   "status": "pending"
+  },
+  {
+   "kickoff": "12:00",
+   "match": "Γκάμπα Οσάκα - Κασίβα",
+   "flag": "OK",
+   "status": "pending"
+  },
+  {
+   "kickoff": "16:45",
+   "match": "Αλ Σαμπάμπ Ριάντ - Νεόμ SC",
+   "flag": "OK",
+   "status": "pending"
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Αλ Μοκαουλούν - Μόντερν Σπορτ Κλαμπ",
+   "flag": "RISKY",
+   "status": "pending"
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Αλ Φέιχα - Αλ Νασρ",
+   "flag": "RISKY",
+   "status": "pending"
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Κόγκε (Γ) - Μπενφίκα (Γ)",
+   "flag": "RISKY",
+   "status": "pending"
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Παρί Σεν-Ζερμέν - Μαμελόντι Σάνταουνς",
+   "flag": "RISKY",
+   "status": "pending"
+  },
+  {
+   "kickoff": "20:00",
+   "match": "FC Ρεντίς - Ρεάλ Σοσιεδάδ",
+   "flag": "RISKY",
+   "status": "pending"
+  },
+  {
+   "kickoff": "16:30",
+   "match": "Αλ Φατέχ - Αλ Χολούντ",
+   "flag": "REJECT",
+   "status": "pending"
+  }
+ ],
  "config": {
   "TOTAL_STAKE": 8.0,
   "MAX_P_HIGH": 0.12,
