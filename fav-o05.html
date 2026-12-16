@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Φαβορί Over 0.5 · Paper trading</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #0f172a; color: #e2e8f0; min-height: 100vh; line-height: 1.45; }
+  a { color: #38bdf8; }
+  .header { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); padding: 18px 24px; border-bottom: 2px solid #334155; }
+  .header h1 { font-size: 24px; color: #38bdf8; }
+  .header p { color: #94a3b8; font-size: 13px; margin-top: 4px; }
+  .container { padding: 20px 24px 48px; max-width: 1100px; margin: 0 auto; }
+  .totals { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .stat { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 14px 16px; }
+  .stat h3 { font-size: 11px; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; }
+  .stat .v { font-size: 26px; font-weight: 700; margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .stat .s { font-size: 12px; color: #64748b; margin-top: 2px; }
+  details.help, details.others { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 12px 16px; margin-bottom: 20px; }
+  details summary { cursor: pointer; color: #cbd5e1; font-weight: 600; }
+  details[open] summary { margin-bottom: 10px; }
+  .help p, .help li { font-size: 14px; color: #cbd5e1; margin: 6px 0; }
+  .help ul { padding-left: 20px; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 16px 18px; margin-bottom: 16px; }
+  .card.OK { border-left: 5px solid #4ade80; }
+  .card.RISKY { border-left: 5px solid #fbbf24; }
+  .card.NO_STATS { border-left: 5px solid #64748b; }
+  .card.REJECT { border-left: 5px solid #f87171; opacity: .85; }
+  .top { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+  .match { font-size: 18px; font-weight: 700; }
+  .meta { font-size: 13px; color: #94a3b8; }
+  .badge { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+  .badge.OK { background: #14532d; color: #86efac; }
+  .badge.RISKY { background: #713f12; color: #fde68a; }
+  .badge.NO_STATS { background: #334155; color: #cbd5e1; }
+  .badge.REJECT { background: #7f1d1d; color: #fecaca; }
+  .reasons { font-size: 13px; color: #fca5a5; margin-top: 6px; }
+  .card.RISKY .reasons { color: #fde68a; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; }
+  @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } .container { padding: 14px; } }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #94a3b8; font-weight: 600; font-size: 12px; padding: 4px 6px; border-bottom: 1px solid #334155; }
+  td { padding: 5px 6px; border-bottom: 1px solid #263348; }
+  td.num, th.num { text-align: right; }
+  .pos { color: #4ade80; } .neg { color: #f87171; } .zero { color: #cbd5e1; }
+  .section-title { font-size: 12px; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+  .form { font-size: 13px; color: #cbd5e1; }
+  .form .row { margin: 3px 0; }
+  .chips span { display: inline-block; min-width: 24px; text-align: center; border-radius: 6px; padding: 1px 5px; margin: 1px; font-size: 12px; background: #334155; }
+  .chips span.over { background: #7f1d1d; color: #fecaca; }
+  .foot { font-size: 12px; color: #94a3b8; margin-top: 10px; }
+  .alt { font-size: 13px; color: #94a3b8; margin-top: 10px; border-top: 1px dashed #334155; padding-top: 8px; }
+  .warn { background: #1e293b; border: 1px solid #713f12; color: #fde68a; border-radius: 12px; padding: 12px 16px; font-size: 13px; margin-top: 24px; }
+  .empty { color: #94a3b8; padding: 24px; text-align: center; background: #1e293b; border-radius: 12px; }
+  .others table td { font-size: 13px; }
+  .filter { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .filter button { background: #1e293b; color: #cbd5e1; border: 1px solid #334155; border-radius: 8px; padding: 6px 12px; font-size: 13px; cursor: pointer; font-family: inherit; }
+  .filter button.on { border-color: #38bdf8; color: #38bdf8; }
+
+  .views { display: flex; gap: 8px; margin-bottom: 18px; }
+  .views button { flex: 1; background: #1e293b; color: #94a3b8; border: 1px solid #334155; border-radius: 10px; padding: 10px; font-size: 15px; font-weight: 600; cursor: pointer; font-family: inherit; }
+  .views button.on { background: #0c4a6e; color: #7dd3fc; border-color: #38bdf8; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .tab { background: #1e293b; color: #94a3b8; border: 1px solid #334155; border-radius: 8px; padding: 7px 14px; font-size: 14px; cursor: pointer; font-family: inherit; }
+  .tab.active { background: #0c4a6e; color: #7dd3fc; border-color: #38bdf8; }
+  .days { display: flex; flex-direction: column; gap: 10px; margin: 8px 0 24px; }
+  .day { background: #1e293b; border: 1px solid #334155; border-radius: 12px; overflow: hidden; }
+  .day-head { display: flex; align-items: center; gap: 12px; padding: 13px 16px; cursor: pointer; user-select: none; }
+  .day-head:hover { background: #24324a; }
+  .chevron { color: #64748b; font-size: 13px; transition: transform .15s; width: 14px; }
+  .day.open .chevron { transform: rotate(90deg); color: #38bdf8; }
+  .day-date { font-size: 15px; font-weight: 600; }
+  .day-dow { color: #64748b; font-weight: 400; font-size: 13px; margin-left: 6px; }
+  .day-spacer { flex: 1; }
+  .day-sum { font-size: 14px; font-variant-numeric: tabular-nums; display: flex; gap: 10px; align-items: center; }
+  .day-sum .w { color: #4ade80; font-weight: 700; } .day-sum .l { color: #f87171; font-weight: 700; } .day-sum .p { color: #64748b; }
+  .day-body { display: none; border-top: 1px solid #334155; overflow-x: auto; }
+  .day.open .day-body { display: block; }
+  .day-body table td, .day-body table th { padding: 8px 10px; white-space: nowrap; }
+  .day-foot { padding: 10px 16px; border-top: 1px solid #334155; background: #172032; font-size: 13px; color: #94a3b8; text-align: right; }
+  .sc { display: inline-block; border-radius: 6px; padding: 2px 8px; font-weight: 700; font-size: 12px; }
+  .sc.sweet, .sc.draw { background: #0f2a1e; color: #4ade80; } .sc.high { background: #2e1414; color: #f87171; }
+  .sc.zero, .sc.void { background: #0f172a; color: #cbd5e1; } .sc.pending { background: #0f172a; color: #64748b; }
+  .mini { font-size: 11px; padding: 1px 6px; }
+  .group-title { font-size: 15px; color: #cbd5e1; margin: 18px 0 10px; display: flex; gap: 8px; align-items: center; font-weight: 600; }
+  .nav { display: flex; gap: 8px; margin-top: 10px; }
+  .nav a { text-decoration: none; background: #1e293b; color: #94a3b8; border: 1px solid #334155; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; }
+  .nav a.on { background: #0c4a6e; color: #7dd3fc; border-color: #38bdf8; }
+  .kv { display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; margin-top: 8px; }
+  .kv b { font-variant-numeric: tabular-nums; }
+  .sc.won { background: #0f2a1e; color: #4ade80; } .sc.lost { background: #2e1414; color: #f87171; }
+  .chips span.zero0 { background: #7f1d1d; color: #fecaca; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Φαβορί Over 0.5</h1>
+  <p>Σκοράρει το φαβορί; · μόνο ανάλυση και paper trading · <span id="stamp">φόρτωση…</span></p>
+  <div class="nav"><a href="middle-x.html">Middle + Χ</a><a class="on" href="fav-o05.html">Φαβορί O0.5</a></div>
+</div>
+<div class="container">
+  <div class="views"><button id="v-today" class="on">Σημερινή σάρωση</button><button id="v-res">Αποτελέσματα</button></div>
+  <div id="resView" style="display:none">
+    <div class="filter" id="rfilter"></div>
+    <div class="filter" id="rrange"></div>
+    <div class="totals" id="rtotals"></div>
+    <div class="section-title">Ανά απόδοση Over 0.5 (διακανονισμένα, τρέχον φίλτρο)</div>
+    <div id="buckets" style="margin-bottom:20px"></div>
+    <div class="tabs" id="year-tabs"></div>
+    <div class="tabs" id="month-tabs"></div>
+    <div class="days" id="days"></div>
+    <p class="foot">Φαβορί = η ομάδα με τη μικρότερη απόδοση στο 1Χ2. Αποτέλεσμα κανονικής διάρκειας (Sportradar). <span id="rstake"></span> ανά επιλογή με την τελευταία απόδοση πριν τη σέντρα. Μόνο paper trading.</p>
+  </div>
+  <div id="todayView">
+    <div class="totals" id="totals"></div>
+    <details class="help">
+      <summary>Πώς διαβάζεται η σελίδα</summary>
+      <p>Για κάθε αγώνα της ημέρας που έχει την αγορά «Ομάδα – Γκολ Over 0.5» για το <b>φαβορί</b> (μικρότερη απόδοση στο 1Χ2), καταγράφουμε το στοίχημα «το φαβορί βάζει τουλάχιστον 1 γκολ».</p>
+      <p><b>Αγορά</b>: η πιθανότητα που δίνει η Stoiximan, χωρίς το περιθώριο (από Over και Under 0.5 της ομάδας).</p>
+      <p><b>Μοντέλο</b>: από τη φόρμα. Αναμενόμενα γκολ φαβορί = μέσος όρος (γκολ που βάζει το φαβορί, γκολ που δέχεται ο αντίπαλος) στους τελευταίους 6 αγώνες· πιθανότητα ≥1 γκολ με Poisson.</p>
+      <p><span class="badge OK">OK</span> μοντέλο ≥ αγορά + 3 μονάδες, χωρίς προειδοποίηση · <span class="badge RISKY">RISKY</span> κοντά στην αγορά ή με προειδοποίηση (φαβορί χωρίς γκολ σε ≥2 αγώνες, αντίπαλος χωρίς παθητικό σε ≥2) · <span class="badge REJECT">REJECT</span> μοντέλο κάτω από την αγορά κατά >5 μονάδες · <span class="badge NO_STATS">NO_STATS</span> χωρίς στατιστικά.</p>
+      <p>Στο Telegram πάνε μόνο τα OK με απόδοση στο εύρος <span id="range"></span>. Όλα καταγράφονται, για την εξερεύνηση.</p>
+    </details>
+    <div class="filter" id="filter"></div>
+    <div id="cards"></div>
+  </div>
+  <div class="warn">Εξερεύνηση: η κρίση γίνεται μόνο μετά από αρκετές καταγραφές. Στις μικρές αποδόσεις μία αποτυχία σβήνει πολλές επιτυχίες. Καμία τοποθέτηση στοιχήματος.</div>
+</div>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const money = v => v == null ? "—" : `<span class="${v > 0.004 ? "pos" : v < -0.004 ? "neg" : "zero"}">${v > 0 ? "+" : ""}${v.toFixed(2)} €</span>`;
+const pct = v => v == null ? "—" : Math.round(v * 100) + "%";
+const koKey = k => { const [h, m] = String(k || "99:99").split(":").map(Number); return (h < 6 ? h + 24 : h) * 60 + m; };
+const googleUrl = m => "https://www.google.com/search?q=" + encodeURIComponent(String(m || "").replace(" - ", " ") + " αποτέλεσμα");
+const FLAGS = ["OK", "RISKY", "NO_STATS", "REJECT"];
+const TITLE = { OK: "μοντέλο πάνω από την αγορά", RISKY: "με επιφύλαξη", NO_STATS: "χωρίς στατιστικά", REJECT: "μοντέλο κάτω από την αγορά" };
+let D = null, FILTER = "ALL", RFLAG = "OK", RANGE = "IN", selYear = null, selMonth = null; const expanded = new Set();
+const chips = (arr, cls) => `<span class="chips">${(arr || []).map(g => `<span class="${g === 0 ? cls : ""}">${g}</span>`).join("")}</span>`;
+
+function card(c) {
+  const side = c.fav_side === "home" ? "εντός" : "εκτός";
+  return `<div class="card ${c.flag}">
+    <div class="top"><div><div class="match">${esc(c.match)}</div><div class="meta">${esc(c.kickoff)} · ${esc(c.league)}</div></div>
+      <span class="badge ${c.flag}">${c.flag}</span></div>
+    ${c.reasons && c.reasons.length ? `<div class="reasons">${c.reasons.map(esc).join(" · ")}</div>` : ""}
+    <div class="kv"><span>Φαβορί: <b>${esc(c.fav)}</b> (${side}) @${c.fav_1x2}</span><span>Χ @${c.x}</span><span>αντίπαλος @${c.opp_1x2}</span></div>
+    <div class="kv"><span>Over 0.5 φαβορί <b>@${c.over}</b></span><span>Under 0.5 ${c.under ? "@" + c.under : "—"}</span>
+      <span>αγορά <b>${pct(c.p_fair)}</b></span><span>μοντέλο <b>${pct(c.p_model)}</b>${c.lam != null ? ` (λ ${c.lam})` : ""}</span></div>
+    ${c.fav_gf ? `<div class="form" style="margin-top:8px"><div class="row">Γκολ ${esc(c.fav)}: ${chips(c.fav_gf, "zero0")}</div>
+      <div class="row">Γκολ που δέχτηκε ${esc(c.opp)}: ${chips(c.opp_ga, "zero0")}</div></div>` : ""}
+    <div class="kv"><a href="${esc(c.url)}" target="_blank" rel="noopener">Stoiximan</a><a href="${googleUrl(c.match)}" target="_blank" rel="noopener">🔎 Google</a></div>
+  </div>`;
+}
+
+function render() {
+  const m = D.meta, rows = D.today, cf = D.config;
+  document.getElementById("stamp").textContent = m.date ? `σάρωση ${m.date} στις ${String(m.started || "").slice(11, 16)}` : "καμία σάρωση ακόμα";
+  document.getElementById("range").textContent = `${cf.odds_range[0]}–${cf.odds_range[1]}`;
+  const f = k => rows.filter(r => r.flag === k).length;
+  document.getElementById("totals").innerHTML = [["Με Over 0.5 φαβορί", rows.length, `από ${m.scanned ?? "—"} αγώνες`], ...FLAGS.map(k => [k, f(k), ""])]
+    .map(([h, v, s]) => `<div class="stat"><h3>${h}</h3><div class="v">${v}</div><div class="s">${s}</div></div>`).join("");
+  document.getElementById("filter").innerHTML = ["ALL", ...FLAGS].map(k => `<button class="${FILTER === k ? "on" : ""}" data-k="${k}">${k === "ALL" ? "Όλοι" : k}</button>`).join("");
+  document.querySelectorAll("#filter button").forEach(b => b.onclick = () => { FILTER = b.dataset.k; render(); });
+  const html = FLAGS.filter(k => FILTER === "ALL" || k === FILTER).map(k => {
+    const list = rows.filter(r => r.flag === k).sort((a, b) => koKey(a.kickoff) - koKey(b.kickoff));
+    return list.length ? `<h2 class="group-title"><span class="badge ${k}">${k}</span> ${TITLE[k]} · ${list.length}</h2>` + list.map(card).join("") : "";
+  }).join("");
+  document.getElementById("cards").innerHTML = html || `<div class="empty">Κανένας αγώνας σε αυτή την επιλογή.</div>`;
+}
+
+const MONTH_NAMES = ["Ιανουάριος","Φεβρουάριος","Μάρτιος","Απρίλιος","Μάιος","Ιούνιος","Ιούλιος","Αύγουστος","Σεπτέμβριος","Οκτώβριος","Νοέμβριος","Δεκέμβριος"];
+const DOW = ["Κυρ","Δευ","Τρί","Τετ","Πέμ","Παρ","Σάβ"];
+function rrows() {
+  const [lo, hi] = D.config.odds_range;
+  return D.results.filter(r => (RFLAG === "ALL" || r.flag === RFLAG) && (RANGE === "ALL" || (r.over >= lo && r.over <= hi)));
+}
+function tally(rows) {
+  const s = rows.filter(r => r.status === "settled"), w = s.filter(r => r.won).length;
+  const stake = s.reduce((a, r) => a + r.stake, 0), pl = s.reduce((a, r) => a + r.pl, 0);
+  return { settled: s.length, w, l: s.length - w, pending: rows.filter(r => r.status === "pending").length, pl, stake,
+           avgOdds: s.length ? s.reduce((a, r) => a + r.over, 0) / s.length : null,
+           avgFair: s.length ? s.reduce((a, r) => a + r.p_fair, 0) / s.length : null };
+}
+const sumHtml = t => `<span class="w">${t.w}</span><span class="p">/</span><span class="l">${t.l}</span>${t.pending ? `<span class="p">· ${t.pending} εκκρ.</span>` : ""}<span>${money(t.pl)}</span>`;
+function renderRes() {
+  const cf = D.config;
+  document.getElementById("rstake").textContent = cf.stake.toFixed(2) + " €";
+  document.getElementById("rfilter").innerHTML = [...FLAGS, "ALL"].map(k => `<button class="${RFLAG === k ? "on" : ""}" data-k="${k}">${k === "ALL" ? "Όλοι" : k}</button>`).join("");
+  document.getElementById("rrange").innerHTML = [["IN", `Απόδοση ${cf.odds_range[0]}–${cf.odds_range[1]}`], ["ALL", "Όλες οι αποδόσεις"]]
+    .map(([k, t]) => `<button class="${RANGE === k ? "on" : ""}" data-r="${k}">${t}</button>`).join("");
+  document.querySelectorAll("#rfilter button").forEach(b => b.onclick = () => { RFLAG = b.dataset.k; renderRes(); });
+  document.querySelectorAll("#rrange button").forEach(b => b.onclick = () => { RANGE = b.dataset.r; renderRes(); });
+  const all = rrows(), t = tally(all);
+  document.getElementById("rtotals").innerHTML = [
+    ["Σύνολο P/L", money(t.pl), `${t.settled} διακανονισμένα`],
+    ["Επιτυχία", t.settled ? (100 * t.w / t.settled).toFixed(1) + "%" : "—", t.avgFair != null ? `αγορά περίμενε ${(100 * t.avgFair).toFixed(1)}%` : ""],
+    ["Απόδοση", t.stake ? (100 * t.pl / t.stake).toFixed(1) + "%" : "—", "P/L ÷ ποντάρισμα"],
+    ["Μ.ό. απόδοσης", t.avgOdds ? t.avgOdds.toFixed(2) : "—", ""],
+    ["Εκκρεμούν", t.pending, ""],
+  ].map(([h, v, s]) => `<div class="stat"><h3>${h}</h3><div class="v">${v}</div><div class="s">${s}</div></div>`).join("");
+  const B = [[1, 1.15], [1.15, 1.25], [1.25, 1.35], [1.35, 1.5], [1.5, 1.7], [1.7, 99]];
+  const bs = RFLAG === "ALL" ? D.results : D.results.filter(r => r.flag === RFLAG);
+  document.getElementById("buckets").innerHTML = `<table><tr><th>Απόδοση</th><th class="num">Αγώνες</th><th class="num">Επιτυχία</th><th class="num">Αγορά</th><th class="num">Μοντέλο</th><th class="num">P/L</th><th class="num">Απόδοση</th></tr>${
+    B.map(([lo, hi]) => { const rs = bs.filter(r => r.over >= lo && r.over < hi), x = tally(rs), s = rs.filter(r => r.status === "settled");
+      const pm = s.filter(r => r.p_model != null);
+      return `<tr><td>${lo.toFixed(2)}–${hi > 9 ? "" : hi.toFixed(2)}</td><td class="num">${x.settled}</td><td class="num">${x.settled ? (100 * x.w / x.settled).toFixed(0) + "%" : "—"}</td>
+        <td class="num">${x.avgFair != null ? (100 * x.avgFair).toFixed(0) + "%" : "—"}</td><td class="num">${pm.length ? (100 * pm.reduce((a, r) => a + r.p_model, 0) / pm.length).toFixed(0) + "%" : "—"}</td>
+        <td class="num">${x.settled ? money(x.pl) : "—"}</td><td class="num">${x.stake ? (100 * x.pl / x.stake).toFixed(1) + "%" : "—"}</td></tr>`; }).join("")}</table>`;
+  const years = [...new Set(all.map(r => +r.date.slice(0, 4)))].sort();
+  if (!years.includes(selYear)) selYear = years[years.length - 1] ?? null;
+  const months = [...new Set(all.filter(r => +r.date.slice(0, 4) === selYear).map(r => +r.date.slice(5, 7) - 1))].sort((a, b) => a - b);
+  if (!months.includes(selMonth)) selMonth = months[months.length - 1] ?? null;
+  document.getElementById("year-tabs").innerHTML = years.map(y => `<button class="tab ${y === selYear ? "active" : ""}" data-y="${y}">${y}</button>`).join("");
+  document.getElementById("month-tabs").innerHTML = months.map(m => `<button class="tab ${m === selMonth ? "active" : ""}" data-m="${m}">${MONTH_NAMES[m]}</button>`).join("");
+  document.querySelectorAll("#year-tabs .tab").forEach(b => b.onclick = () => { selYear = +b.dataset.y; selMonth = null; renderRes(); });
+  document.querySelectorAll("#month-tabs .tab").forEach(b => b.onclick = () => { selMonth = +b.dataset.m; renderRes(); });
+  const pre = selYear != null && selMonth != null ? `${selYear}-${String(selMonth + 1).padStart(2, "0")}` : "~";
+  const dates = [...new Set(all.filter(r => r.date.startsWith(pre)).map(r => r.date))].sort().reverse();
+  const el = document.getElementById("days");
+  if (!dates.length) { el.innerHTML = `<div class="empty">Καμία καταγραφή ακόμα για αυτή την επιλογή.</div>`; return; }
+  el.innerHTML = dates.map(ds => {
+    const rows = all.filter(r => r.date === ds).sort((a, b) => koKey(a.kickoff) - koKey(b.kickoff));
+    const dt = tally(rows), d = new Date(ds + "T12:00:00");
+    const body = rows.map(r => {
+      const sc = r.status === "settled" ? (r.won ? "won" : "lost") : r.status;
+      const lbl = { won: "σκόραρε", lost: "δεν σκόραρε", pending: "εκκρεμεί", void: "άκυρο" }[sc];
+      return `<tr><td>${esc(r.kickoff)}</td><td><a href="${googleUrl(r.match)}" target="_blank" rel="noopener">${esc(r.match)}</a><div class="meta">${esc(r.league)} · φαβορί ${esc(r.fav)}</div></td>
+        <td><span class="badge mini ${r.flag}">${r.flag}</span></td><td class="num">@${r.over}</td><td class="num">${pct(r.p_fair)} / ${pct(r.p_model)}</td>
+        <td class="num">${r.score ?? "—"}</td><td><span class="sc ${sc}">${lbl}</span></td>
+        <td class="num">${r.status === "settled" || r.status === "void" ? money(r.pl) : "—"}</td></tr>`;
+    }).join("");
+    return `<div class="day ${expanded.has(ds) ? "open" : ""}" data-date="${ds}">
+      <div class="day-head"><span class="chevron">▶</span><span class="day-date">${ds.slice(8, 10)}/${ds.slice(5, 7)}<span class="day-dow">${DOW[d.getDay()]}</span></span>
+        <span class="day-spacer"></span><span class="day-sum">${sumHtml(dt)}</span></div>
+      <div class="day-body"><table><thead><tr><th>Ώρα</th><th>Αγώνας</th><th>Σημαία</th><th class="num">O0.5</th><th class="num">Αγορά / Μοντέλο</th><th class="num">Σκορ</th><th>Φαβορί</th><th class="num">P/L</th></tr></thead>
+        <tbody>${body}</tbody></table><div class="day-foot">Ημέρα: ${sumHtml(dt)}</div></div></div>`;
+  }).join("");
+  document.querySelectorAll(".day-head").forEach(h => h.onclick = () => {
+    const node = h.parentElement, ds = node.dataset.date;
+    expanded.has(ds) ? expanded.delete(ds) : expanded.add(ds); node.classList.toggle("open"); });
+}
+function showView(v) {
+  document.getElementById("todayView").style.display = v === "today" ? "" : "none";
+  document.getElementById("resView").style.display = v === "res" ? "" : "none";
+  document.getElementById("v-today").classList.toggle("on", v === "today");
+  document.getElementById("v-res").classList.toggle("on", v === "res");
+  if (v === "res" && D) renderRes();
+}
+document.getElementById("v-today").onclick = () => showView("today");
+document.getElementById("v-res").onclick = () => showView("res");
+fetch("fav-o05-data.json?t=" + Date.now()).then(r => r.json()).then(d => { D = d; render(); if (location.hash === "#results") showView("res"); })
+  .catch(() => { document.getElementById("stamp").textContent = "δεν φορτώθηκαν δεδομένα"; });
+</script>
+</body>
+</html>

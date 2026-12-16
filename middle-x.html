@@ -85,12 +85,16 @@
   .sc.zero, .sc.void { background: #0f172a; color: #cbd5e1; } .sc.pending { background: #0f172a; color: #64748b; }
   .mini { font-size: 11px; padding: 1px 6px; }
   .group-title { font-size: 15px; color: #cbd5e1; margin: 18px 0 10px; display: flex; gap: 8px; align-items: center; font-weight: 600; }
+  .nav { display: flex; gap: 8px; margin-top: 10px; }
+  .nav a { text-decoration: none; background: #1e293b; color: #94a3b8; border: 1px solid #334155; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; }
+  .nav a.on { background: #0c4a6e; color: #7dd3fc; border-color: #38bdf8; }
 </style>
 </head>
 <body>
 <div class="header">
   <h1>Middle + Χ</h1>
   <p>Over 0.5 + Under N.5 + Χ · μόνο ανάλυση και paper trading · <span id="stamp">φόρτωση…</span></p>
+  <div class="nav"><a class="on" href="middle-x.html">Middle + Χ</a><a href="fav-o05.html">Φαβορί O0.5</a></div>
 </div>
 <div class="container">
   <div class="views"><button id="v-today" class="on">Σημερινή σάρωση</button><button id="v-res">Αποτελέσματα</button></div>
