@@ -166,7 +166,8 @@ function card(c) {
     <div class="row">${esc(c.home_name || "Γηπεδούχος")}: ${chips(hf.totals, ch.line)} · μ.ό. ${hf.avg.toFixed(1)} · O2.5 ${Math.round(hf.over25_rate*100)}%${hf.scope === "all" ? " · (όλες οι διοργανώσεις)" : ""}</div>
     <div class="row">${esc(c.away_name || "Φιλοξενούμενη")}: ${chips(af.totals, ch.line)} · μ.ό. ${af.avg.toFixed(1)} · O2.5 ${Math.round(af.over25_rate*100)}%${af.scope === "all" ? " · (όλες οι διοργανώσεις)" : ""}</div>
     <div class="row">H2H: ${s.h2h && s.h2h.length ? chips(s.h2h, ch.line) : "—"}</div>
-    <div class="row">Υπερβάσεις της γραμμής ${ch.line}: <b>${s.exceed}</b></div>`
+    <div class="row">Υπερβάσεις της γραμμής ${ch.line}: <b>${s.exceed}</b></div>
+    ${s.p_model != null ? `<div class="row">Πιθανότητα high: μοντέλο <b>${pct(s.p_model)}</b> / αγορά <b>${pct(ch.p_high)}</b>${s.v1 && s.v1.flag !== c.flag ? ` · παλιά κριτήρια: ${esc(s.v1.flag)}` : ""}</div>` : ""}`
     : `<div class="row">Δεν βρέθηκαν στατιστικά φόρμας.</div>`;
   const ins = (s.insight_flags || []).length ? `<div class="foot">Insights Stoiximan: ${s.insight_flags.map(esc).join(" · ")}</div>` : "";
   const altHtml = alt ? `<div class="alt">Εναλλακτική: Under ${alt.line} @${alt.under_odds} · ποσά ${alt.stake_over.toFixed(2)} / ${alt.stake_under.toFixed(2)} / ${alt.stake_x.toFixed(2)} · sweet ${money(alt.sweet)} · high ${money(alt.high)} · p_high ${pct(alt.p_high)}${alt.passes ? "" : " (δεν περνά)"}${alt.p_high > DATA.config.MAX_P_HIGH ? " (p_high πάνω από το όριο)" : ""}</div>` : "";

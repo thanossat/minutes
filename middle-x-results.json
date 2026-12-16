@@ -25,7 +25,10 @@
    "score": "3-1",
    "goals": 4,
    "scenario": "sweet",
-   "pl": 0.2
+   "pl": 0.2,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -51,7 +54,10 @@
    "score": "2-1",
    "goals": 3,
    "scenario": "sweet",
-   "pl": 0.17
+   "pl": 0.17,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -77,7 +83,10 @@
    "score": "1-2",
    "goals": 3,
    "scenario": "sweet",
-   "pl": 0.21
+   "pl": 0.21,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -103,7 +112,10 @@
    "score": "0-0",
    "goals": 0,
    "scenario": "zero",
-   "pl": 0.0
+   "pl": 0.0,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -129,7 +141,10 @@
    "score": "0-0",
    "goals": 0,
    "scenario": "zero",
-   "pl": 0.0
+   "pl": 0.0,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -155,7 +170,10 @@
    "score": "2-3",
    "goals": 5,
    "scenario": "sweet",
-   "pl": 0.28
+   "pl": 0.28,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -181,7 +199,10 @@
    "score": "1-0",
    "goals": 1,
    "scenario": "sweet",
-   "pl": 0.21
+   "pl": 0.21,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -207,7 +228,10 @@
    "score": "0-4",
    "goals": 4,
    "scenario": "sweet",
-   "pl": 0.13
+   "pl": 0.13,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -233,7 +257,10 @@
    "score": "2-0",
    "goals": 2,
    "scenario": "sweet",
-   "pl": 0.21
+   "pl": 0.21,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -259,7 +286,10 @@
    "score": "1-0",
    "goals": 1,
    "scenario": "sweet",
-   "pl": 0.24
+   "pl": 0.24,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -285,7 +315,10 @@
    "score": "0-0",
    "goals": 0,
    "scenario": "zero",
-   "pl": 0.0
+   "pl": 0.0,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -311,7 +344,10 @@
    "score": "1-2",
    "goals": 3,
    "scenario": "sweet",
-   "pl": 0.32
+   "pl": 0.32,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -337,7 +373,10 @@
    "score": "2-0",
    "goals": 2,
    "scenario": "sweet",
-   "pl": 0.19
+   "pl": 0.19,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -363,7 +402,10 @@
    "score": "2-2",
    "goals": 4,
    "scenario": "draw",
-   "pl": 0.81
+   "pl": 0.81,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -389,7 +431,10 @@
    "score": "3-2",
    "goals": 5,
    "scenario": "sweet",
-   "pl": 0.13
+   "pl": 0.13,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -415,7 +460,10 @@
    "score": "1-1",
    "goals": 2,
    "scenario": "draw",
-   "pl": 0.78
+   "pl": 0.78,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -441,7 +489,10 @@
    "score": "0-2",
    "goals": 2,
    "scenario": "sweet",
-   "pl": 0.13
+   "pl": 0.13,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -467,7 +518,10 @@
    "score": "3-0",
    "goals": 3,
    "scenario": "sweet",
-   "pl": 0.38
+   "pl": 0.38,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -493,7 +547,10 @@
    "score": "0-1",
    "goals": 1,
    "scenario": "sweet",
-   "pl": 0.2
+   "pl": 0.2,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -519,7 +576,10 @@
    "score": "3-2",
    "goals": 5,
    "scenario": "sweet",
-   "pl": 0.16
+   "pl": 0.16,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -545,7 +605,10 @@
    "score": "1-3",
    "goals": 4,
    "scenario": "sweet",
-   "pl": 0.1
+   "pl": 0.1,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -571,7 +634,10 @@
    "score": "0-4",
    "goals": 4,
    "scenario": "sweet",
-   "pl": 0.15
+   "pl": 0.15,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-14",
@@ -597,7 +663,10 @@
    "score": "2-3",
    "goals": 5,
    "scenario": "sweet",
-   "pl": 0.17
+   "pl": 0.17,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -623,7 +692,10 @@
    "score": "0-0",
    "goals": 0,
    "scenario": "zero",
-   "pl": 0.01
+   "pl": 0.01,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -649,7 +721,10 @@
    "score": "1-4",
    "goals": 5,
    "scenario": "sweet",
-   "pl": 0.13
+   "pl": 0.13,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -675,7 +750,10 @@
    "score": "1-1",
    "goals": 2,
    "scenario": "draw",
-   "pl": 1.13
+   "pl": 1.13,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -701,7 +779,10 @@
    "score": "2-1",
    "goals": 3,
    "scenario": "sweet",
-   "pl": 0.13
+   "pl": 0.13,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -727,7 +808,10 @@
    "score": "0-2",
    "goals": 2,
    "scenario": "sweet",
-   "pl": 0.24
+   "pl": 0.24,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -753,7 +837,10 @@
    "score": "0-2",
    "goals": 2,
    "scenario": "sweet",
-   "pl": 0.23
+   "pl": 0.23,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -779,7 +866,10 @@
    "score": "1-0",
    "goals": 1,
    "scenario": "sweet",
-   "pl": 0.26
+   "pl": 0.26,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -805,7 +895,10 @@
    "score": "3-1",
    "goals": 4,
    "scenario": "sweet",
-   "pl": 0.1
+   "pl": 0.1,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -831,7 +924,10 @@
    "score": "1-1",
    "goals": 2,
    "scenario": "draw",
-   "pl": 0.87
+   "pl": 0.87,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -857,7 +953,10 @@
    "score": "1-1",
    "goals": 2,
    "scenario": "draw",
-   "pl": 0.84
+   "pl": 0.84,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -883,7 +982,10 @@
    "score": "1-6",
    "goals": 7,
    "scenario": "high",
-   "pl": -6.81
+   "pl": -6.81,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -909,7 +1011,10 @@
    "score": "0-1",
    "goals": 1,
    "scenario": "sweet",
-   "pl": 0.24
+   "pl": 0.24,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -935,7 +1040,10 @@
    "score": "1-1",
    "goals": 2,
    "scenario": "draw",
-   "pl": 1.24
+   "pl": 1.24,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   },
   {
    "date": "2026-12-15",
@@ -961,7 +1069,445 @@
    "score": "1-1",
    "goals": 2,
    "scenario": "draw",
-   "pl": 0.95
+   "pl": 0.95,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "18:00",
+   "match": "Πολοκουάνε Σίτι - Γκόλντεν Άροους",
+   "league": "Νότια Αφρική - Premiership",
+   "flag": "OK",
+   "main_line": 1.5,
+   "line": 4.5,
+   "under_odds": 1.05,
+   "over05": 1.13,
+   "x": 2.8,
+   "stake_over": 0.71,
+   "stake_under": 7.09,
+   "stake_x": 0.2,
+   "zero": 0.0,
+   "sweet": 0.25,
+   "draw": 0.81,
+   "high": -7.2,
+   "p_high": 0.116,
+   "exceed": 0,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "12:00",
+   "match": "Γκάμπα Οσάκα - Κασίβα",
+   "league": "Ιαπωνία - J1 League",
+   "flag": "RISKY",
+   "main_line": 2.5,
+   "line": 5.5,
+   "under_odds": 1.06,
+   "over05": 1.05,
+   "x": 3.6,
+   "stake_over": 0.93,
+   "stake_under": 6.87,
+   "stake_x": 0.2,
+   "zero": 0.0,
+   "sweet": 0.26,
+   "draw": 0.98,
+   "high": -7.02,
+   "p_high": 0.117,
+   "exceed": 1,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "16:45",
+   "match": "Αλ Σαμπάμπ Ριάντ - Νεόμ SC",
+   "league": "Σαουδική Αραβία - Professional League",
+   "flag": "REJECT",
+   "main_line": 2.5,
+   "line": 5.5,
+   "under_odds": 1.07,
+   "over05": 1.05,
+   "x": 3.6,
+   "stake_over": 0.99,
+   "stake_under": 6.81,
+   "stake_x": 0.2,
+   "zero": 0.01,
+   "sweet": 0.33,
+   "draw": 1.05,
+   "high": -6.96,
+   "p_high": 0.1118,
+   "exceed": 1,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "19:00",
+   "match": "Ατρόμητος - ΑΕΚ",
+   "league": "Ελλάδα - Stoiximan Super League",
+   "flag": "REJECT",
+   "main_line": 2.5,
+   "line": 5.5,
+   "under_odds": 1.07,
+   "over05": 1.05,
+   "x": 4.6,
+   "stake_over": 1.18,
+   "stake_under": 6.62,
+   "stake_x": 0.2,
+   "zero": 0.0,
+   "sweet": 0.32,
+   "draw": 1.24,
+   "high": -6.76,
+   "p_high": 0.109,
+   "exceed": 0,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "22:00",
+   "match": "Ράγιο Μαχαδαόντα - Οσασούνα",
+   "league": "Ισπανία - Copa del Rey",
+   "flag": "REJECT",
+   "main_line": 2.5,
+   "line": 5.5,
+   "under_odds": 1.05,
+   "over05": 1.05,
+   "x": 3.7,
+   "stake_over": 0.88,
+   "stake_under": 6.92,
+   "stake_x": 0.2,
+   "zero": 0.01,
+   "sweet": 0.19,
+   "draw": 0.93,
+   "high": -7.08,
+   "p_high": 0.1129,
+   "exceed": 1,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "17:00",
+   "match": "Αλ Μοκαουλούν - Μόντερν Σπορτ Κλαμπ",
+   "league": "Αίγυπτος - Premier League",
+   "flag": "REJECT",
+   "main_line": 1.5,
+   "line": 4.5,
+   "under_odds": 1.04,
+   "over05": 1.14,
+   "x": 2.75,
+   "stake_over": 0.63,
+   "stake_under": 7.17,
+   "stake_x": 0.2,
+   "zero": 0.01,
+   "sweet": 0.18,
+   "draw": 0.73,
+   "high": -7.28,
+   "p_high": 0.109,
+   "exceed": 2,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "22:00",
+   "match": "Σαντ Αντρέου - Βαλένθια",
+   "league": "Ισπανία - Copa del Rey",
+   "flag": "REJECT",
+   "main_line": 2.5,
+   "line": 5.5,
+   "under_odds": 1.04,
+   "over05": 1.06,
+   "x": 3.55,
+   "stake_over": 0.79,
+   "stake_under": 7.01,
+   "stake_x": 0.2,
+   "zero": 0.0,
+   "sweet": 0.13,
+   "draw": 0.84,
+   "high": -7.16,
+   "p_high": 0.1036,
+   "exceed": 1,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "20:00",
+   "match": "Mαρίτιμο - Λουζιτάνια ντε Λουρόσα",
+   "league": "Πορτογαλία - Taca de Portugal",
+   "flag": "REJECT",
+   "main_line": 2.5,
+   "line": 5.5,
+   "under_odds": 1.04,
+   "over05": 1.06,
+   "x": 3.5,
+   "stake_over": 0.78,
+   "stake_under": 7.02,
+   "stake_x": 0.2,
+   "zero": 0.0,
+   "sweet": 0.13,
+   "draw": 0.83,
+   "high": -7.17,
+   "p_high": 0.1011,
+   "exceed": 0,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "20:00",
+   "match": "Χιρόνα - Αλαβές",
+   "league": "Ισπανία - Copa del Rey",
+   "flag": "REJECT",
+   "main_line": 2.5,
+   "line": 5.5,
+   "under_odds": 1.06,
+   "over05": 1.06,
+   "x": 3.5,
+   "stake_over": 0.91,
+   "stake_under": 6.89,
+   "stake_x": 0.2,
+   "zero": 0.0,
+   "sweet": 0.27,
+   "draw": 0.97,
+   "high": -7.04,
+   "p_high": 0.1004,
+   "exceed": 1,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "21:30",
+   "match": "Κρίσταλ Πάλας - Σάντερλαντ",
+   "league": "Αγγλία - EFL Cup",
+   "flag": "REJECT",
+   "main_line": 2.5,
+   "line": 5.5,
+   "under_odds": 1.04,
+   "over05": 1.07,
+   "x": 3.45,
+   "stake_over": 0.77,
+   "stake_under": 7.03,
+   "stake_x": 0.2,
+   "zero": 0.0,
+   "sweet": 0.14,
+   "draw": 0.83,
+   "high": -7.18,
+   "p_high": 0.0846,
+   "exceed": 1,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "22:00",
+   "match": "Μιραντές - Ντεπορτίβο A Κορούνια",
+   "league": "Ισπανία - Copa del Rey",
+   "flag": "REJECT",
+   "main_line": 2.5,
+   "line": 5.5,
+   "under_odds": 1.06,
+   "over05": 1.05,
+   "x": 3.6,
+   "stake_over": 0.93,
+   "stake_under": 6.87,
+   "stake_x": 0.2,
+   "zero": 0.0,
+   "sweet": 0.26,
+   "draw": 0.98,
+   "high": -7.02,
+   "p_high": 0.117,
+   "exceed": 3,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "20:00",
+   "match": "Ενπί Κλαμπ - Ελ Γκαΐς",
+   "league": "Αίγυπτος - Premier League",
+   "flag": "REJECT",
+   "main_line": 1.5,
+   "line": 4.5,
+   "under_odds": 1.04,
+   "over05": 1.13,
+   "x": 2.77,
+   "stake_over": 0.64,
+   "stake_under": 7.16,
+   "stake_x": 0.2,
+   "zero": 0.0,
+   "sweet": 0.17,
+   "draw": 0.72,
+   "high": -7.28,
+   "p_high": 0.1119,
+   "exceed": 2,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "22:00",
+   "match": "Ίντερ (Γ) - Άρσεναλ (Γ)",
+   "league": "UEFA Συλλόγων - Champions League (Γ)",
+   "flag": "REJECT",
+   "main_line": 3.5,
+   "line": 6.5,
+   "under_odds": 1.05,
+   "over05": 1.02,
+   "x": 5.3,
+   "stake_over": 1.19,
+   "stake_under": 6.61,
+   "stake_x": 0.2,
+   "zero": 0.0,
+   "sweet": 0.15,
+   "draw": 1.21,
+   "high": -6.79,
+   "p_high": 0.1129,
+   "exceed": 0,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "18:00",
+   "match": "Αλ Φέιχα - Αλ Νασρ",
+   "league": "Σαουδική Αραβία - Professional League",
+   "flag": "REJECT",
+   "main_line": 3.5,
+   "line": 6.5,
+   "under_odds": 1.05,
+   "over05": 1.025,
+   "x": 5.7,
+   "stake_over": 1.26,
+   "stake_under": 6.54,
+   "stake_x": 0.2,
+   "zero": 0.01,
+   "sweet": 0.16,
+   "draw": 1.3,
+   "high": -6.71,
+   "p_high": 0.0929,
+   "exceed": 1,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
+  },
+  {
+   "date": "2026-12-16",
+   "kickoff": "22:00",
+   "match": "Κόγκε (Γ) - Μπενφίκα (Γ)",
+   "league": "UEFA Συλλόγων - Champions League (Γ)",
+   "flag": "REJECT",
+   "main_line": 3.5,
+   "line": 6.5,
+   "under_odds": 1.05,
+   "over05": 1.025,
+   "x": 3.95,
+   "stake_over": 0.93,
+   "stake_under": 6.87,
+   "stake_x": 0.2,
+   "zero": 0.0,
+   "sweet": 0.17,
+   "draw": 0.96,
+   "high": -7.05,
+   "p_high": 0.1071,
+   "exceed": 1,
+   "status": "pending",
+   "score": null,
+   "goals": null,
+   "scenario": null,
+   "pl": null,
+   "criteria": null,
+   "flag_v1": null,
+   "p_model": null
   }
  ]
 }
