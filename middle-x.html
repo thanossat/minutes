@@ -225,7 +225,7 @@ function earlierNote(list) {
 }
 function render() {
   const d = DATA, m = d.meta;
-  document.getElementById("stamp").textContent = `σάρωση ${m.date} στις ${m.time} · αποδόσεις εκείνης της ώρας`;
+  document.getElementById("stamp").textContent = `σάρωση ${m.date} στις ${m.time} · αποδόσεις και σημαίες εκείνης της ώρας${m.updated ? ` · νέοι αγώνες έως ${m.updated}` : ""}`;
   document.getElementById("tstake").textContent = d.config.TOTAL_STAKE.toFixed(2) + " €";
   const f = k => d.candidates.filter(c => c.flag === k).length;
   document.getElementById("totals").innerHTML = [

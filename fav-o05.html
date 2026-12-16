@@ -157,7 +157,7 @@ function card(c) {
 
 function render() {
   const m = D.meta, rows = D.today, cf = D.config;
-  document.getElementById("stamp").textContent = m.date ? `σάρωση ${m.date} στις ${String(m.started || "").slice(11, 16)}` : "καμία σάρωση ακόμα";
+  document.getElementById("stamp").textContent = m.date ? `σάρωση ${m.date} στις ${String(m.started || "").slice(11, 16)}${m.updated ? ` · νέοι αγώνες έως ${String(m.updated).slice(11, 16)}` : ""}` : "καμία σάρωση ακόμα";
   document.getElementById("range").textContent = `${cf.odds_range[0]}–${cf.odds_range[1]}`;
   const f = k => rows.filter(r => r.flag === k).length;
   document.getElementById("totals").innerHTML = [["Με Over 0.5 φαβορί", rows.length, `από ${m.scanned ?? "—"} αγώνες`], ...FLAGS.map(k => [k, f(k), ""])]
