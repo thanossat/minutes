@@ -221,7 +221,7 @@ function earlierNote(list) {
   const by = k => list.filter(e => e.flag === k);
   const parts = ["OK", "RISKY", "NO_STATS", "REJECT"].filter(k => by(k).length).map(k => `${by(k).length} ${k}`).join(" · ");
   const ok = by("OK").sort((a, b) => koKey(a.kickoff) - koKey(b.kickoff)).map(e => `${esc(e.kickoff)} ${esc(e.match)}`).join(", ");
-  return `<div class="stat" style="grid-column:1/-1"><h3>Από προηγούμενες σαρώσεις σήμερα</h3><div class="s" style="font-size:14px;color:#cbd5e1">${list.length} αγώνες έχουν ήδη ξεκινήσει και δεν φαίνονται εδώ (${parts}). Βρίσκονται στα Αποτελέσματα.${ok ? `<br>OK: ${ok}` : ""}</div></div>`;
+  return `<div class="stat" style="grid-column:1/-1"><h3>Από προηγούμενες σαρώσεις σήμερα</h3><div class="s" style="font-size:14px;color:#cbd5e1">${list.length} αγώνες δεν φαίνονται εδώ (${parts}): ${list.filter(e => e.started).length} είχαν ήδη ξεκινήσει στην ώρα αυτής της σάρωσης, ${list.filter(e => !e.started).length} δεν πέρασαν πια το φίλτρο αποδόσεων (η καταγραφή κρατά την τελευταία εικόνα που πέρασε). Όλοι είναι στα Αποτελέσματα.${ok ? `<br>OK: ${ok}` : ""}</div></div>`;
 }
 function render() {
   const d = DATA, m = d.meta;
