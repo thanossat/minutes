@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-17",
   "time": "06:00",
-  "scanned": 127,
-  "updated": "15:15"
+  "scanned": 128,
+  "updated": "18:15"
  },
  "earlier": [],
  "config": {
@@ -2469,6 +2469,14 @@
    "kickoff": "20:00",
    "match": "Παμπλόνα - Καντολάγκουα",
    "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "20:30",
+   "match": "Χάκοαχ Μακάμπι Άμινταρ Ραμάρ Γκαν U19 - Σίμσον Τελ Αβίβ U19",
+   "league": "Ισραήλ - League U19",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
