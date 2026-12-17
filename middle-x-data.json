@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-17",
   "time": "06:00",
-  "scanned": 125,
-  "updated": null
+  "scanned": 127,
+  "updated": "15:15"
  },
  "earlier": [],
  "config": {
@@ -2099,6 +2099,126 @@
   },
   {
    "kickoff": "15:30",
+   "match": "Σεπαχάν - Αλουμίνιουμ Άρακ",
+   "league": "Ιράν - Persian Gulf Pro League",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1395
+  },
+  {
+   "kickoff": "16:00",
+   "match": "Μπενγκαλούρου - Ιστ Μπενγκάλ",
+   "league": "Ινδία - Super League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1283
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Αλ Χιλάλ - Άμπχα",
+   "league": "Σαουδική Αραβία - Professional League",
+   "status": "p_high_too_high",
+   "line": 6.5,
+   "p_high": 0.1299
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Κονγκσβίνγκερ - Χαμ Καμ",
+   "league": "Νορβηγία - Eliteserien",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1455
+  },
+  {
+   "kickoff": "20:00",
+   "match": "Ανδόρα - Τενερίφη",
+   "league": "Ισπανία - Copa del Rey",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1375
+  },
+  {
+   "kickoff": "21:00",
+   "match": "Βίσλα Πλοκ - Λεχ Πόζναν",
+   "league": "Πολωνία - Ekstraklasa",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1417
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Ίντερ Εσκάλδες - Άαρχους",
+   "league": "UEFA Conference League - Conference League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1284
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Κάουνο Ζαλγκίρις - Φράιμπουργκ",
+   "league": "UEFA Conference League - Conference League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1358
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Ερυθρός Αστέρας - Τράμπζονσπoρ",
+   "league": "UEFA Conference League - Conference League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.124
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Μπόρατς Μπάνια Λούκα - Ρίγα",
+   "league": "UEFA Conference League - Conference League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1325
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Μπράγκα - Εγνατία",
+   "league": "UEFA Conference League - Conference League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1403
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Άγιαξ - Χετάφε",
+   "league": "UEFA Conference League - Conference League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1284
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Φλίτγουντ - Έβερτον",
+   "league": "Αγγλία - EFL Cup",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1203
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Κρου - Σάλφορντ Σίτι",
+   "league": "Αγγλία - League Two",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1224
+  },
+  {
+   "kickoff": "23:00",
+   "match": "CSD Ξελάγιου MC - Μουνισιπάλ",
+   "league": "Γουατεμάλα - Liga Nacional",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1559
+  },
+  {
+   "kickoff": "15:30",
    "match": "Νις U19 - Μονακό U19",
    "league": "Γαλλία - Championnat National U19",
    "status": "no_over_0_5",
@@ -2112,14 +2232,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "Σεπαχάν - Αλουμίνιουμ Άρακ",
-   "league": "Ιράν - Persian Gulf Pro League",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1395
   },
   {
    "kickoff": "15:30",
@@ -2144,14 +2256,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "16:00",
-   "match": "Μπενγκαλούρου - Ιστ Μπενγκάλ",
-   "league": "Ινδία - Super League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1283
   },
   {
    "kickoff": "16:00",
@@ -2226,6 +2330,14 @@
    "p_high": null
   },
   {
+   "kickoff": "17:00",
+   "match": "ABB U19 - Σαν Αντόνιο Μπούλο Μπούλο U19",
+   "league": "Βολιβία - Premier League U19",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
    "kickoff": "17:10",
    "match": "Αλ Σιμπ - Ομάν FC",
    "league": "Ομάν - Sultan Cup",
@@ -2237,6 +2349,14 @@
    "kickoff": "18:00",
    "match": "Ιρόνι Ασκελόν - SC Χαποέλ Σεγκέβ Σαλόμ",
    "league": "Ισραήλ - Liga Bet",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Μπνοτ Νετάνια (Γ) - Κιριάτ Γκατ (Γ)",
+   "league": "Ισραήλ - Ligat Al (Γ)",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
@@ -2298,14 +2418,6 @@
    "p_high": null
   },
   {
-   "kickoff": "18:00",
-   "match": "Αλ Χιλάλ - Άμπχα",
-   "league": "Σαουδική Αραβία - Professional League",
-   "status": "p_high_too_high",
-   "line": 6.5,
-   "p_high": 0.1299
-  },
-  {
    "kickoff": "18:30",
    "match": "Μπαλόρ Σαρ - Νορθ Σταρ",
    "league": "Γκάμπια - GFF League Division Two",
@@ -2328,14 +2440,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "19:00",
-   "match": "Κονγκσβίνγκερ - Χαμ Καμ",
-   "league": "Νορβηγία - Eliteserien",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1455
   },
   {
    "kickoff": "19:15",
@@ -2363,14 +2467,6 @@
   },
   {
    "kickoff": "20:00",
-   "match": "Ανδόρα - Τενερίφη",
-   "league": "Ισπανία - Copa del Rey",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1375
-  },
-  {
-   "kickoff": "20:00",
    "match": "Παμπλόνα - Καντολάγκουα",
    "league": "Ισπανία - Tercera Division RFEF",
    "status": "no_over_0_5",
@@ -2394,62 +2490,6 @@
    "p_high": null
   },
   {
-   "kickoff": "21:00",
-   "match": "Βίσλα Πλοκ - Λεχ Πόζναν",
-   "league": "Πολωνία - Ekstraklasa",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1417
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Ίντερ Εσκάλδες - Άαρχους",
-   "league": "UEFA Conference League - Conference League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1284
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Κάουνο Ζαλγκίρις - Φράιμπουργκ",
-   "league": "UEFA Conference League - Conference League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1358
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Ερυθρός Αστέρας - Τράμπζονσπoρ",
-   "league": "UEFA Conference League - Conference League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.124
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Μπόρατς Μπάνια Λούκα - Ρίγα",
-   "league": "UEFA Conference League - Conference League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1325
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Μπράγκα - Εγνατία",
-   "league": "UEFA Conference League - Conference League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1403
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Άγιαξ - Χετάφε",
-   "league": "UEFA Conference League - Conference League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1284
-  },
-  {
    "kickoff": "22:00",
    "match": "Μονακό - Λίνκολν Ρεντ Ιμπς",
    "league": "UEFA Conference League - Conference League",
@@ -2459,27 +2499,11 @@
   },
   {
    "kickoff": "22:00",
-   "match": "Φλίτγουντ - Έβερτον",
-   "league": "Αγγλία - EFL Cup",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1203
-  },
-  {
-   "kickoff": "22:00",
    "match": "Ρεάλ Άβιλα - Ρεάλ Μαδρίτης",
    "league": "Ισπανία - Copa del Rey",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Κρου - Σάλφορντ Σίτι",
-   "league": "Αγγλία - League Two",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1224
   },
   {
    "kickoff": "22:00",
@@ -2496,14 +2520,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "23:00",
-   "match": "CSD Ξελάγιου MC - Μουνισιπάλ",
-   "league": "Γουατεμάλα - Liga Nacional",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1559
   }
  ]
 }
