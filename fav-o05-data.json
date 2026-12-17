@@ -1913,11 +1913,11 @@
    "p_model": 0.8854,
    "flag": "OK",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-2",
+   "fav_goals": 2,
+   "won": true,
+   "pl": 1.0
   },
   {
    "date": "2026-12-17",
@@ -1932,11 +1932,11 @@
    "p_model": 0.8946,
    "flag": "OK",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "4-2",
+   "fav_goals": 4,
+   "won": true,
+   "pl": 2.3
   },
   {
    "date": "2026-12-17",
@@ -1951,11 +1951,11 @@
    "p_model": 0.8529,
    "flag": "OK",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-1",
+   "fav_goals": 1,
+   "won": true,
+   "pl": 1.5
   },
   {
    "date": "2026-12-17",
@@ -1970,11 +1970,11 @@
    "p_model": 0.7769,
    "flag": "OK",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-3",
+   "fav_goals": 0,
+   "won": false,
+   "pl": -10.0
   },
   {
    "date": "2026-12-17",
@@ -1989,11 +1989,11 @@
    "p_model": 0.8892,
    "flag": "OK",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-2",
+   "fav_goals": 1,
+   "won": true,
+   "pl": 1.0
   },
   {
    "date": "2026-12-17",
@@ -2008,11 +2008,11 @@
    "p_model": 0.8504,
    "flag": "OK",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-1",
+   "fav_goals": 1,
+   "won": true,
+   "pl": 1.9
   },
   {
    "date": "2026-12-17",
@@ -2027,11 +2027,11 @@
    "p_model": 0.8111,
    "flag": "OK",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-1",
+   "fav_goals": 1,
+   "won": true,
+   "pl": 2.0
   },
   {
    "date": "2026-12-17",
@@ -2046,11 +2046,11 @@
    "p_model": 0.8262,
    "flag": "RISKY",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "2-2",
+   "fav_goals": 2,
+   "won": true,
+   "pl": 1.5
   },
   {
    "date": "2026-12-17",
@@ -2065,11 +2065,11 @@
    "p_model": 0.8111,
    "flag": "RISKY",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "3-3",
+   "fav_goals": 3,
+   "won": true,
+   "pl": 1.7
   },
   {
    "date": "2026-12-17",
@@ -2084,11 +2084,11 @@
    "p_model": 0.8401,
    "flag": "RISKY",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "3-1",
+   "fav_goals": 1,
+   "won": true,
+   "pl": 2.1
   },
   {
    "date": "2026-12-17",
@@ -2103,11 +2103,11 @@
    "p_model": 0.8111,
    "flag": "RISKY",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-1",
+   "fav_goals": 1,
+   "won": true,
+   "pl": 1.8
   },
   {
    "date": "2026-12-17",
@@ -2122,11 +2122,11 @@
    "p_model": 0.7364,
    "flag": "RISKY",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-1",
+   "fav_goals": 1,
+   "won": true,
+   "pl": 3.1
   },
   {
    "date": "2026-12-17",
@@ -2141,11 +2141,11 @@
    "p_model": 0.7364,
    "flag": "RISKY",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-1",
+   "fav_goals": 1,
+   "won": true,
+   "pl": 2.4
   },
   {
    "date": "2026-12-17",
@@ -2160,11 +2160,11 @@
    "p_model": 0.7981,
    "flag": "RISKY",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "4-1",
+   "fav_goals": 4,
+   "won": true,
+   "pl": 1.2
   },
   {
    "date": "2026-12-17",
@@ -2179,11 +2179,11 @@
    "p_model": 0.8142,
    "flag": "RISKY",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-0",
+   "fav_goals": 0,
+   "won": false,
+   "pl": -10.0
   },
   {
    "date": "2026-12-17",
@@ -2198,11 +2198,11 @@
    "p_model": 0.8892,
    "flag": "RISKY",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-3",
+   "fav_goals": 3,
+   "won": true,
+   "pl": 0.6
   },
   {
    "date": "2026-12-17",
@@ -2217,11 +2217,11 @@
    "p_model": 0.7769,
    "flag": "RISKY",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-6",
+   "fav_goals": 0,
+   "won": false,
+   "pl": -10.0
   },
   {
    "date": "2026-12-17",
@@ -2236,11 +2236,11 @@
    "p_model": 0.7981,
    "flag": "RISKY",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-0",
+   "fav_goals": 0,
+   "won": false,
+   "pl": -10.0
   },
   {
    "date": "2026-12-17",
@@ -2255,11 +2255,11 @@
    "p_model": 0.8647,
    "flag": "RISKY",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "3-1",
+   "fav_goals": 3,
+   "won": true,
+   "pl": 0.4
   },
   {
    "date": "2026-12-17",
@@ -2274,11 +2274,11 @@
    "p_model": 0.7135,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-1",
+   "fav_goals": 1,
+   "won": true,
+   "pl": 1.8
   },
   {
    "date": "2026-12-17",
@@ -2293,11 +2293,11 @@
    "p_model": 0.8111,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-0",
+   "fav_goals": 1,
+   "won": true,
+   "pl": 0.25
   },
   {
    "date": "2026-12-17",
@@ -2312,11 +2312,11 @@
    "p_model": 0.8111,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-2",
+   "fav_goals": 2,
+   "won": true,
+   "pl": 0.7
   },
   {
    "date": "2026-12-17",
@@ -2331,11 +2331,11 @@
    "p_model": 0.745,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "2-0",
+   "fav_goals": 2,
+   "won": true,
+   "pl": 1.2
   },
   {
    "date": "2026-12-17",
@@ -2350,11 +2350,11 @@
    "p_model": 0.6988,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "2-1",
+   "fav_goals": 2,
+   "won": true,
+   "pl": 1.8
   },
   {
    "date": "2026-12-17",
@@ -2369,11 +2369,11 @@
    "p_model": 0.8504,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-0",
+   "fav_goals": 1,
+   "won": true,
+   "pl": 0.3
   },
   {
    "date": "2026-12-17",
@@ -2388,11 +2388,11 @@
    "p_model": 0.7693,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "4-0",
+   "fav_goals": 4,
+   "won": true,
+   "pl": 0.4
   },
   {
    "date": "2026-12-17",
@@ -2407,11 +2407,11 @@
    "p_model": 0.7275,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "2-0",
+   "fav_goals": 2,
+   "won": true,
+   "pl": 1.6
   },
   {
    "date": "2026-12-17",
@@ -2426,11 +2426,11 @@
    "p_model": 0.6988,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "4-2",
+   "fav_goals": 4,
+   "won": true,
+   "pl": 0.6
   },
   {
    "date": "2026-12-17",
@@ -2445,11 +2445,11 @@
    "p_model": 0.7275,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-2",
+   "fav_goals": 0,
+   "won": false,
+   "pl": -10.0
   },
   {
    "date": "2026-12-17",
@@ -2464,11 +2464,11 @@
    "p_model": 0.6671,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "1-0",
+   "fav_goals": 1,
+   "won": true,
+   "pl": 1.0
   },
   {
    "date": "2026-12-17",
@@ -2483,11 +2483,11 @@
    "p_model": 0.8529,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "5-1",
+   "fav_goals": 5,
+   "won": true,
+   "pl": 0.3
   },
   {
    "date": "2026-12-17",
@@ -2502,11 +2502,11 @@
    "p_model": 0.8111,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-4",
+   "fav_goals": 4,
+   "won": true,
+   "pl": 0.8
   },
   {
    "date": "2026-12-17",
@@ -2521,11 +2521,11 @@
    "p_model": 0.6615,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
-   "score": null,
-   "fav_goals": null,
-   "won": null,
-   "pl": null
+   "status": "settled",
+   "score": "0-6",
+   "fav_goals": 6,
+   "won": true,
+   "pl": 1.5
   }
  ]
 }
