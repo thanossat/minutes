@@ -2,7 +2,8 @@
  "meta": {
   "date": "2026-12-18",
   "started": "2026-12-18T06:00:01.750833+02:00",
-  "scanned": 221
+  "scanned": 230,
+  "updated": "2026-12-18T15:15:02.476314+02:00"
  },
  "config": {
   "stake": 10.0,
@@ -2069,6 +2070,45 @@
    "reasons": [
     "μοντέλο 69% / αγορά 75%",
     "αντίπαλος χωρίς παθητικό σε 2/6"
+   ]
+  },
+  {
+   "match": "Μοράλο - Αθουάγα",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "kickoff": "21:00",
+   "fav": "Μοράλο",
+   "opp": "Αθουάγα",
+   "fav_side": "home",
+   "fav_1x2": 2.67,
+   "x": 2.85,
+   "opp_1x2": 2.72,
+   "over": 1.4,
+   "under": 2.75,
+   "p_fair": 0.6627,
+   "flag": "REJECT",
+   "url": "https://www.stoiximan.gr/apodoseis/moralo-athouaga/97193084/",
+   "p_model": 0.3935,
+   "lam": 0.5,
+   "fav_gf": [
+    0,
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   "opp_ga": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+   ],
+   "reasons": [
+    "μοντέλο 39% / αγορά 66%",
+    "φαβορί χωρίς γκολ σε 4/6",
+    "αντίπαλος χωρίς παθητικό σε 3/6"
    ]
   }
  ],
@@ -4421,6 +4461,25 @@
    "over": 1.24,
    "p_fair": 0.754,
    "p_model": 0.6886,
+   "flag": "REJECT",
+   "stake": 10.0,
+   "status": "pending",
+   "score": null,
+   "fav_goals": null,
+   "won": null,
+   "pl": null
+  },
+  {
+   "date": "2026-12-18",
+   "kickoff": "21:00",
+   "match": "Μοράλο - Αθουάγα",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "fav": "Μοράλο",
+   "fav_side": "home",
+   "fav_1x2": 2.67,
+   "over": 1.4,
+   "p_fair": 0.6627,
+   "p_model": 0.3935,
    "flag": "REJECT",
    "stake": 10.0,
    "status": "pending",
