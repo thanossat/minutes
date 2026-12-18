@@ -3,7 +3,7 @@
   "date": "2026-12-18",
   "time": "06:00",
   "scanned": 230,
-  "updated": "15:15"
+  "updated": "18:15"
  },
  "earlier": [],
  "config": {
@@ -3612,6 +3612,14 @@
    "p_high": null
   },
   {
+   "kickoff": "21:00",
+   "match": "Μοράλο - Αθουάγα",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1349
+  },
+  {
    "kickoff": "18:30",
    "match": "Νιούροζ - Αλ Τζαΐς",
    "league": "Ιράκ - Κύπελλο",
@@ -3778,14 +3786,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "21:00",
-   "match": "Μοράλο - Αθουάγα",
-   "league": "Ισπανία - Tercera Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1349
   },
   {
    "kickoff": "21:00",
