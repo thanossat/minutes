@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-19",
   "time": "06:00",
-  "scanned": 690,
-  "updated": "15:15"
+  "scanned": 708,
+  "updated": "18:15"
  },
  "earlier": [],
  "config": {
@@ -11608,6 +11608,22 @@
    "p_high": null
   },
   {
+   "kickoff": "19:30",
+   "match": "Μπνέι Γιεχούντα U19 - Χαποέλ Ρισόν Λεζιόν U19",
+   "league": "Ισραήλ - League U19",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:45",
+   "match": "Ρεάλ Χαέν - Γιουβεντούδ Τορεμολίνος",
+   "league": "Ισπανία - Primera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.183
+  },
+  {
    "kickoff": "18:30",
    "match": "Φόρτσουν - Γκάμπια Πορτς Οθόριτι",
    "league": "Γκάμπια - GFF League Division One",
@@ -11646,6 +11662,30 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
+  },
+  {
+   "kickoff": "18:30",
+   "match": "Εουρόπα Β' - Μπανταλόνα",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
+  },
+  {
+   "kickoff": "18:30",
+   "match": "CD Ντέριο - SD Εράνδιο",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
+  },
+  {
+   "kickoff": "18:30",
+   "match": "Γιοσετένσε - Πλάτζες ντε Καλβιά",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1452
   },
   {
    "kickoff": "18:30",
@@ -11707,7 +11747,7 @@
    "kickoff": "19:00",
    "match": "FC Saint-Paul-En-Jarez - Τρουά",
    "league": "Γαλλία - Coupe de France",
-   "status": "no_over_0_5",
+   "status": "no_1x2",
    "line": null,
    "p_high": null
   },
@@ -11777,6 +11817,62 @@
   },
   {
    "kickoff": "19:00",
+   "match": "Κολόνια Μοσκάρντο - Μέξικο FC",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Μπουνόλ - Τορεγιάνο",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1504
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Έιμπαρ Γ' - Αμούριο",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Ατλέτικο Πουλπιλένιο - Λος Γάρες",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Γκάζτε Μπεριάκ - Τσαντρέα",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1759
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Σαν Μπερτολόμ CF - Ρεάλ Ουνιόν ντε Τενερίφε",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1667
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Αλκούντια - Αντράτς",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:00",
    "match": "Γκάμπορον Γιουνάιτεντ - Τάουνσιπ Ρόλερς",
    "league": "Μποτσουάνα - Premiership",
    "status": "no_over_0_5",
@@ -11809,11 +11905,35 @@
   },
   {
    "kickoff": "19:30",
-   "match": "Μπνέι Γιεχούντα U19 - Χαποέλ Ρισόν Λεζιόν U19",
-   "league": "Ισραήλ - League U19",
+   "match": "Χιχόν Ιντουστρίαλ - Κολούνγκα",
+   "league": "Ισπανία - Tercera Division RFEF",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
+  },
+  {
+   "kickoff": "19:30",
+   "match": "CF Βιλανόβα I LA Γκέλτρου - Ατλέτικ Γέιδα",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1525
+  },
+  {
+   "kickoff": "19:30",
+   "match": "Γιάγουε - Κομίγιας",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:30",
+   "match": "Κάσπε - Ρόμπρες",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1772
   },
   {
    "kickoff": "19:30",
@@ -11822,14 +11942,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "19:45",
-   "match": "Ρεάλ Χαέν - Γιουβεντούδ Τορεμολίνος",
-   "league": "Ισπανία - Primera Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.183
   },
   {
    "kickoff": "20:00",
@@ -11851,9 +11963,17 @@
    "kickoff": "20:00",
    "match": "Εσπανιόλ Β' - Μανρέσα",
    "league": "Ισπανία - Segunda Division RFEF",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1935
+  },
+  {
+   "kickoff": "20:00",
+   "match": "Τόρεντ - CD Ουτιέλ",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1605
   },
   {
    "kickoff": "20:00",
@@ -11897,7 +12017,23 @@
   },
   {
    "kickoff": "20:30",
+   "match": "Stade Vervietois - Ροαγιάλ Εντέντ Ακρέν Λεσινέ",
+   "league": "Βέλγιο - Tweede Afdeling",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "20:30",
    "match": "Λα Καλαμίν - Κρόσινγκ Σέρμπεεκ",
+   "league": "Βέλγιο - Tweede Afdeling",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "20:30",
+   "match": "RC Χαντές - KRC Μαλίν",
    "league": "Βέλγιο - Tweede Afdeling",
    "status": "no_over_0_5",
    "line": null,
@@ -11918,6 +12054,14 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
+  },
+  {
+   "kickoff": "20:30",
+   "match": "AD Cala Pozuelo - Ποθουέλο ντε Αλαρκόν",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1732
   },
   {
    "kickoff": "20:30",
