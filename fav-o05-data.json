@@ -583,7 +583,8 @@
  "meta": {
   "date": "2026-12-19",
   "started": "2026-12-19T06:00:02.274590+02:00",
-  "scanned": 649
+  "scanned": 690,
+  "updated": "2026-12-19T15:15:02.158978+02:00"
  },
  "config": {
   "stake": 10.0,
@@ -5417,6 +5418,43 @@
    ],
    "reasons": [
     "μοντέλο 76% / αγορά 81%"
+   ]
+  },
+  {
+   "match": "Αλ Ραγιάν - Αλ Γουαχντά (ΗΑΕ)",
+   "league": "Διεθνή Συλλόγων - Qatar - UAE Super Shield",
+   "kickoff": "18:00",
+   "fav": "Αλ Ραγιάν",
+   "opp": "Αλ Γουαχντά (ΗΑΕ)",
+   "fav_side": "home",
+   "fav_1x2": 2.02,
+   "x": 3.6,
+   "opp_1x2": 3.25,
+   "over": 1.17,
+   "under": 4.6,
+   "p_fair": 0.7972,
+   "flag": "RISKY",
+   "url": "https://www.stoiximan.gr/apodoseis/al-ragian-al-gouaxda-iae/97419632/",
+   "p_model": 0.7947,
+   "lam": 1.58,
+   "fav_gf": [
+    0,
+    1,
+    2,
+    2,
+    1,
+    5
+   ],
+   "opp_ga": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    1
+   ],
+   "reasons": [
+    "μοντέλο 79% / αγορά 80%"
    ]
   }
  ],
@@ -11393,6 +11431,26 @@
    "p_fair": 0.8099,
    "p_model": 0.7575,
    "flag": "REJECT",
+   "stake": 10.0,
+   "status": "pending",
+   "score": null,
+   "fav_goals": null,
+   "won": null,
+   "pl": null,
+   "fav_blanks": 1
+  },
+  {
+   "date": "2026-12-19",
+   "kickoff": "18:00",
+   "match": "Αλ Ραγιάν - Αλ Γουαχντά (ΗΑΕ)",
+   "league": "Διεθνή Συλλόγων - Qatar - UAE Super Shield",
+   "fav": "Αλ Ραγιάν",
+   "fav_side": "home",
+   "fav_1x2": 2.02,
+   "over": 1.17,
+   "p_fair": 0.7972,
+   "p_model": 0.7947,
+   "flag": "RISKY",
    "stake": 10.0,
    "status": "pending",
    "score": null,
