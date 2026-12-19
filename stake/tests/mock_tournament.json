@@ -1,0 +1,21 @@
+{"data":{"slugTournament":{"name":"ATP Test","slug":"atp-test","category":{"name":"ATP","slug":"atp","sport":{"slug":"tennis","name":"Tennis"}},
+"fixtureList":[
+ {"id":"f1","slug":"123-big-fav-qualifier","name":"Big Fav - Qualifier","status":"active",
+  "data":{"startTime":"Tue, 01 Dec 2026 15:00:00 GMT","competitors":[{"name":"Big Fav"},{"name":"Qualifier"}]},
+  "eventStatus":{"matchStatus":"not_started","homeScore":null,"awayScore":null},
+  "groups":[{"name":"main","templates":[{"name":"Winner","markets":[{"id":"m1","name":"Winner","status":"active","specifiers":"",
+   "outcomes":[{"id":"o1","name":"Big Fav","active":true,"playable":true,"odds":1.02,"probabilities":0.975},
+               {"id":"o2","name":"Qualifier","active":true,"playable":true,"odds":19.0,"probabilities":0.025}]}]}]}]},
+ {"id":"f2","slug":"124-a-b","name":"A - B","status":"live",
+  "data":{"startTime":"Tue, 01 Dec 2026 12:00:00 GMT","competitors":[{"name":"A"},{"name":"B"}]},
+  "eventStatus":{"matchStatus":"2nd_set","homeScore":1,"awayScore":0},
+  "groups":[{"name":"main","templates":[{"name":"Winner","markets":[{"id":"m2","name":"Winner","status":"active","specifiers":"",
+   "outcomes":[{"id":"o3","name":"A","active":true,"playable":true,"odds":1.04,"probabilities":null},
+               {"id":"o4","name":"B","active":true,"playable":true,"odds":11.0,"probabilities":null}]}]}]}]},
+ {"id":"f3","slug":"125-c-d","name":"C - D","status":"active",
+  "data":{"startTime":"Tue, 01 Dec 2026 18:00:00 GMT","competitors":[{"name":"C"},{"name":"D"}]},
+  "eventStatus":null,
+  "groups":[{"name":"main","templates":[{"name":"Winner","markets":[{"id":"m3","name":"Winner","status":"active","specifiers":"",
+   "outcomes":[{"id":"o5","name":"C","active":true,"playable":true,"odds":1.5},
+               {"id":"o6","name":"D","active":true,"playable":true,"odds":2.5}]}]}]}]}
+]}}}

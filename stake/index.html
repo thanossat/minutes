@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Stake · χαμηλές αποδόσεις · Paper trading</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #0f172a; color: #e2e8f0; min-height: 100vh; line-height: 1.45; }
+  a { color: #38bdf8; }
+  .header { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); padding: 18px 24px; border-bottom: 2px solid #334155; }
+  .header h1 { font-size: 24px; color: #38bdf8; }
+  .header p { color: #94a3b8; font-size: 13px; margin-top: 4px; }
+  .container { padding: 20px 24px 48px; max-width: 1100px; margin: 0 auto; }
+  .totals { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .stat { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 14px 16px; }
+  .stat h3 { font-size: 11px; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; }
+  .stat .v { font-size: 26px; font-weight: 700; margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .stat .s { font-size: 12px; color: #64748b; margin-top: 2px; }
+  details.help, details.others { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 12px 16px; margin-bottom: 20px; }
+  details summary { cursor: pointer; color: #cbd5e1; font-weight: 600; }
+  details[open] summary { margin-bottom: 10px; }
+  .help p, .help li { font-size: 14px; color: #cbd5e1; margin: 6px 0; }
+  .help ul { padding-left: 20px; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 16px 18px; margin-bottom: 16px; }
+  .card.OK { border-left: 5px solid #4ade80; }
+  .card.RISKY { border-left: 5px solid #fbbf24; }
+  .card.NO_STATS { border-left: 5px solid #64748b; }
+  .card.REJECT { border-left: 5px solid #f87171; opacity: .85; }
+  .top { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: baseline; }
+  .match { font-size: 18px; font-weight: 700; }
+  .meta { font-size: 13px; color: #94a3b8; }
+  .badge { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+  .badge.OK { background: #14532d; color: #86efac; }
+  .badge.RISKY { background: #713f12; color: #fde68a; }
+  .badge.NO_STATS { background: #334155; color: #cbd5e1; }
+  .badge.REJECT { background: #7f1d1d; color: #fecaca; }
+  .reasons { font-size: 13px; color: #fca5a5; margin-top: 6px; }
+  .card.RISKY .reasons { color: #fde68a; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 12px; }
+  @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } .container { padding: 14px; } }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+  th { text-align: left; color: #94a3b8; font-weight: 600; font-size: 12px; padding: 4px 6px; border-bottom: 1px solid #334155; }
+  td { padding: 5px 6px; border-bottom: 1px solid #263348; }
+  td.num, th.num { text-align: right; }
+  .pos { color: #4ade80; } .neg { color: #f87171; } .zero { color: #cbd5e1; }
+  .section-title { font-size: 12px; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+  .form { font-size: 13px; color: #cbd5e1; }
+  .form .row { margin: 3px 0; }
+  .chips span { display: inline-block; min-width: 24px; text-align: center; border-radius: 6px; padding: 1px 5px; margin: 1px; font-size: 12px; background: #334155; }
+  .chips span.over { background: #7f1d1d; color: #fecaca; }
+  .foot { font-size: 12px; color: #94a3b8; margin-top: 10px; }
+  .alt { font-size: 13px; color: #94a3b8; margin-top: 10px; border-top: 1px dashed #334155; padding-top: 8px; }
+  .warn { background: #1e293b; border: 1px solid #713f12; color: #fde68a; border-radius: 12px; padding: 12px 16px; font-size: 13px; margin-top: 24px; }
+  .empty { color: #94a3b8; padding: 24px; text-align: center; background: #1e293b; border-radius: 12px; }
+  .others table td { font-size: 13px; }
+  .filter { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+  .filter button { background: #1e293b; color: #cbd5e1; border: 1px solid #334155; border-radius: 8px; padding: 6px 12px; font-size: 13px; cursor: pointer; font-family: inherit; }
+  .filter button.on { border-color: #38bdf8; color: #38bdf8; }
+
+  .views { display: flex; gap: 8px; margin-bottom: 18px; }
+  .views button { flex: 1; background: #1e293b; color: #94a3b8; border: 1px solid #334155; border-radius: 10px; padding: 10px; font-size: 15px; font-weight: 600; cursor: pointer; font-family: inherit; }
+  .views button.on { background: #0c4a6e; color: #7dd3fc; border-color: #38bdf8; }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .tab { background: #1e293b; color: #94a3b8; border: 1px solid #334155; border-radius: 8px; padding: 7px 14px; font-size: 14px; cursor: pointer; font-family: inherit; }
+  .tab.active { background: #0c4a6e; color: #7dd3fc; border-color: #38bdf8; }
+  .days { display: flex; flex-direction: column; gap: 10px; margin: 8px 0 24px; }
+  .day { background: #1e293b; border: 1px solid #334155; border-radius: 12px; overflow: hidden; }
+  .day-head { display: flex; align-items: center; gap: 12px; padding: 13px 16px; cursor: pointer; user-select: none; }
+  .day-head:hover { background: #24324a; }
+  .chevron { color: #64748b; font-size: 13px; transition: transform .15s; width: 14px; }
+  .day.open .chevron { transform: rotate(90deg); color: #38bdf8; }
+  .day-date { font-size: 15px; font-weight: 600; }
+  .day-dow { color: #64748b; font-weight: 400; font-size: 13px; margin-left: 6px; }
+  .day-spacer { flex: 1; }
+  .day-sum { font-size: 14px; font-variant-numeric: tabular-nums; display: flex; gap: 10px; align-items: center; }
+  .day-sum .w { color: #4ade80; font-weight: 700; } .day-sum .l { color: #f87171; font-weight: 700; } .day-sum .p { color: #64748b; }
+  .day-body { display: none; border-top: 1px solid #334155; overflow-x: auto; }
+  .day.open .day-body { display: block; }
+  .day-body table td, .day-body table th { padding: 8px 10px; white-space: nowrap; }
+  .day-foot { padding: 10px 16px; border-top: 1px solid #334155; background: #172032; font-size: 13px; color: #94a3b8; text-align: right; }
+  .sc { display: inline-block; border-radius: 6px; padding: 2px 8px; font-weight: 700; font-size: 12px; }
+  .sc.sweet, .sc.draw { background: #0f2a1e; color: #4ade80; } .sc.high { background: #2e1414; color: #f87171; }
+  .sc.zero, .sc.void { background: #0f172a; color: #cbd5e1; } .sc.pending { background: #0f172a; color: #64748b; }
+  .mini { font-size: 11px; padding: 1px 6px; }
+  .group-title { font-size: 15px; color: #cbd5e1; margin: 18px 0 10px; display: flex; gap: 8px; align-items: center; font-weight: 600; }
+  .nav { display: flex; gap: 8px; margin-top: 10px; }
+  .nav a { text-decoration: none; background: #1e293b; color: #94a3b8; border: 1px solid #334155; border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; }
+  .nav a.on { background: #0c4a6e; color: #7dd3fc; border-color: #38bdf8; }
+  .kv { display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; margin-top: 8px; }
+  .kv b { font-variant-numeric: tabular-nums; }
+  .card.OK .reasons { color: #86efac; }
+  .sc.won { background: #0f2a1e; color: #4ade80; } .sc.lost { background: #2e1414; color: #f87171; }
+  .chips span.zero0 { background: #7f1d1d; color: #fecaca; }
+</style>
+<style>
+  .tbl { background: #1e293b; border: 1px solid #334155; border-radius: 12px; overflow-x: auto; margin-bottom: 20px; }
+  .tbl table td, .tbl table th { padding: 8px 10px; white-space: nowrap; }
+  .tbl td.wrap { white-space: normal; min-width: 180px; }
+  .live { color: #f87171; font-weight: 700; font-size: 11px; }
+  .muted { color: #64748b; font-size: 12px; }
+  .sc.review { background: #3b2f0b; color: #fde68a; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Stake · χαμηλές αποδόσεις</h1>
+  <p>Όγκος για VIP με αποδόσεις 1.01–1.05 · μόνο ανάλυση και paper trading · <span id="stamp">φόρτωση…</span></p>
+  <div class="nav"><a href="../middle-x.html">Middle + Χ</a><a href="../fav-o05.html">Φαβορί O0.5</a></div>
+  <script src="../nav.js"></script>
+</div>
+<div class="container">
+  <div class="views"><button id="v-today" class="on">Σημερινή σάρωση</button><button id="v-res">Αποτελέσματα</button></div>
+  <div id="todayView">
+    <div class="totals" id="totals"></div>
+    <details class="help">
+      <summary>Πώς διαβάζεται η σελίδα</summary>
+      <p>Κάθε πρωί σαρώνονται όλα τα αθλήματα της Stake και καταγράφεται κάθε επιλογή με απόδοση στο εύρος <span id="range"></span> (κύριες αγορές).</p>
+      <p><b>Κόστος %</b>: πόσο αναμένεται να χάνεται ανά πόνταρισμα = 1 − πιθανότητα × απόδοση. Η πιθανότητα είναι αυτή που δίνει η Stake, ή της αγοράς χωρίς το περιθώριο.</p>
+      <p><b>Κόστος / 1k VIP</b>: αναμενόμενο κόστος για 1.000 μονάδες VIP wager (τα αθλητικά μετράνε 3x, άρα 333 πραγματικός τζίρος).</p>
+      <p><b>1 ήττα =</b>: πόσες νίκες σβήνει μία ήττα. Στο 1.01 είναι 100.</p>
+      <p>Στα Αποτελέσματα, το κρίσιμο είναι <b>πραγματικό ποσοστό &gt; απαιτούμενο</b>. Αν είναι κάτω, ο όγκος από εκεί κοστίζει περισσότερο από όσο δείχνει η αγορά.</p>
+    </details>
+    <div class="filter" id="sfilter"></div>
+    <div class="filter" id="bfilter"></div>
+    <div class="tbl" id="todayTbl"></div>
+  </div>
+  <div id="resView" style="display:none">
+    <div class="filter" id="rsfilter"></div>
+    <div class="totals" id="rtotals"></div>
+    <div class="section-title">Ανά απόδοση</div>
+    <div class="tbl" id="byBand"></div>
+    <div class="section-title">Ανά άθλημα</div>
+    <div class="tbl" id="bySport"></div>
+    <div class="tabs" id="year-tabs"></div>
+    <div class="tabs" id="month-tabs"></div>
+    <div class="days" id="days"></div>
+    <p class="foot">1 μονάδα ανά επιλογή, με την απόδοση της πρώτης καταγραφής. Αυτόματο κλείσιμο μόνο για απλές αγορές πλήρους αγώνα· οι υπόλοιπες μένουν «έλεγχος».</p>
+  </div>
+  <div class="warn">Εξερεύνηση: η κρίση γίνεται μόνο μετά από αρκετές καταγραφές. Στις μικρές αποδόσεις μία αποτυχία σβήνει πολλές επιτυχίες. Καμία τοποθέτηση στοιχήματος.</div>
+</div>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const MONTH_NAMES = ["", "Ιαν", "Φεβ", "Μαρ", "Απρ", "Μάι", "Ιούν", "Ιούλ", "Αύγ", "Σεπ", "Οκτ", "Νοέ", "Δεκ"];
+const DOW = ["Κυρ", "Δευ", "Τρί", "Τετ", "Πέμ", "Παρ", "Σάβ"];
+const band = o => o <= 1.01 ? "1.01" : o <= 1.02 ? "1.02" : o <= 1.03 ? "1.03" : "1.04–1.05";
+const BANDS = ["1.01", "1.02", "1.03", "1.04–1.05"];
+const units = v => `<span class="${v > 0.004 ? "pos" : v < -0.004 ? "neg" : "zero"}">${v > 0 ? "+" : ""}${v.toFixed(2)} u</span>`;
+const RES = { win: ["won", "W"], loss: ["lost", "L"], void: ["void", "V"], review: ["review", "έλεγχος"], pending: ["pending", "…"] };
+let D = null, SPORT = "ALL", BAND = "ALL", RSPORT = "ALL", selYear = null, selMonth = null; const expanded = new Set();
+
+function btns(el, list, cur, set) {
+  const e = document.getElementById(el);
+  e.innerHTML = list.map(([k, t]) => `<button class="${k === cur ? "on" : ""}" data-k="${esc(k)}">${t}</button>`).join("");
+  e.querySelectorAll("button").forEach(b => b.onclick = () => set(b.dataset.k));
+}
+function stat(t, v, s) { return `<div class="stat"><h3>${t}</h3><div class="v">${v}</div>${s ? `<div class="s">${s}</div>` : ""}</div>`; }
+
+function renderToday() {
+  const m = D.meta, cf = D.config;
+  document.getElementById("stamp").textContent = m.last_scan ? `σάρωση ${m.date} · τελευταία ${m.last_scan}` : "καμία σάρωση ακόμα";
+  document.getElementById("range").textContent = `${cf.odds_range[0]}–${cf.odds_range[1]}`;
+  const all = D.today;
+  const sports = [...new Set(all.map(r => r.sport))].sort();
+  btns("sfilter", [["ALL", `Όλα (${all.length})`], ...sports.map(s => [s, `${s} (${all.filter(r => r.sport === s).length})`])], SPORT, k => { SPORT = k; renderToday(); });
+  btns("bfilter", [["ALL", "Κάθε απόδοση"], ...BANDS.map(b => [b, "@" + b])], BAND, k => { BAND = k; renderToday(); });
+  const rows = all.filter(r => (SPORT === "ALL" || r.sport === SPORT) && (BAND === "ALL" || band(r.odds) === BAND));
+  const cheap = rows.length ? Math.min(...rows.map(r => r.cost_pct)) : null;
+  document.getElementById("totals").innerHTML =
+    stat("Επιλογές", rows.length, `${sports.length} αθλήματα`) +
+    stat("Live τη στιγμή της σάρωσης", rows.filter(r => r.live).length) +
+    stat("Φθηνότερο κόστος", cheap == null ? "—" : cheap.toFixed(2) + "%", "ανά πόνταρισμα") +
+    stat("Μέσο κόστος", rows.length ? (rows.reduce((a, r) => a + r.cost_pct, 0) / rows.length).toFixed(2) + "%" : "—");
+  document.getElementById("todayTbl").innerHTML = rows.length ? `<table><tr><th>Έναρξη</th><th>Άθλημα</th><th>Αγώνας</th><th>Αγορά · επιλογή</th>
+    <th class="num">Απόδοση</th><th class="num">Κόστος %</th><th class="num">Κόστος / 1k VIP</th><th class="num">1 ήττα =</th></tr>` +
+    rows.map(r => `<tr><td>${esc((r.kickoff || "").slice(11))}${r.live ? ` <span class="live">LIVE ${esc(r.score_at_pick)}</span>` : ""}</td>
+      <td>${esc(r.sport)}<div class="muted">${esc(r.category)}</div></td>
+      <td class="wrap"><a href="${esc(r.fixture_url)}" target="_blank" rel="noopener">${esc(r.fixture)}</a><div class="muted">${esc(r.tournament)}</div></td>
+      <td class="wrap">${esc(r.market)} ${esc(r.specifiers)}<div><b>${esc(r.selection)}</b></div></td>
+      <td class="num"><b>${r.odds.toFixed(2)}</b></td><td class="num">${r.cost_pct.toFixed(2)}</td>
+      <td class="num">${(1000 / cf.vip_mult * r.cost_pct / 100).toFixed(2)}</td><td class="num">${Math.round(1 / (r.odds - 1))} νίκες</td></tr>`).join("") + "</table>"
+    : `<div class="empty">Καμία επιλογή για αυτό το φίλτρο.</div>`;
+}
+
+function agg(rows) {
+  const a = { n: 0, w: 0, l: 0, v: 0, pnl: 0, need: 0, exp: 0 };
+  rows.forEach(r => {
+    if (r.result === "win") { a.w++; a.pnl += r.odds - 1; } else if (r.result === "loss") { a.l++; a.pnl -= 1; } else if (r.result === "void") a.v++; else return;
+    a.n++; if (r.result !== "void") { a.need += 1 / r.odds; a.exp += (r.stake_p || r.fair_p || 0); }
+  });
+  const d = a.w + a.l; a.hit = d ? a.w / d : null; a.needp = d ? a.need / d : null; a.expp = d ? a.exp / d : null; a.dec = d; return a;
+}
+function aggTable(groups) {
+  const rows = groups.map(([k, rs]) => [k, agg(rs)]).filter(([, a]) => a.n);
+  if (!rows.length) return `<div class="empty">Κανένα κλεισμένο ακόμα.</div>`;
+  const p = v => v == null ? "—" : (v * 100).toFixed(2) + "%";
+  return `<table><tr><th></th><th class="num">n</th><th class="num">W-L-V</th><th class="num">Πραγματικό</th><th class="num">Απαιτούμενο</th><th class="num">Αγορά</th><th class="num">P&amp;L</th><th class="num">VIP μονάδες</th></tr>` +
+    rows.map(([k, a]) => `<tr><td>${esc(k)}</td><td class="num">${a.n}</td><td class="num">${a.w}-${a.l}-${a.v}</td>
+      <td class="num ${a.hit != null && a.hit >= a.needp ? "pos" : "neg"}">${p(a.hit)}</td><td class="num">${p(a.needp)}</td><td class="num">${p(a.expp)}</td>
+      <td class="num">${units(a.pnl)}</td><td class="num">${a.dec * D.config.vip_mult}</td></tr>`).join("") + "</table>";
+}
+
+function renderRes() {
+  const all = D.results.concat(D.today.filter(r => r.result === "pending"));
+  const sports = [...new Set(all.map(r => r.sport))].sort();
+  btns("rsfilter", [["ALL", "Όλα"], ...sports.map(s => [s, s])], RSPORT, k => { RSPORT = k; renderRes(); });
+  const rows = all.filter(r => RSPORT === "ALL" || r.sport === RSPORT);
+  const a = agg(rows);
+  const pend = rows.filter(r => r.result === "pending").length, rev = rows.filter(r => r.result === "review").length;
+  document.getElementById("rtotals").innerHTML =
+    stat("Κλεισμένα", a.n, `${a.w}-${a.l}-${a.v} · ανοιχτά ${pend} · έλεγχος ${rev}`) +
+    stat("Πραγματικό ποσοστό", a.hit == null ? "—" : (a.hit * 100).toFixed(2) + "%", a.needp == null ? "" : `απαιτούμενο ${(a.needp * 100).toFixed(2)}%`) +
+    stat("P&amp;L", units(a.pnl), "1 μονάδα / επιλογή") +
+    stat("VIP μονάδες", a.dec * D.config.vip_mult, "τζίρος × 3");
+  document.getElementById("byBand").innerHTML = aggTable(BANDS.map(b => ["@" + b, rows.filter(r => band(r.odds) === b)]));
+  document.getElementById("bySport").innerHTML = aggTable(sports.filter(s => RSPORT === "ALL" || s === RSPORT).map(s => [s, rows.filter(r => r.sport === s)]));
+  const dated = rows.filter(r => r.date);
+  const years = [...new Set(dated.map(r => +r.date.slice(0, 4)))].sort();
+  if (!years.includes(selYear)) selYear = years.at(-1) ?? null;
+  const months = [...new Set(dated.filter(r => +r.date.slice(0, 4) === selYear).map(r => +r.date.slice(5, 7)))].sort((x, y) => x - y);
+  if (!months.includes(selMonth)) selMonth = months.at(-1) ?? null;
+  document.getElementById("year-tabs").innerHTML = years.map(y => `<button class="tab ${y === selYear ? "active" : ""}" data-y="${y}">${y}</button>`).join("");
+  document.getElementById("month-tabs").innerHTML = months.map(m => `<button class="tab ${m === selMonth ? "active" : ""}" data-m="${m}">${MONTH_NAMES[m]}</button>`).join("");
+  document.querySelectorAll("#year-tabs .tab").forEach(b => b.onclick = () => { selYear = +b.dataset.y; selMonth = null; renderRes(); });
+  document.querySelectorAll("#month-tabs .tab").forEach(b => b.onclick = () => { selMonth = +b.dataset.m; renderRes(); });
+  const inMonth = dated.filter(r => +r.date.slice(0, 4) === selYear && +r.date.slice(5, 7) === selMonth);
+  const days = [...new Set(inMonth.map(r => r.date))].sort().reverse();
+  document.getElementById("days").innerHTML = days.length ? days.map(d => {
+    const rs = inMonth.filter(r => r.date === d), x = agg(rs), dt = new Date(d + "T12:00:00");
+    return `<div class="day ${expanded.has(d) ? "open" : ""}" data-d="${d}"><div class="day-head"><span class="chevron">▶</span>
+      <span class="day-date">${dt.getDate()} ${MONTH_NAMES[dt.getMonth() + 1]}<span class="day-dow">${DOW[dt.getDay()]}</span></span><span class="day-spacer"></span>
+      <span class="day-sum"><span class="w">${x.w}W</span><span class="l">${x.l}L</span><span class="p">${rs.length - x.n} ανοιχτά/έλεγχος</span>${units(x.pnl)}</span></div>
+      <div class="day-body"><table><tr><th>Άθλημα</th><th>Αγώνας</th><th>Επιλογή</th><th class="num">Απόδοση</th><th>Σκορ</th><th>Αποτέλεσμα</th></tr>` +
+      rs.map(r => `<tr><td>${esc(r.sport)}</td><td><a href="${esc(r.fixture_url)}" target="_blank" rel="noopener">${esc(r.fixture)}</a></td>
+        <td>${esc(r.market)} ${esc(r.specifiers)} · <b>${esc(r.selection)}</b></td><td class="num">${r.odds.toFixed(2)}</td>
+        <td>${esc(r.final_score || "")}</td><td><span class="sc ${RES[r.result][0]} mini" title="${esc(r.settle_note || "")}">${RES[r.result][1]}</span></td></tr>`).join("") +
+      `</table></div></div>`;
+  }).join("") : `<div class="empty">Καμία καταγραφή.</div>`;
+  document.querySelectorAll(".day-head").forEach(h => h.onclick = () => { const d = h.parentElement.dataset.d; expanded.has(d) ? expanded.delete(d) : expanded.add(d); h.parentElement.classList.toggle("open"); });
+}
+
+function showView(v) {
+  document.getElementById("todayView").style.display = v === "today" ? "" : "none";
+  document.getElementById("resView").style.display = v === "res" ? "" : "none";
+  document.getElementById("v-today").classList.toggle("on", v === "today");
+  document.getElementById("v-res").classList.toggle("on", v === "res");
+  if (v === "res") renderRes();
+}
+document.getElementById("v-today").onclick = () => { showView("today"); history.replaceState(null, "", "#"); };
+document.getElementById("v-res").onclick = () => { showView("res"); history.replaceState(null, "", "#results"); };
+fetch("data.json?t=" + Date.now()).then(r => r.json()).then(d => { D = d; renderToday(); if (location.hash === "#results") showView("res"); })
+  .catch(() => { document.getElementById("stamp").textContent = "δεν υπάρχουν ακόμα δεδομένα"; document.getElementById("todayTbl").innerHTML = '<div class="empty">Η πρώτη σάρωση δεν έχει γίνει ακόμα.</div>'; });
+</script>
+</body>
+</html>
