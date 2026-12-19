@@ -108,6 +108,7 @@
     <div class="filter" id="rrange"></div>
     <div class="totals" id="rtotals"></div>
     <div class="section-title">Ανά απόδοση Over 0.5 (διακανονισμένα, τρέχον φίλτρο)</div>
+    <p class="foot" style="margin:0 0 6px">«Χρειάζεται» = το ποσοστό επιτυχίας που βγάζει μηδέν με αυτές τις αποδόσεις (1 ÷ απόδοση). Πράσινη επιτυχία = πάνω από αυτό, άρα κέρδος.</p>
     <div id="buckets" style="margin-bottom:20px"></div>
     <div class="tabs" id="year-tabs"></div>
     <div class="tabs" id="month-tabs"></div>
@@ -203,10 +204,11 @@ function renderRes() {
   ].map(([h, v, s]) => `<div class="stat"><h3>${h}</h3><div class="v">${v}</div><div class="s">${s}</div></div>`).join("");
   const B = [[1, 1.15], [1.15, 1.25], [1.25, 1.35], [1.35, 1.5], [1.5, 1.7], [1.7, 99]];
   const bs = RFLAG === "ALL" ? D.results : D.results.filter(r => r.flag === RFLAG);
-  document.getElementById("buckets").innerHTML = `<table><tr><th>Απόδοση</th><th class="num">Αγώνες</th><th class="num">Επιτυχία</th><th class="num">Αγορά</th><th class="num">Μοντέλο</th><th class="num">P/L</th><th class="num">Απόδοση</th></tr>${
+  document.getElementById("buckets").innerHTML = `<table><tr><th>Απόδοση</th><th class="num">Αγώνες</th><th class="num">Επιτυχία</th><th class="num">Χρειάζεται</th><th class="num">Αγορά</th><th class="num">Μοντέλο</th><th class="num">P/L</th><th class="num">Απόδοση</th></tr>${
     B.map(([lo, hi]) => { const rs = bs.filter(r => r.over >= lo && r.over < hi), x = tally(rs), s = rs.filter(r => r.status === "settled");
       const pm = s.filter(r => r.p_model != null);
-      return `<tr><td>${lo.toFixed(2)}–${hi > 9 ? "" : hi.toFixed(2)}</td><td class="num">${x.settled}</td><td class="num">${x.settled ? (100 * x.w / x.settled).toFixed(0) + "%" : "—"}</td>
+      const need = s.length ? s.reduce((a, r) => a + 1 / r.over, 0) / s.length : null, hit = x.settled ? x.w / x.settled : null;
+      return `<tr><td>${lo.toFixed(2)}–${hi > 9 ? "" : hi.toFixed(2)}</td><td class="num">${x.settled}</td><td class="num ${hit == null ? "" : hit >= need ? "pos" : "neg"}">${hit == null ? "—" : (100 * hit).toFixed(0) + "%"}</td><td class="num">${need == null ? "—" : (100 * need).toFixed(0) + "%"}</td>
         <td class="num">${x.avgFair != null ? (100 * x.avgFair).toFixed(0) + "%" : "—"}</td><td class="num">${pm.length ? (100 * pm.reduce((a, r) => a + r.p_model, 0) / pm.length).toFixed(0) + "%" : "—"}</td>
         <td class="num">${x.settled ? money(x.pl) : "—"}</td><td class="num">${x.stake ? (100 * x.pl / x.stake).toFixed(1) + "%" : "—"}</td></tr>`; }).join("")}</table>`;
   const years = [...new Set(all.map(r => +r.date.slice(0, 4)))].sort();
