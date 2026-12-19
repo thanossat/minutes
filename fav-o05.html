@@ -106,7 +106,9 @@
   <div id="resView" style="display:none">
     <div class="filter" id="rfilter"></div>
     <div class="filter" id="rrange"></div>
+    <div class="filter" id="rseg"></div>
     <div class="totals" id="rtotals"></div>
+    <div id="analysis"></div>
     <div class="section-title">Ανά απόδοση Over 0.5 (διακανονισμένα, τρέχον φίλτρο)</div>
     <p class="foot" style="margin:0 0 6px">«Χρειάζεται» = το ποσοστό επιτυχίας που βγάζει μηδέν με αυτές τις αποδόσεις (1 ÷ απόδοση). Πράσινη επιτυχία = πάνω από αυτό, άρα κέρδος· κόκκινη = κάτω. <b>*</b> = λιγότεροι από 30 αγώνες, ακόμα τύχη, χωρίς χρώμα. Για απόφαση «κόβω αυτό το εύρος» θέλει 50+.</p>
     <div id="buckets" style="margin-bottom:20px; overflow-x:auto"></div>
@@ -174,9 +176,21 @@ function render() {
 
 const MONTH_NAMES = ["Ιανουάριος","Φεβρουάριος","Μάρτιος","Απρίλιος","Μάιος","Ιούνιος","Ιούλιος","Αύγουστος","Σεπτέμβριος","Οκτώβριος","Νοέμβριος","Δεκέμβριος"];
 const DOW = ["Κυρ","Δευ","Τρί","Τετ","Πέμ","Παρ","Σάβ"];
+// Segments (same definitions as fav_analysis.py).
+const SEGS = [
+  ["all", "Όλα τα φαβορί", r => true],
+  ["clear", "Καθαρό (1Χ2 < 2.00)", r => r.fav_1x2 < 2.0],
+  ["marginal", "Οριακό (1Χ2 ≥ 2.00)", r => r.fav_1x2 >= 2.0],
+  ["home", "Εντός", r => r.fav_side === "home"],
+  ["away", "Εκτός", r => r.fav_side === "away"],
+  ["form_good", "Σκόραρε 5–6/6", r => r.fav_blanks != null && r.fav_blanks <= 1],
+  ["form_bad", "Χωρίς γκολ σε 2+/6", r => r.fav_blanks != null && r.fav_blanks >= 2],
+];
+let RSEG = "all";
+const segFn = () => (SEGS.find(x => x[0] === RSEG) || SEGS[0])[2];
 function rrows() {
-  const [lo, hi] = D.config.odds_range;
-  return D.results.filter(r => (RFLAG === "ALL" || r.flag === RFLAG) && (RANGE === "ALL" || (r.over >= lo && r.over <= hi)));
+  const [lo, hi] = D.config.odds_range, f = segFn();
+  return D.results.filter(r => (RFLAG === "ALL" || r.flag === RFLAG) && (RANGE === "ALL" || (r.over >= lo && r.over <= hi)) && f(r));
 }
 function tally(rows) {
   const s = rows.filter(r => r.status === "settled"), w = s.filter(r => r.won).length;
@@ -194,6 +208,9 @@ function renderRes() {
     .map(([k, t]) => `<button class="${RANGE === k ? "on" : ""}" data-r="${k}">${t}</button>`).join("");
   document.querySelectorAll("#rfilter button").forEach(b => b.onclick = () => { RFLAG = b.dataset.k; renderRes(); });
   document.querySelectorAll("#rrange button").forEach(b => b.onclick = () => { RANGE = b.dataset.r; renderRes(); });
+  document.getElementById("rseg").innerHTML = SEGS.map(([k, t]) => `<button class="${RSEG === k ? "on" : ""}" data-s="${k}">${t}</button>`).join("");
+  document.querySelectorAll("#rseg button").forEach(b => b.onclick = () => { RSEG = b.dataset.s; renderRes(); });
+  renderAnalysis();
   const all = rrows(), t = tally(all);
   document.getElementById("rtotals").innerHTML = [
     ["Σύνολο P/L", money(t.pl), `${t.settled} διακανονισμένα`],
@@ -203,7 +220,7 @@ function renderRes() {
     ["Εκκρεμούν", t.pending, ""],
   ].map(([h, v, s]) => `<div class="stat"><h3>${h}</h3><div class="v">${v}</div><div class="s">${s}</div></div>`).join("");
   const B = [[1, 1.15], [1.15, 1.25], [1.25, 1.35], [1.35, 1.5], [1.5, 1.7], [1.7, 99]];
-  const bs = RFLAG === "ALL" ? D.results : D.results.filter(r => r.flag === RFLAG);
+  const bs = D.results.filter(r => (RFLAG === "ALL" || r.flag === RFLAG) && segFn()(r));
   document.getElementById("buckets").innerHTML = `<table><tr><th>Απόδοση</th><th class="num">Αγώνες</th><th class="num">Επιτυχία</th><th class="num">Χρειάζεται</th><th class="num">Απόδοση</th><th class="num">P/L</th><th class="num">Αγορά</th><th class="num">Μοντέλο</th></tr>${
     B.map(([lo, hi]) => { const rs = bs.filter(r => r.over >= lo && r.over < hi), x = tally(rs), s = rs.filter(r => r.status === "settled");
       const pm = s.filter(r => r.p_model != null);
@@ -242,6 +259,20 @@ function renderRes() {
   document.querySelectorAll(".day-head").forEach(h => h.onclick = () => {
     const node = h.parentElement, ds = node.dataset.date;
     expanded.has(ds) ? expanded.delete(ds) : expanded.add(ds); node.classList.toggle("open"); });
+}
+const VERDICT = { profit: ["pos", "κέρδος με ασφάλεια"], loss: ["neg", "ζημιά με ασφάλεια"], open: ["", "ακόμα αβέβαιο"] };
+function renderAnalysis() {
+  const a = D.analysis, el = document.getElementById("analysis");
+  if (!a) { el.innerHTML = ""; return; }
+  const rows = a.cells.filter(c => c.n >= a.min_n);
+  el.innerHTML = `<details class="help"><summary>Αυτόματη ανάλυση · ${esc(a.updated)} · ${rows.length} κατηγορίες με ${a.min_n}+ αγώνες</summary>
+    <p>Όλοι οι καταγεγραμμένοι αγώνες (κάθε σημαία). «Ασφάλεια» = το εύρος της επιτυχίας (σε παρένθεση, 99%) είναι ολόκληρο πάνω ή κάτω από αυτό που «χρειάζεται» η απόδοση. Αυστηρό όριο, γιατί συγκρίνονται πολλές κατηγορίες και κάποια θα «φαινόταν» καλή από τύχη.</p>
+    ${rows.length ? `<div style="overflow-x:auto"><table><tr><th>Κατηγορία</th><th>Απόδοση</th><th class="num">Αγώνες</th><th class="num">Επιτυχία</th><th class="num">Χρειάζεται</th><th class="num">ROI</th><th>Κρίση</th></tr>${
+      rows.map(c => `<tr><td>${esc(c.seg_name)}</td><td style="white-space:nowrap">${esc(c.bucket)}</td><td class="num">${c.n}</td>
+        <td class="num">${(100 * c.hit).toFixed(0)}% <span class="meta">(${(100 * c.lo).toFixed(0)}–${(100 * c.hi).toFixed(0)})</span></td>
+        <td class="num">${(100 * c.need).toFixed(0)}%</td><td class="num ${c.roi >= 0 ? "pos" : "neg"}">${(100 * c.roi).toFixed(1)}%</td>
+        <td><span class="${VERDICT[c.verdict][0]}">${VERDICT[c.verdict][1]}</span></td></tr>`).join("")}</table></div>`
+      : `<p>Καμία κατηγορία δεν έχει ακόμα ${a.min_n} αγώνες.</p>`}</details>`;
 }
 function showView(v) {
   document.getElementById("todayView").style.display = v === "today" ? "" : "none";
