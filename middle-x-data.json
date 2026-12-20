@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-20",
   "time": "06:00",
-  "scanned": 544,
-  "updated": null
+  "scanned": 580,
+  "updated": "15:15"
  },
  "earlier": [],
  "config": {
@@ -7144,8 +7144,472 @@
   },
   {
    "kickoff": "15:30",
+   "match": "Φολγκόρε Καρατέζε - Οσπιταλέτο",
+   "league": "Ιταλία - Serie C",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1516
+  },
+  {
+   "kickoff": "15:30",
+   "match": "Ουνιόν Μπρέσια - Λουμεζάνε",
+   "league": "Ιταλία - Serie C",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1214
+  },
+  {
+   "kickoff": "15:30",
+   "match": "Προ Βερτσέλι - Αλμπινολέφε",
+   "league": "Ιταλία - Serie C",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1253
+  },
+  {
+   "kickoff": "15:30",
+   "match": "Στέλενμπος - Μαμελόντι Σάνταουνς",
+   "league": "Νότια Αφρική - Premiership",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1343
+  },
+  {
+   "kickoff": "15:30",
+   "match": "Ρίτσαρντς Μπέι - Σιουέλελε FC",
+   "league": "Νότια Αφρική - Premiership",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.136
+  },
+  {
+   "kickoff": "15:45",
+   "match": "Λιόν - Νανσί",
+   "league": "Γαλλία - Coupe de France",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1326
+  },
+  {
+   "kickoff": "15:45",
+   "match": "Βαλενσιέν - Λιλ",
+   "league": "Γαλλία - Coupe de France",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1406
+  },
+  {
+   "kickoff": "16:00",
+   "match": "Νότιγχαμ Φόρεστ - Έβερτον",
+   "league": "Αγγλία - Premier League",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1386
+  },
+  {
+   "kickoff": "16:00",
+   "match": "Μπράιτον - Ίπσουιτς",
+   "league": "Αγγλία - Premier League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1325
+  },
+  {
+   "kickoff": "16:00",
+   "match": "Τορίνο - Κάλιαρι",
+   "league": "Ιταλία - Serie A",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1358
+  },
+  {
+   "kickoff": "16:00",
+   "match": "Γουέλντστοουν - Μπάροου",
+   "league": "Αγγλία - National League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.121
+  },
+  {
+   "kickoff": "16:00",
+   "match": "Ντίναμο Ζάγκρεμπ - Χάιντουκ Σπλιτ",
+   "league": "Κροατία - HNL",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1417
+  },
+  {
+   "kickoff": "16:00",
+   "match": "Λεϊσόες - Φαρένσε",
+   "league": "Πορτογαλία - Liga 2",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1528
+  },
+  {
+   "kickoff": "16:15",
+   "match": "Κισβάρντα - ΜΤΚ",
+   "league": "Ουγγαρία - NB I",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.121
+  },
+  {
+   "kickoff": "16:30",
+   "match": "Φράιμπουργκ - Στουτγκάρδη",
+   "league": "Γερμανία - Bundesliga",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1284
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Αρένας Κλαμπ ντε Γκέτσο - Ουνιονίστας ντε Σαλαμάνκα",
+   "league": "Ισπανία - Primera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Αντεκέρα - Άγκιλας",
+   "league": "Ισπανία - Primera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1582
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Ουέσκα - Ρεάλ Μαδρίτης Β'",
+   "league": "Ισπανία - Primera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Καλαμότσα - Μπαρτσελόνα Β'",
+   "league": "Ισπανία - Segunda Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1667
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Ομόνοια - Άρης Λεμεσού",
+   "league": "Κύπρος - Cyprus League by Stoiximan",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.121
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Φάφε - Λέσα",
+   "league": "Πορτογαλία - Liga 3",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1732
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Ουνιάο Παρέδες - Βαρζίμ",
+   "league": "Πορτογαλία - Liga 3",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1732
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Πάσος Φερέιρα - Βιανένσε",
+   "league": "Πορτογαλία - Liga 3",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1692
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Ολιβεϊρένσε - Ατλέτικο Cp",
+   "league": "Πορτογαλία - Liga 3",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1642
+  },
+  {
+   "kickoff": "17:00",
+   "match": "SC Κοβιλιά - Μάφρα",
+   "league": "Πορτογαλία - Liga 3",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
+  },
+  {
+   "kickoff": "17:30",
+   "match": "Αρνέδο - UD Λογρονιές Β'",
+   "league": "Ισπανία - Segunda Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1969
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Γουίλιετ SC - Νουαντίμπου",
+   "league": "CAF Συλλόγων - Champions League",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1315
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Αλ Αχλί Κάιρο - Ράζα ντε Καζαμπλάνκα",
+   "league": "CAF Συλλόγων - Confederation Cup",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1759
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Ρεάλ Μπαμάκο - Μπλακ Μπουλς Μαπούτο",
+   "league": "CAF Συλλόγων - Confederation Cup",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1243
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Αλ Τζαζίρα - Αλ Γκαράφα",
+   "league": "Διεθνή Συλλόγων - Qatar - UAE Super Cup",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1537
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Μαρίνο Λουάνκο - Αρόσα",
+   "league": "Ισπανία - Segunda Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1642
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Μπανταχόθ - Εστεπόνα",
+   "league": "Ισπανία - Segunda Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.189
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Ρεάλ Άβιλα - CF Ταλαβέρα ντε λα Ρέινα",
+   "league": "Ισπανία - Segunda Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1667
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Χιμνάστικα Σεγοβιάνα - Νουμάνθια",
+   "league": "Ισπανία - Segunda Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1484
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Χασάνια Αγκαντίρ - Κλαμπ Όμνισπορτς Ντε Μέκνες",
+   "league": "Μαρόκο - Botola Pro",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1582
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Μούγκλασπορ - Κετσιορενγκουτσού",
+   "league": "Τουρκία - TFF 1. Lig",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1253
+  },
+  {
+   "kickoff": "18:30",
+   "match": "SD Λογρονιές - Τουντελάνο",
+   "league": "Ισπανία - Segunda Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1705
+  },
+  {
+   "kickoff": "18:30",
+   "match": "Τρεβίζο - Ατλέτικ Κάρπι",
+   "league": "Ιταλία - Serie C",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.163
+  },
+  {
+   "kickoff": "18:30",
+   "match": "Γκουιντόνια Μοντετσέλιο 1937 - Ραβέννα",
+   "league": "Ιταλία - Serie C",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1268
+  },
+  {
+   "kickoff": "18:30",
+   "match": "Τζουλιάνο - Καβέζε",
+   "league": "Ιταλία - Serie C",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1618
+  },
+  {
+   "kickoff": "18:30",
+   "match": "Ακαδημία Πούσκας - Ζαλαεγκερζέγκ",
+   "league": "Ουγγαρία - NB I",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1234
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Εουρόπα - Ταραγόνα",
+   "league": "Ισπανία - Primera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1582
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Βαλένθια Μεστάγια - Ιντερσίτι",
+   "league": "Ισπανία - Segunda Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1801
+  },
+  {
+   "kickoff": "19:00",
+   "match": "ASC Τεβράγκ Ζεΐν - Καεντί",
+   "league": "Μαυριτανία - 1η Κατηγορία",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:15",
+   "match": "Ποντεβέδρα - Μιραντές",
+   "league": "Ισπανία - Primera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1582
+  },
+  {
+   "kickoff": "19:15",
+   "match": "Μέριδα - Εξτρεμαδούρα",
+   "league": "Ισπανία - Primera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
+  },
+  {
+   "kickoff": "19:30",
+   "match": "Χετάφε - Λεβάντε",
+   "league": "Ισπανία - LaLiga",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1358
+  },
+  {
+   "kickoff": "19:30",
+   "match": "Σπόρτινγκ Χιχόν - Λεγανές",
+   "league": "Ισπανία - Segunda Division",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1375
+  },
+  {
+   "kickoff": "20:00",
+   "match": "Κεμί Ζεμαμρά - Καουκάμπ Μαρακές",
+   "league": "Μαρόκο - Botola Pro",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1315
+  },
+  {
+   "kickoff": "20:00",
+   "match": "SCU Τορένσε - Φεϊρένσε",
+   "league": "Πορτογαλία - Liga 2",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1528
+  },
+  {
+   "kickoff": "20:15",
+   "match": "Χάποελ Μπέερ Σέβα - Χάποελ Ραμάτ Γκαν",
+   "league": "Ισραήλ - Ligat Ha'al",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1718
+  },
+  {
+   "kickoff": "20:30",
+   "match": "Σάλκε - Γκλάντμπαχ",
+   "league": "Γερμανία - Bundesliga",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1254
+  },
+  {
+   "kickoff": "20:30",
+   "match": "Φεροβιάρια (Γ) - Παλμέιρας (Γ)",
+   "league": "Βραζιλία - Campeonato Paulista Feminino (Γ)",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1432
+  },
+  {
+   "kickoff": "20:30",
+   "match": "Φορτoύνα Ντίσελντορφ - Ροτ Βάις Έσεν",
+   "league": "Γερμανία - 3. Liga",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1263
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Καβαλίερ - Ντανμπεχόλντεν",
+   "league": "Τζαμάικα - Premier League",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Μάουντ Πλεζάν - Τρου-Τζούης FC",
+   "league": "Τζαμάικα - Premier League",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.183
+  },
+  {
+   "kickoff": "22:30",
+   "match": "Σάντα Κλάρα - Βιτόρια Γκιμαράες",
+   "league": "Πορτογαλία - Primeira Liga",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1284
+  },
+  {
+   "kickoff": "15:30",
    "match": "CS Εντίτε Μαναγκεοΐσε - Ρόγιαλ Σκουπ Ντιελεγκέμ Τζετέ",
    "league": "Βέλγιο - Tweede Afdeling",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "15:30",
+   "match": "Λας Πάλμας Γ' - Μαρίνο",
+   "league": "Ισπανία - Tercera Division RFEF",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
@@ -7181,30 +7645,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "Φολγκόρε Καρατέζε - Οσπιταλέτο",
-   "league": "Ιταλία - Serie C",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1516
-  },
-  {
-   "kickoff": "15:30",
-   "match": "Ουνιόν Μπρέσια - Λουμεζάνε",
-   "league": "Ιταλία - Serie C",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1214
-  },
-  {
-   "kickoff": "15:30",
-   "match": "Προ Βερτσέλι - Αλμπινολέφε",
-   "league": "Ιταλία - Serie C",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1253
   },
   {
    "kickoff": "15:30",
@@ -7386,7 +7826,7 @@
    "kickoff": "15:30",
    "match": "Παλμέσε - Φιντέλις Άντρια",
    "league": "Ιταλία - Serie D",
-   "status": "no_over_0_5",
+   "status": "no_1x2",
    "line": null,
    "p_high": null
   },
@@ -7408,14 +7848,6 @@
   },
   {
    "kickoff": "15:30",
-   "match": "ASD Ρεάλ Γκρατσανίσε - Μαριανέλα",
-   "league": "Ιταλία - Εξελέντσα",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:30",
    "match": "Τσιτά ντι Σαν Βίτο λο Κάπο - ASD Virtus Akragas SLP",
    "league": "Ιταλία - Εξελέντσα",
    "status": "no_over_0_5",
@@ -7429,38 +7861,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "Στέλενμπος - Μαμελόντι Σάνταουνς",
-   "league": "Νότια Αφρική - Premiership",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1343
-  },
-  {
-   "kickoff": "15:30",
-   "match": "Ρίτσαρντς Μπέι - Σιουέλελε FC",
-   "league": "Νότια Αφρική - Premiership",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.136
-  },
-  {
-   "kickoff": "15:45",
-   "match": "Λιόν - Νανσί",
-   "league": "Γαλλία - Coupe de France",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1326
-  },
-  {
-   "kickoff": "15:45",
-   "match": "Βαλενσιέν - Λιλ",
-   "league": "Γαλλία - Coupe de France",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1406
   },
   {
    "kickoff": "15:45",
@@ -7477,30 +7877,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "16:00",
-   "match": "Νότιγχαμ Φόρεστ - Έβερτον",
-   "league": "Αγγλία - Premier League",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1386
-  },
-  {
-   "kickoff": "16:00",
-   "match": "Μπράιτον - Ίπσουιτς",
-   "league": "Αγγλία - Premier League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1325
-  },
-  {
-   "kickoff": "16:00",
-   "match": "Τορίνο - Κάλιαρι",
-   "league": "Ιταλία - Serie A",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1358
   },
   {
    "kickoff": "16:00",
@@ -7552,14 +7928,6 @@
   },
   {
    "kickoff": "16:00",
-   "match": "Γουέλντστοουν - Μπάροου",
-   "league": "Αγγλία - National League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.121
-  },
-  {
-   "kickoff": "16:00",
    "match": "Κέινσαμ Τάουν (Γ) - Μπόρνμουθ Σπόρτς (Γ)",
    "league": "Αγγλία - National League Division One (Γ)",
    "status": "no_over_0_5",
@@ -7569,6 +7937,14 @@
   {
    "kickoff": "16:00",
    "match": "Τσέστερφιλντ (Γ) - Σπόρτινγκ Κάλσα (Γ)",
+   "league": "Αγγλία - National League Division One (Γ)",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "16:00",
+   "match": "Μπλάκμπερν (Γ) - Λιντς (Γ)",
    "league": "Αγγλία - National League Division One (Γ)",
    "status": "no_over_0_5",
    "line": null,
@@ -7624,19 +8000,11 @@
   },
   {
    "kickoff": "16:00",
-   "match": "Ντίναμο Ζάγκρεμπ - Χάιντουκ Σπλιτ",
-   "league": "Κροατία - HNL",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1417
-  },
-  {
-   "kickoff": "16:00",
-   "match": "Λεϊσόες - Φαρένσε",
-   "league": "Πορτογαλία - Liga 2",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1528
+   "match": "ASD Ρεάλ Γκρατσανίσε - Μαριανέλα",
+   "league": "Ιταλία - Εξελέντσα",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
   },
   {
    "kickoff": "16:00",
@@ -7695,22 +8063,6 @@
    "p_high": null
   },
   {
-   "kickoff": "16:15",
-   "match": "Κισβάρντα - ΜΤΚ",
-   "league": "Ουγγαρία - NB I",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.121
-  },
-  {
-   "kickoff": "16:30",
-   "match": "Φράιμπουργκ - Στουτγκάρδη",
-   "league": "Γερμανία - Bundesliga",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1284
-  },
-  {
    "kickoff": "16:30",
    "match": "Μάντσεστερ Γιουνάιτεντ (Γ) - Τότεναμ (Γ)",
    "league": "Αγγλία - Super League (Γ)",
@@ -7728,9 +8080,17 @@
   },
   {
    "kickoff": "16:30",
+   "match": "UE Πορρέρες - CD Μιτζόρν",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "16:30",
    "match": "Βικτόρια Γιουνάιτεντ Λίμπε - Σταντ Ρενάρ",
    "league": "Καμερούν - Elite One",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -7792,6 +8152,14 @@
   },
   {
    "kickoff": "17:00",
+   "match": "Ασάντε Κοτόκο - Πόρτ Σίτι",
+   "league": "Γκάνα - Premier League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
    "match": "Χαρτ οφ Λάιονς - Ντεμπίμπι Γιουνάιτεντ FC",
    "league": "Γκάνα - Premier League",
    "status": "no_over_0_5",
@@ -7808,6 +8176,22 @@
   },
   {
    "kickoff": "17:00",
+   "match": "Γιανγκ Απόστολς - Χαρτς Οφ Όουκ",
+   "league": "Γκάνα - Premier League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Αντουάνα Σταρς - Βίζιον",
+   "league": "Γκάνα - Premier League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
    "match": "Σβέντρου Ολ Μπλακς - Ντριμς",
    "league": "Γκάνα - Premier League",
    "status": "no_over_0_5",
@@ -7816,35 +8200,75 @@
   },
   {
    "kickoff": "17:00",
-   "match": "Αρένας Κλαμπ ντε Γκέτσο - Ουνιονίστας ντε Σαλαμάνκα",
-   "league": "Ισπανία - Primera Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1874
+   "match": "Καρταχένα U19 - Πατακόνα U19",
+   "league": "Ισπανία - Division de Honor Juvenil",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
   },
   {
    "kickoff": "17:00",
-   "match": "Αντεκέρα - Άγκιλας",
-   "league": "Ισπανία - Primera Division RFEF",
+   "match": "Kέλμε U19 - UCAM Μούρθια U19",
+   "league": "Ισπανία - Division de Honor Juvenil",
    "status": "p_high_too_high",
    "line": 4.5,
-   "p_high": 0.1582
+   "p_high": 0.1759
   },
   {
    "kickoff": "17:00",
-   "match": "Ουέσκα - Ρεάλ Μαδρίτης Β'",
-   "league": "Ισπανία - Primera Division RFEF",
+   "match": "Σεβίλλη Γ' - Μπογιούγιος",
+   "league": "Ισπανία - Tercera Division RFEF",
    "status": "p_high_too_high",
    "line": 4.5,
-   "p_high": 0.1874
+   "p_high": 0.1642
   },
   {
    "kickoff": "17:00",
-   "match": "Καλαμότσα - Μπαρτσελόνα Β'",
-   "league": "Ισπανία - Segunda Division RFEF",
+   "match": "CD Γουαδαλαχάρα Β' - Βιγιαρομπλέδο",
+   "league": "Ισπανία - Tercera Division RFEF",
    "status": "p_high_too_high",
    "line": 4.5,
-   "p_high": 0.1667
+   "p_high": 0.1732
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Ρίβερ Έμπρο - Ατλέτικο Βιανές",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.189
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Πραδεχόν - Ανγκιάνο",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Ολίμπικο Τοτάνα - Αλκανταρίγια",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.183
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Ντονεζτέμπε FT - Σουμπίθα",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Ταμαρίτε - Ατλέτικο Μονθόν",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
   },
   {
    "kickoff": "17:00",
@@ -7853,14 +8277,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Ομόνοια - Άρης Λεμεσού",
-   "league": "Κύπρος - Cyprus League by Stoiximan",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.121
   },
   {
    "kickoff": "17:00",
@@ -7905,6 +8321,14 @@
   {
    "kickoff": "17:00",
    "match": "Μπρίτο SC - Μπράγκα Β'",
+   "league": "Πορτογαλία - Campeonato de Portugal",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Γκουάρδα Ντεσπορτίβα - Μπέιρα Μαρ",
    "league": "Πορτογαλία - Campeonato de Portugal",
    "status": "no_over_0_5",
    "line": null,
@@ -8112,46 +8536,6 @@
   },
   {
    "kickoff": "17:00",
-   "match": "Φάφε - Λέσα",
-   "league": "Πορτογαλία - Liga 3",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1732
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Ουνιάο Παρέδες - Βαρζίμ",
-   "league": "Πορτογαλία - Liga 3",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1732
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Πάσος Φερέιρα - Βιανένσε",
-   "league": "Πορτογαλία - Liga 3",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1692
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Ολιβεϊρένσε - Ατλέτικο Cp",
-   "league": "Πορτογαλία - Liga 3",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1642
-  },
-  {
-   "kickoff": "17:00",
-   "match": "SC Κοβιλιά - Μάφρα",
-   "league": "Πορτογαλία - Liga 3",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1874
-  },
-  {
-   "kickoff": "17:00",
    "match": "Ετουάλ Φιλάντε - Αντάντ Β'",
    "league": "Τόγκο - Premier Division",
    "status": "no_over_0_5",
@@ -8159,8 +8543,24 @@
    "p_high": null
   },
   {
+   "kickoff": "17:15",
+   "match": "Σενισέρο - Κασαλαρέινα",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
    "kickoff": "17:30",
    "match": "Ίνοβα Σκα - OFC Αντιακέ",
+   "league": "Ακτή Ελεφαντοστού - Ligue 1",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:30",
+   "match": "Σταντ ντ' Αμπιτζάν - AFAD Ντζεκάνου",
    "league": "Ακτή Ελεφαντοστού - Ligue 1",
    "status": "no_over_0_5",
    "line": null,
@@ -8184,6 +8584,14 @@
   },
   {
    "kickoff": "17:30",
+   "match": "SD Σολάρες Μέδιο Κουντέγιο U19 - Μπανσαντέρ U19",
+   "league": "Ισπανία - Division de Honor Juvenil",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:30",
    "match": "Αρθούα - Πουέμπλα Φούτμπολ Κλαμπ",
    "league": "Ισπανία - Divisiones Regionales",
    "status": "no_over_0_5",
@@ -8192,11 +8600,51 @@
   },
   {
    "kickoff": "17:30",
-   "match": "Αρνέδο - UD Λογρονιές Β'",
-   "league": "Ισπανία - Segunda Division RFEF",
+   "match": "Αρετσαμπαλέτα - Σαν Ιγνάθιο",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:30",
+   "match": "Κιντανάρ ντελ Ρέι - Αλμάνσα",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:30",
+   "match": "Ντεπορτίβο Μαρίτιμο - Ατλέτικο Σάντα Κρουζ",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:30",
+   "match": "Σαν Χουάν - Μπιντεθάρα",
+   "league": "Ισπανία - Tercera Division RFEF",
    "status": "p_high_too_high",
    "line": 4.5,
-   "p_high": 0.1969
+   "p_high": 0.1705
+  },
+  {
+   "kickoff": "17:30",
+   "match": "Αλόνδρας - Πορτονόβο SD",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1692
+  },
+  {
+   "kickoff": "17:30",
+   "match": "Σαντ Ζόρντι - Μπινίσαλεμ",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1413
   },
   {
    "kickoff": "17:30",
@@ -8240,6 +8688,14 @@
   },
   {
    "kickoff": "17:45",
+   "match": "Μπόιρο - Σαρριανά",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1801
+  },
+  {
+   "kickoff": "17:45",
    "match": "Χέρενφεν (Γ) - Ντε Γκράαφστσαπ (Γ)",
    "league": "Ολλανδία - Eredivisie (Γ)",
    "status": "no_over_0_5",
@@ -8256,35 +8712,11 @@
   },
   {
    "kickoff": "18:00",
-   "match": "Γουίλιετ SC - Νουαντίμπου",
-   "league": "CAF Συλλόγων - Champions League",
+   "match": "Ράγιο Θιουδάδ Αλκοβένδας U19 - Αλκορκόν U19",
+   "league": "Ισπανία - Division de Honor Juvenil",
    "status": "p_high_too_high",
    "line": 4.5,
-   "p_high": 0.1315
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Αλ Αχλί Κάιρο - Ράζα ντε Καζαμπλάνκα",
-   "league": "CAF Συλλόγων - Confederation Cup",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1759
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Ρεάλ Μπαμάκο - Μπλακ Μπουλς Μαπούτο",
-   "league": "CAF Συλλόγων - Confederation Cup",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1243
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Αλ Τζαζίρα - Αλ Γκαράφα",
-   "league": "Διεθνή Συλλόγων - Qatar - UAE Super Cup",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1537
+   "p_high": 0.189
   },
   {
    "kickoff": "18:00",
@@ -8298,49 +8730,49 @@
    "kickoff": "18:00",
    "match": "Σιέζα - Μούρθια CF Β'",
    "league": "Ισπανία - Segunda Division RFEF",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1801
   },
   {
    "kickoff": "18:00",
    "match": "Οσασούνα Β' - Νάσαρα",
    "league": "Ισπανία - Segunda Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.183
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Βιγιαρούμπια - Μαντσέγο Θιουδάδ Ρεάλ",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1525
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Λινένσε - Εγκαμπρένσε",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Αοΐζ - Μουτιλβέρα",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1772
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Μοσκόνια - Κλουμπ Σιέρο",
+   "league": "Ισπανία - Tercera Division RFEF",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Μαρίνο Λουάνκο - Αρόσα",
-   "league": "Ισπανία - Segunda Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1642
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Μπανταχόθ - Εστεπόνα",
-   "league": "Ισπανία - Segunda Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.189
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Ρεάλ Άβιλα - CF Ταλαβέρα ντε λα Ρέινα",
-   "league": "Ισπανία - Segunda Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1667
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Χιμνάστικα Σεγοβιάνα - Νουμάνθια",
-   "league": "Ισπανία - Segunda Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1484
   },
   {
    "kickoff": "18:00",
@@ -8368,14 +8800,6 @@
   },
   {
    "kickoff": "18:00",
-   "match": "Χασάνια Αγκαντίρ - Κλαμπ Όμνισπορτς Ντε Μέκνες",
-   "league": "Μαρόκο - Botola Pro",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1582
-  },
-  {
-   "kickoff": "18:00",
    "match": "Αλ Ριφά - Μανάμα",
    "league": "Μπαχρέιν - King's Cup",
    "status": "no_over_0_5",
@@ -8386,9 +8810,9 @@
    "kickoff": "18:00",
    "match": "Ιστ Ρίφα - Αλ Νάιμα Μανάμα",
    "league": "Μπαχρέιν - King's Cup",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.183
   },
   {
    "kickoff": "18:00",
@@ -8405,14 +8829,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Μούγκλασπορ - Κετσιορενγκουτσού",
-   "league": "Τουρκία - TFF 1. Lig",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1253
   },
   {
    "kickoff": "18:10",
@@ -8546,49 +8962,17 @@
    "kickoff": "18:30",
    "match": "Ουέλβα - Ντον Μπενίτο",
    "league": "Ισπανία - Segunda Division RFEF",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:30",
-   "match": "SD Λογρονιές - Τουντελάνο",
-   "league": "Ισπανία - Segunda Division RFEF",
    "status": "p_high_too_high",
    "line": 4.5,
-   "p_high": 0.1705
+   "p_high": 0.1935
   },
   {
    "kickoff": "18:30",
-   "match": "Τρεβίζο - Ατλέτικ Κάρπι",
-   "league": "Ιταλία - Serie C",
+   "match": "Βιλασάρ ντε Μαρ - CFJ Μογιερούσα",
+   "league": "Ισπανία - Tercera Division RFEF",
    "status": "p_high_too_high",
    "line": 4.5,
-   "p_high": 0.163
-  },
-  {
-   "kickoff": "18:30",
-   "match": "Γκουιντόνια Μοντετσέλιο 1937 - Ραβέννα",
-   "league": "Ιταλία - Serie C",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1268
-  },
-  {
-   "kickoff": "18:30",
-   "match": "Τζουλιάνο - Καβέζε",
-   "league": "Ιταλία - Serie C",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1618
-  },
-  {
-   "kickoff": "18:30",
-   "match": "Ακαδημία Πούσκας - Ζαλαεγκερζέγκ",
-   "league": "Ουγγαρία - NB I",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1234
+   "p_high": 0.1504
   },
   {
    "kickoff": "18:30",
@@ -8656,14 +9040,6 @@
   },
   {
    "kickoff": "19:00",
-   "match": "Εουρόπα - Ταραγόνα",
-   "league": "Ισπανία - Primera Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1582
-  },
-  {
-   "kickoff": "19:00",
    "match": "Ατλέτικο Mαδρίτης Γ' - Σαλαμάνκα CF UDS",
    "league": "Ισπανία - Segunda Division RFEF",
    "status": "no_over_0_5",
@@ -8672,11 +9048,11 @@
   },
   {
    "kickoff": "19:00",
-   "match": "Βαλένθια Μεστάγια - Ιντερσίτι",
-   "league": "Ισπανία - Segunda Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1801
+   "match": "Μοτρίλ - Θιουδάδ ντε Τορεδονχιμένο",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
   },
   {
    "kickoff": "19:00",
@@ -8704,14 +9080,6 @@
   },
   {
    "kickoff": "19:00",
-   "match": "ASC Τεβράγκ Ζεΐν - Καεντί",
-   "league": "Μαυριτανία - 1η Κατηγορία",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "19:00",
    "match": "Σπόρτινγκ Λάγος - Σούτινγκ Σταρς",
    "league": "Νιγηρία - Professional League",
    "status": "no_over_0_5",
@@ -8720,35 +9088,11 @@
   },
   {
    "kickoff": "19:15",
-   "match": "Ποντεβέδρα - Μιραντές",
-   "league": "Ισπανία - Primera Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1582
-  },
-  {
-   "kickoff": "19:15",
-   "match": "Μέριδα - Εξτρεμαδούρα",
-   "league": "Ισπανία - Primera Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1874
-  },
-  {
-   "kickoff": "19:15",
    "match": "Χάποελ Νοφ ΧαΓκαλίλ - Χάποελ Μπνέι Μούσμους",
    "league": "Ισραήλ - Liga Alef",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "19:30",
-   "match": "Χετάφε - Λεβάντε",
-   "league": "Ισπανία - LaLiga",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1358
   },
   {
    "kickoff": "19:30",
@@ -8765,14 +9109,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "19:30",
-   "match": "Σπόρτινγκ Χιχόν - Λεγανές",
-   "league": "Ισπανία - Segunda Division",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1375
   },
   {
    "kickoff": "20:00",
@@ -8792,14 +9128,6 @@
   },
   {
    "kickoff": "20:00",
-   "match": "Κεμί Ζεμαμρά - Καουκάμπ Μαρακές",
-   "league": "Μαρόκο - Botola Pro",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1315
-  },
-  {
-   "kickoff": "20:00",
    "match": "Μπενφίκα (Γ) - Βαλαντάρες Γκαϊα (Γ)",
    "league": "Πορτογαλία - Campeonato Nacional Feminino (Γ)",
    "status": "no_over_0_5",
@@ -8807,44 +9135,12 @@
    "p_high": null
   },
   {
-   "kickoff": "20:00",
-   "match": "SCU Τορένσε - Φεϊρένσε",
-   "league": "Πορτογαλία - Liga 2",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1528
-  },
-  {
-   "kickoff": "20:15",
-   "match": "Χάποελ Μπέερ Σέβα - Χάποελ Ραμάτ Γκαν",
-   "league": "Ισραήλ - Ligat Ha'al",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1718
-  },
-  {
-   "kickoff": "20:30",
-   "match": "Σάλκε - Γκλάντμπαχ",
-   "league": "Γερμανία - Bundesliga",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1254
-  },
-  {
-   "kickoff": "20:30",
-   "match": "Φεροβιάρια (Γ) - Παλμέιρας (Γ)",
-   "league": "Βραζιλία - Campeonato Paulista Feminino (Γ)",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1432
-  },
-  {
-   "kickoff": "20:30",
-   "match": "Φορτoύνα Ντίσελντορφ - Ροτ Βάις Έσεν",
-   "league": "Γερμανία - 3. Liga",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1263
+   "kickoff": "21:00",
+   "match": "PSV Αϊντχόφεν - Τσβόλε",
+   "league": "Ολλανδία - Eredivisie",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
   },
   {
    "kickoff": "21:00",
@@ -8858,14 +9154,6 @@
    "kickoff": "21:00",
    "match": "DUX Λογρόνο (Γ) - Μπαρτσελόνα (Γ)",
    "league": "Ισπανία - Copa de la Reina (Γ)",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "21:00",
-   "match": "PSV Αϊντχόφεν - Τσβόλε",
-   "league": "Ολλανδία - Eredivisie",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
@@ -8912,6 +9200,14 @@
   },
   {
    "kickoff": "22:00",
+   "match": "CD Χοντουπίνο - Βικτόρια",
+   "league": "Ονδούρα - Liga de Ascenso",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "22:00",
    "match": "Πλατένσε Β' - Ολίμπια Β'",
    "league": "Ονδούρα - Reserve League",
    "status": "no_over_0_5",
@@ -8928,27 +9224,19 @@
   },
   {
    "kickoff": "22:00",
-   "match": "Καβαλίερ - Ντανμπεχόλντεν",
+   "match": "Τρέζουρ Μπιτς - Μολίνες Γιουνάιτεντ",
    "league": "Τζαμάικα - Premier League",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1874
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
   },
   {
-   "kickoff": "22:00",
-   "match": "Μάουντ Πλεζάν - Τρου-Τζούης FC",
-   "league": "Τζαμάικα - Premier League",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.183
-  },
-  {
-   "kickoff": "22:30",
-   "match": "Σάντα Κλάρα - Βιτόρια Γκιμαράες",
-   "league": "Πορτογαλία - Primeira Liga",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1284
+   "kickoff": "23:00",
+   "match": "Πίγκοττς Μπούλετς - Γκρινμπέι Χόπερς",
+   "league": "Αντίγκουα και Μπαρμπούντα - Premier League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
   },
   {
    "kickoff": "23:00",
