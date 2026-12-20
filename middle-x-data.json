@@ -3,7 +3,7 @@
   "date": "2026-12-20",
   "time": "06:00",
   "scanned": 580,
-  "updated": "15:15"
+  "updated": "18:15"
  },
  "earlier": [],
  "config": {
@@ -8872,6 +8872,22 @@
   },
   {
    "kickoff": "18:30",
+   "match": "Ουέλβα - Ντον Μπενίτο",
+   "league": "Ισπανία - Segunda Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1935
+  },
+  {
+   "kickoff": "18:30",
+   "match": "Βιλασάρ ντε Μαρ - CFJ Μογιερούσα",
+   "league": "Ισπανία - Tercera Division RFEF",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1504
+  },
+  {
+   "kickoff": "18:30",
    "match": "Ριβιέρα - Μονακό",
    "league": "Γαλλία - Coupe de France",
    "status": "no_over_0_5",
@@ -8957,22 +8973,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "18:30",
-   "match": "Ουέλβα - Ντον Μπενίτο",
-   "league": "Ισπανία - Segunda Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1935
-  },
-  {
-   "kickoff": "18:30",
-   "match": "Βιλασάρ ντε Μαρ - CFJ Μογιερούσα",
-   "league": "Ισπανία - Tercera Division RFEF",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1504
   },
   {
    "kickoff": "18:30",
