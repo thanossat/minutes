@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-21",
   "time": "06:00",
-  "scanned": 111,
-  "updated": null
+  "scanned": 112,
+  "updated": "15:15"
  },
  "earlier": [],
  "config": {
@@ -1589,6 +1589,54 @@
    "p_high": null
   },
   {
+   "kickoff": "16:00",
+   "match": "Μαρντίν BB - Πεντικσπόρ",
+   "league": "Τουρκία - TFF 1. Lig",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1268
+  },
+  {
+   "kickoff": "16:45",
+   "match": "Αλ Ριάντ - Αλ Χιλάλ",
+   "league": "Σαουδική Αραβία - Professional League",
+   "status": "p_high_too_high",
+   "line": 6.5,
+   "p_high": 0.1203
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Κουμάσι Έμποουνι - Πακ Ακάντεμι",
+   "league": "Γκάνα - Division One",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Ένωση Νέων Ύψωνα - Ομόνοια Αραδίππου",
+   "league": "Κύπρος - Cyprus League by Stoiximan",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1486
+  },
+  {
+   "kickoff": "20:45",
+   "match": "Ρίο Άβε - Μπενφίκα",
+   "league": "Πορτογαλία - Primeira Liga",
+   "status": "p_high_too_high",
+   "line": 6.5,
+   "p_high": 0.1254
+  },
+  {
+   "kickoff": "21:45",
+   "match": "Ρέντιτς Γιουνάιτεντ - Γουόρτσεστερ Σίτι",
+   "league": "Αγγλία - Southern League - Premier Division Central",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1732
+  },
+  {
    "kickoff": "15:30",
    "match": "Γκαργουάλ Γιουνάιτεντ (Γ) - Ακαδημία Νίτα (Γ)",
    "league": "Ινδία - National Football Championship (Γ)",
@@ -1600,7 +1648,7 @@
    "kickoff": "16:00",
    "match": "Σάφα - Καραμπάχ",
    "league": "Αζερμπαϊτζάν - Premyer Liqa",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1613,28 +1661,12 @@
    "p_high": null
   },
   {
-   "kickoff": "16:00",
-   "match": "Μαρντίν BB - Πεντικσπόρ",
-   "league": "Τουρκία - TFF 1. Lig",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1268
-  },
-  {
    "kickoff": "16:30",
    "match": "Αΐγκλε Ρόγιαλ ντου Μούνγκο - Ντιναμό ντε Ντουάλα",
    "league": "Καμερούν - Elite One",
-   "status": "no_over_0_5",
+   "status": "event_identity_mismatch",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "16:45",
-   "match": "Αλ Ριάντ - Αλ Χιλάλ",
-   "league": "Σαουδική Αραβία - Professional League",
-   "status": "p_high_too_high",
-   "line": 6.5,
-   "p_high": 0.1203
   },
   {
    "kickoff": "17:00",
@@ -1647,14 +1679,6 @@
   {
    "kickoff": "17:00",
    "match": "Ντόρμα Γιούνιτι - Γουαμανάφο Μάιτι Ρόγιαλς FC",
-   "league": "Γκάνα - Division One",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Κουμάσι Έμποουνι - Πακ Ακάντεμι",
    "league": "Γκάνα - Division One",
    "status": "no_over_0_5",
    "line": null,
@@ -1704,7 +1728,7 @@
    "kickoff": "17:30",
    "match": "Αλ Μεσαϊμέερ - Αλ Αραμπί Ντόχα",
    "league": "Κατάρ - QSL Cup",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1712,7 +1736,7 @@
    "kickoff": "17:30",
    "match": "Λουζαΐλ Σίτι - Αλ Γκαράφα",
    "league": "Κατάρ - QSL Cup",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1720,7 +1744,7 @@
    "kickoff": "18:00",
    "match": "Αλ Ιτιφάκ Μακάμπα - Αλ Χαλιντίγια",
    "league": "Μπαχρέιν - King's Cup",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1728,7 +1752,7 @@
    "kickoff": "18:00",
    "match": "Αλ Μουχάρακ - Αλ Αχλί Μανάμα",
    "league": "Μπαχρέιν - King's Cup",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1768,7 +1792,7 @@
    "kickoff": "19:00",
    "match": "Χάποελ Κφαρ Σαλέμ - Μπνέι Γιεχούντα",
    "league": "Ισραήλ - Liga Leumit",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1776,7 +1800,7 @@
    "kickoff": "19:00",
    "match": "Μακάμπι Καμπίλιο - Ασντόντ",
    "league": "Ισραήλ - Liga Leumit",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1784,17 +1808,9 @@
    "kickoff": "19:00",
    "match": "Ιρόνι Μοντίιν - Χάποελ Κφαρ Σάμπα",
    "league": "Ισραήλ - Liga Leumit",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "19:00",
-   "match": "Ένωση Νέων Ύψωνα - Ομόνοια Αραδίππου",
-   "league": "Κύπρος - Cyprus League by Stoiximan",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1486
   },
   {
    "kickoff": "19:00",
@@ -1805,18 +1821,18 @@
    "p_high": null
   },
   {
-   "kickoff": "20:45",
-   "match": "Ρίο Άβε - Μπενφίκα",
-   "league": "Πορτογαλία - Primeira Liga",
-   "status": "p_high_too_high",
-   "line": 6.5,
-   "p_high": 0.1254
+   "kickoff": "20:30",
+   "match": "Σπορτ Ρεσίφε (Γ) - Σαμπάιο Κορέα (Γ)",
+   "league": "Βραζιλία - Copa Maria Bonita (Γ)",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
   },
   {
    "kickoff": "21:00",
    "match": "Γουλβς U21 - Ντέρμπι U21",
    "league": "Αγγλία - Premier League 2 Division 1",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1824,7 +1840,7 @@
    "kickoff": "21:00",
    "match": "Λέστερ U21 - Τσέλσι U21",
    "league": "Αγγλία - Premier League 2 Division 1",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1832,7 +1848,7 @@
    "kickoff": "21:00",
    "match": "Μπέρμιγχαμ U21 - Ρέντινγκ U21",
    "league": "Αγγλία - Premier League 2 Division 1",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1840,7 +1856,7 @@
    "kickoff": "21:00",
    "match": "Σάντερλαντ U21 - Φούλαμ U21",
    "league": "Αγγλία - Premier League 2 Division 1",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1848,7 +1864,7 @@
    "kickoff": "21:00",
    "match": "Νιούκαστλ U21 - Μπόρνμουθ U21",
    "league": "Αγγλία - Premier League 2 Division 1",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1856,7 +1872,7 @@
    "kickoff": "21:00",
    "match": "Τότεναμ U21 - Μπράιτον U21",
    "league": "Αγγλία - Premier League 2 Division 1",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1864,7 +1880,7 @@
    "kickoff": "21:00",
    "match": "Έβερτον U21 - Γουέστ Μπρομ U21",
    "league": "Αγγλία - Premier League 2 Division 1",
-   "status": "no_over_0_5",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1875,14 +1891,6 @@
    "status": "no_1x2",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "21:45",
-   "match": "Ρέντιτς Γιουνάιτεντ - Γουόρτσεστερ Σίτι",
-   "league": "Αγγλία - Southern League - Premier Division Central",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1732
   },
   {
    "kickoff": "21:45",
