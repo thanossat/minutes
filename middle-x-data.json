@@ -3,7 +3,7 @@
   "date": "2026-12-22",
   "time": "06:00",
   "scanned": 76,
-  "updated": "15:15"
+  "updated": "18:15"
  },
  "earlier": [],
  "config": {
@@ -535,6 +535,14 @@
   },
   {
    "kickoff": "21:00",
+   "match": "Μπελουιζντάντ - Καμπιλιέ",
+   "league": "Αλγερία - Ligue 1",
+   "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "21:00",
    "match": "Τσάρλτον U21 - Στόουκ Σίτι U21",
    "league": "Αγγλία - Premier League Cup",
    "status": "missing_or_ambiguous_goal_ladder",
@@ -545,14 +553,6 @@
    "kickoff": "21:00",
    "match": "Γουέστ Χαμ U21 - Μίλγουολ U21",
    "league": "Αγγλία - Premier League Cup",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "21:00",
-   "match": "Μπελουιζντάντ - Καμπιλιέ",
-   "league": "Αλγερία - Ligue 1",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
