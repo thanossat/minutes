@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-22",
   "time": "06:00",
-  "scanned": 70,
-  "updated": null
+  "scanned": 76,
+  "updated": "15:15"
  },
  "earlier": [],
  "config": {
@@ -289,15 +289,7 @@
    "kickoff": "16:00",
    "match": "Γκόα - Μοχούν Μπαγκάν",
    "league": "Ινδία - Super League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "16:00",
-   "match": "Σάντα Κλάρα U23 - Ρίο Άβε U23",
-   "league": "Πορτογαλία - Liga Revelacao U23",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_1x2",
    "line": null,
    "p_high": null
   },
@@ -343,6 +335,14 @@
   },
   {
    "kickoff": "17:00",
+   "match": "Γέκα Σαμπ Σίτι - Γίργκα Σέφε Μπούνα",
+   "league": "Αιθιοπία - Higher League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
    "match": "Ζιλ Βισέντε U23 - Μπενφίκα U23",
    "league": "Πορτογαλία - Liga Revelacao U23",
    "status": "missing_or_ambiguous_goal_ladder",
@@ -383,6 +383,14 @@
   },
   {
    "kickoff": "17:00",
+   "match": "Σάντα Κλάρα U23 - Ρίο Άβε U23",
+   "league": "Πορτογαλία - Liga Revelacao U23",
+   "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
    "match": "SCU Τορένσε U23 - Mαρίτιμο U23",
    "league": "Πορτογαλία - Liga Revelacao U23",
    "status": "missing_or_ambiguous_goal_ladder",
@@ -407,6 +415,22 @@
   },
   {
    "kickoff": "17:30",
+   "match": "Κίκο - Futur Foot",
+   "league": "Μπουρκίνα Φάσο - Ligue 2",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:30",
+   "match": "Κοζάφ - Association Sportive Du Kourittenga",
+   "league": "Μπουρκίνα Φάσο - Ligue 2",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:30",
    "match": "Αλ Μουσανάχ - Αλ Σιμπ",
    "league": "Ομάν - Professional League",
    "status": "no_over_0_5",
@@ -417,6 +441,22 @@
    "kickoff": "18:00",
    "match": "AS Armee - Ντουάν Νουακσότ",
    "league": "Μαυριτανία - 1η Κατηγορία",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Αλ Ιτιχάντ Αλέπο - Τίσρεν",
+   "league": "Συρία - Premier League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:30",
+   "match": "Σερεκούντα Γιουνάιτεντ  - Γουαλιντάν",
+   "league": "Γκάμπια - GFF League Division Two",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
@@ -530,6 +570,14 @@
    "match": "Τσέσχαντ - Γουίνγκεϊτ",
    "league": "Αγγλία - Alan Turvey Trophy",
    "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "21:45",
+   "match": "Βρόχαμ - Χάσταγκ Γιουνάιτεντ",
+   "league": "Αγγλία - Isthmian League - Division One North",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
