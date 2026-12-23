@@ -1,6 +1,6 @@
 {
  "analysis": {
-  "updated": "2026-12-23 01:31",
+  "updated": "2026-12-24 01:30",
   "settled": 418,
   "min_n": 30,
   "cells": [
@@ -8237,11 +8237,11 @@
    "p_model": 0.4866,
    "flag": "REJECT",
    "stake": 10.0,
-   "status": "pending",
+   "status": "void",
    "score": null,
    "fav_goals": null,
    "won": null,
-   "pl": null,
+   "pl": 0.0,
    "fav_blanks": 2
   },
   {
