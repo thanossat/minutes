@@ -1,9 +1,9 @@
 {
  "meta": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "time": "06:00",
-  "scanned": 134,
-  "updated": "18:15"
+  "scanned": 79,
+  "updated": null
  },
  "earlier": [],
  "config": {
@@ -14,80 +14,32 @@
  "candidates": [],
  "others": [
   {
-   "kickoff": "07:00",
-   "match": "Πανεπ. Μέιζι (Γ) - Δημόσιο Πανεπιστήμιο Σουνάν (Γ)",
-   "league": "Ιαπωνία - Πανεπιστημιάδα (Γ)",
+   "kickoff": "06:30",
+   "match": "Μαχαράστρα Οράντζ - Μπανκ οφ Μπαρόντα",
+   "league": "Ινδία - Mumbai Premier League",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "08:30",
-   "match": "Τσούμπα Σάνγκα - Φρεντς Γιουνάιτεντ",
-   "league": "Ινδία - Delhi Premier League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "09:00",
-   "match": "Σέιντ Τζορτζ (Γ) - Ακάκι Καλίτι Σαμπ Σίτι (Γ)",
-   "league": "Αιθιοπία - Higher League (Γ)",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "09:30",
-   "match": "PVF U19 - Σονγκ Λαμ Νγκε Αν U19",
-   "league": "Βιετνάμ - 1η Κατηγορία U19",
+   "match": "Union Bank of India - Μουμπάι Ούλτρας",
+   "league": "Ινδία - Mumbai Premier League",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "10:30",
-   "match": "Μαντούρα Γιουνάιτεντ - Τάνγκερανγκ",
+   "match": "Μπόρνεο Σαμαρίντα - Αρέμα",
    "league": "Ινδονησία - Liga 1",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "11:00",
-   "match": "Πατάγια Γιουνάιτεντ U21 - Νονγκ Μπούα Πιτσάγια U21",
-   "league": "Ταϊλάνδη - League U21",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "11:00",
-   "match": "Σουλτανμπεϊλί Γκουτσού (Γ) - Φενέρμπαχτσε (Γ)",
-   "league": "Τουρκία - Bayanlar Ligi (Γ)",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
    "kickoff": "11:30",
-   "match": "Μασίντα Ζέλβια - Κασίβα",
-   "league": "Ιαπωνία - Emperor Cup",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "11:30",
-   "match": "Σάνφρετσε Χιροσίμα - Γκάμπα Οσάκα",
-   "league": "Ιαπωνία - Emperor Cup",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "11:30",
-   "match": "Ίντιαν Ερ Φορς - Γκάρχβαλ Ντάιαμοντ",
+   "match": "Γκαρχουάλ Χίροουζ - Νόιντα Σίτι",
    "league": "Ινδία - Delhi Premier League",
    "status": "no_over_0_5",
    "line": null,
@@ -95,7 +47,7 @@
   },
   {
    "kickoff": "11:30",
-   "match": "VUE Νάι Πι Τάου FC - Μαγιαγουαντί",
+   "match": "Ελίτ Κίνγκς FC - Γιανγκόν Ρόγιαλς",
    "league": "Μιανμάρ - League Cup",
    "status": "no_over_0_5",
    "line": null,
@@ -103,7 +55,7 @@
   },
   {
    "kickoff": "12:00",
-   "match": "Mπαντίρμασπορ - Γκενσλερμπιρλίγι",
+   "match": "Γκαζιαντέπ - Μπαλικεσίρσπορ",
    "league": "Τουρκία - Κύπελλο",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
@@ -111,599 +63,295 @@
   },
   {
    "kickoff": "12:00",
-   "match": "ΠΑΟΚ U19 - Κηφισιά U19",
-   "league": "Ελλάδα - Super League 1 U19",
-   "status": "no_1x2",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "12:00",
-   "match": "ΠΑΟΚ U19 - Κηφισιά U19",
-   "league": "Ελλάδα - Super League 1 U19",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "12:00",
-   "match": "Σιμίζου - Κασίμα",
-   "league": "Ιαπωνία - Emperor Cup",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "12:00",
-   "match": "Γιοκοχάμα - Γιοκοχάμα Μαρίνος",
-   "league": "Ιαπωνία - Emperor Cup",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "12:00",
-   "match": "Τράμπζονσπoρ (Γ) - Καϊσέρι Καντίν (Γ)",
-   "league": "Τουρκία - Bayanlar Ligi (Γ)",
+   "match": "ΦΚ Καρβάν - Σαμπαΐλ",
+   "league": "Αζερμπαϊτζάν - I Divizion",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "12:00",
-   "match": "1207 Αντάλιασπορ Καντίν FK (Γ) - Γιουσέκοβα Μπελεντιγέσπορ (Γ)",
-   "league": "Τουρκία - Bayanlar Ligi (Γ)",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "12:00",
-   "match": "Αλτάι U19 - Σοκέ  1970 SK U19",
-   "league": "Τουρκία - League U19",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "12:30",
-   "match": "Σάουθερν Ντίστρικτ U22 - Χονγκ Κονγκ Ρέιντζερς U22",
-   "league": "Χονγκ Κονγκ - Premier League U22",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "12:45",
-   "match": "Σάτιν U22 - Τάι Πο U22",
-   "league": "Χονγκ Κονγκ - Premier League U22",
+   "match": "Μπακού Σπόρτινγκ - Σεμπραγίλ",
+   "league": "Αζερμπαϊτζάν - I Divizion",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "13:00",
-   "match": "Μπαλαντιγιάτ Αλ Μοσούλ SC - Άφακ",
-   "league": "Ιράκ - First Division",
+   "match": "Αουρερά Ονταρόα - Αμπάντο Κλάμπ",
+   "league": "Ισπανία - Divisiones Regionales",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "13:00",
-   "match": "Αλ Πεσμέργκα - Αλ Χασντ Αλ Σαντέ",
-   "league": "Ιράκ - Premier Division League",
+   "match": "YASA (Γ) - Γκριν Ιγκλς (Γ)",
+   "league": "Ζάμπια - Super League (Γ)",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "13:00",
-   "match": "Αλ Ραμάντι - Καντιμίγια",
-   "league": "Ιράκ - Premier Division League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "13:00",
-   "match": "Μποέουνγκ Κετ - Λάιον Κίνγκ",
-   "league": "Καμπότζη - Hun Sen Cup",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "13:00",
-   "match": "Άνγκορ Τάιγκερ - Σιεμ Ρεάπ",
-   "league": "Καμπότζη - Hun Sen Cup",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "13:00",
-   "match": "Ρασισαλάι Γιουνάιτεντ - Πρατσουάπ",
+   "match": "Πατάνι - Τσονμπούρι",
    "league": "Ταϊλάνδη - Thai League 1",
    "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "13:00",
-   "match": "Φενέρμπαχτσε U19 - Γκοζτεπέ U19",
-   "league": "Τουρκία - League U19",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "13:00",
-   "match": "Ουμρανιγιεσπόρ U19 - Ίνεγκολσπορ U19",
-   "league": "Τουρκία - League U19",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "13:00",
-   "match": "Μπεγιογλού Γενί Καρσί AS U19 - Έροκσπορ U19",
-   "league": "Τουρκία - League U19",
-   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "13:30",
-   "match": "Σουκχοτάι - Παθούμ Γιουνάιτεντ",
-   "league": "Ταϊλάνδη - Thai League 1",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:00",
-   "match": "Σίβασπορ - Σαμσουνσπόρ",
-   "league": "Τουρκία - Κύπελλο",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:00",
-   "match": "Πέρσιμπ Μπαντούνγκ - Μπαϊάνγκαρα Σόλο",
-   "league": "Ινδονησία - Liga 1",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:00",
-   "match": "Ουτάι Τάνι - Μπουριράμ",
-   "league": "Ταϊλάνδη - Thai League 1",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:15",
-   "match": "Ριγιάντι Αμπασίγια - Αλ Ανσάρ",
-   "league": "Λίβανος - Premier League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:15",
-   "match": "Τζοχόρ Νταρούλ Ταξίμ - Σελανγκόρ",
-   "league": "Μαλαισία - Super League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:20",
-   "match": "Αλ Νάτζμα - Αλ Σακρ",
-   "league": "Σαουδική Αραβία - First Division",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:25",
-   "match": "Αλ Τζαμπαλάιν - Αλ Ανταλάχ",
-   "league": "Σαουδική Αραβία - First Division",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Νογκούμ Ελ Μοστακμπάλ - Γκομορεγιάτ Σεπίν",
-   "league": "Αίγυπτος - Second Division B",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Μουστακμπάλ Σπορτ - G FC",
-   "league": "Αίγυπτος - Second Division B",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Ραμπάτ & Λάιτς SC - Αμέρ Βίλατζ",
-   "league": "Αίγυπτος - Second Division B",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Ναμπαρούχ - Σάμανοντ",
-   "league": "Αίγυπτος - Second Division B",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Πόρτο Σουέζ - Αλ Νασρ Αρίς SC",
-   "league": "Αίγυπτος - Second Division B",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Ελ Ομπούρ - Γκεζίρα SC",
-   "league": "Αίγυπτος - Second Division B",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Κασκάντα SC - Λέβελς FC",
-   "league": "Αίγυπτος - Second Division B",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Ρα Σπόρτινγκ Κλαμπ - Ντάιμοντ FC",
-   "league": "Αίγυπτος - Second Division B",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Αλ Κανατέρ Αλ Καϊρέγια Κλαμπ - Ιτιχάντ Ελ Σόρτα",
-   "league": "Αίγυπτος - Second Division B",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Κοράμπι - Κουκέσι",
-   "league": "Αλβανία - Kategoria e Pare A",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Λάτσι - Σκεντερμπέου",
-   "league": "Αλβανία - Kategoria Superiore",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Παρτιζάνι Τιράνων - AF Ελμπασάνι",
-   "league": "Αλβανία - Kategoria Superiore",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Μάιτι Γουόντερερς Κουίνς (Γ) - Ράμφι Σίστερς (Γ)",
-   "league": "Μαλάουι - Premiership (Γ)",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:30",
-   "match": "Κρόουνιτι Νορθ Ντίστρικτ U22 - Λι Μαν FC U22",
-   "league": "Χονγκ Κονγκ - Premier League U22",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:45",
-   "match": "Κίτσεε U22 - Κοουλούν Σίτι U22",
-   "league": "Χονγκ Κονγκ - Premier League U22",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:50",
-   "match": "Χάττα - Ντουμπάι Γιουνάιτεντ FC",
-   "league": "Ηνωμένα Αραβικά Εμιράτα - Pro League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "14:50",
-   "match": "Αλ Ιτιχάντ Κάλμπα - Μπάνιγιας",
-   "league": "Ηνωμένα Αραβικά Εμιράτα - Pro League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Άρης - Νίκη Βόλου",
-   "league": "Ελλάδα - Κύπελλο",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Ερζουρούμσπορ - Αντάλιασπορ",
-   "league": "Τουρκία - Κύπελλο",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Νιφάς Σιλκ Λαφτό Σαμπ Σίτι (Γ) - Λέμι Κούρα Σαμπ Σίτι (Γ)",
-   "league": "Αιθιοπία - Higher League (Γ)",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Σιντάμα Μπούνα - Εθιόπιαν Μεντίν",
-   "league": "Αιθιοπία - Premier League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Νκάνα - Κονκόλα Μπλέιντς",
-   "league": "Ζάμπια - Super League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Ρεντ Άροους - Κάμπουε Γουόριορς",
-   "league": "Ζάμπια - Super League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Αλ Σαλτ - Ντοκάρα FC",
-   "league": "Ιορδανία - Pro League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Τερενγκάνου - Κουτσίνγκ FA",
-   "league": "Μαλαισία - Super League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Λουγκάζι Μουνισιπάλ - Κατάκα",
-   "league": "Ουγκάντα - Premier League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Ντουνγκασαζέ - UPDF FC",
-   "league": "Ουγκάντα - Premier League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Κιγκέζι Χόουμ Μπόιζ - Μπλακς Πάουερ",
-   "league": "Ουγκάντα - Premier League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Αλ Χιλάλ Ομντουρμάν - Τζικούμπι",
-   "league": "Ρουάντα - First Division",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:00",
-   "match": "Μάρσα - Κλαμπ Αφρικέν",
-   "league": "Τυνησία - Ligue 1",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "16:30",
-   "match": "Ουνιόν Σπορτίβε Ντι Αμπόνγκ Εμπάνγκ - Γκαζέλ",
-   "league": "Καμερούν - Elite One",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "Σαλάρια - Ρόμα Σίτι",
-   "league": "Ιταλία - Εξελέντσα",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "ACD Σάντα Μαρία λα Καρίτα - ASD Ρεάλ Γκρατσανίσε",
-   "league": "Ιταλία - Εξελέντσα",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "SSD Οτάβια Κάλτσιο 1978 - Κάμπους Έουρ 1960",
-   "league": "Ιταλία - Εξελέντσα",
-   "status": "no_1x2",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "ASD Φερεντίνο Κάλσιο - Polisportiva Gaeta 1931",
-   "league": "Ιταλία - Εξελέντσα",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "ASD Αστρέα - Μακαρέσε",
-   "league": "Ιταλία - Εξελέντσα",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "Μπόις Καϊβανέζε - Μαριανέλα",
-   "league": "Ιταλία - Εξελέντσα",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "Αλουμίνιουμ Άρακ - Τράκτορ Σάζι",
+   "match": "Ζομπ Αχάν - Κεϊμπάρ Κοραμαμπάντ",
    "league": "Ιράν - Persian Gulf Pro League",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "16:00",
-   "match": "Καραγκιουμρούκ - Ρίζεσπορ",
+   "kickoff": "13:30",
+   "match": "Σεπάσι - Σαμς Αζάρ",
+   "league": "Ιράν - Persian Gulf Pro League",
+   "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "13:55",
+   "match": "Αλ Ταρατζί - Αλ Ράγιαν",
+   "league": "Σαουδική Αραβία - Second Division",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:00",
+   "match": "Κετσιορενγκουτσού - Κοτσαέλισπορ",
    "league": "Τουρκία - Κύπελλο",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "16:30",
-   "match": "Κολόμπ ντου Τζα ε Λόμπο - Κανόν ντε Γιαουντέ",
-   "league": "Καμερούν - Elite One",
+   "kickoff": "14:00",
+   "match": "Αλ Τζαζίρα Αμμάν - Αλ Αράμπι Ιρμπίντ",
+   "league": "Ιορδανία - Pro League",
+   "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:00",
+   "match": "Λαμφούν Γουόριορ - Ρατσαμπούρι",
+   "league": "Ταϊλάνδη - Thai League 1",
+   "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:30",
+   "match": "Μοκαγλούν Αράμπ (Γ) - Μασρί (Γ)",
+   "league": "Αίγυπτος - Premier League (Γ)",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "16:35",
-   "match": "Χαϊέρ - Ντάμακ",
-   "league": "Σαουδική Αραβία - First Division",
+   "kickoff": "14:30",
+   "match": "SAK FC (Γ) - Ζεντ FC (Γ)",
+   "league": "Αίγυπτος - Premier League (Γ)",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:30",
+   "match": "Ελ Εντάγκ Ελ Χάρμπι - FC Μασάρ",
+   "league": "Αίγυπτος - Second Division",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:30",
+   "match": "Χαράς Ελ Χοντόντ - Μαλεγιέτ Ελ Ζαγιάτ",
+   "league": "Αίγυπτος - Second Division",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:30",
+   "match": "Αλ Νασρ Κάιρο - Τέλεκομ Αιγύπτου",
+   "league": "Αίγυπτος - Second Division",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:30",
+   "match": "Ισμαΐλι - Τιμ Κάιρο",
+   "league": "Αίγυπτος - Second Division",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:30",
+   "match": "Λα Βιένα - Μπαλαντιγέτ Αλ Μαχάλαχ",
+   "league": "Αίγυπτος - Second Division",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:30",
+   "match": "Τάντα - Καχράμπα Ισμάλια",
+   "league": "Αίγυπτος - Second Division",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:45",
+   "match": "Σεναβάρ Σάζι Κεσμ - Άριο Εσλαμσχάρ",
+   "league": "Ιράν - Azadegan League",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "17:00",
-   "match": "ΟΦΗ - Αστέρας Τρίπολης",
-   "league": "Ελλάδα - Κύπελλο",
+   "kickoff": "14:45",
+   "match": "Αλ Σουβαΐκ - Αλ Μουντχαιμπί",
+   "league": "Ομάν - First Division",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:50",
+   "match": "Αλ Νασρ Ντουμπάι - Κχορ Φακάν",
+   "league": "Ηνωμένα Αραβικά Εμιράτα - Pro League",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "17:00",
-   "match": "Κηφισιά - Καλαμάτα",
-   "league": "Ελλάδα - Κύπελλο",
+   "kickoff": "14:50",
+   "match": "Μπάνι Γιας U23 - Αλ Ιτιχάντ Κάλμπα U23",
+   "league": "Ηνωμένα Αραβικά Εμιράτα - Pro League U23",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:50",
+   "match": "Γιουνάιτεντ FC U23 - Χάττα U23",
+   "league": "Ηνωμένα Αραβικά Εμιράτα - Pro League U23",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "14:50",
+   "match": "Αλ Γουασλ U23 - Άιμαν U23",
+   "league": "Ηνωμένα Αραβικά Εμιράτα - Pro League U23",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "15:00",
+   "match": "Ατλέτικο Λουσάκα - Πλέι ιτ Φόργουαρντ",
+   "league": "Ζάμπια - National League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "15:00",
+   "match": "Αλ Καχραμπάα - Αλ Μοσούλ SC",
+   "league": "Ιράκ - Stars League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "15:00",
+   "match": "Πέικαν - Σεπαχάν",
+   "league": "Ιράν - Persian Gulf Pro League",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
   {
+   "kickoff": "15:00",
+   "match": "Ολιμπίκ Μπεζά - CS Σφαξιέν",
+   "league": "Τυνησία - Ligue 1",
+   "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "16:00",
+   "match": "Γκοζτέπε - Τσόρουμ",
+   "league": "Τουρκία - Κύπελλο",
+   "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "16:00",
+   "match": "Ραμάτ Χασαρόν - Χάποελ Χαντέρα",
+   "league": "Ισραήλ - Liga Alef",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "16:25",
+   "match": "Κάιταν - Αλ Τανταμόν",
+   "league": "Κουβέιτ - Emir Cup",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
    "kickoff": "17:00",
-   "match": "Αλ Μασρί - Ελ Γκούνα",
+   "match": "Αλ Ιτιχάντ Αλεξάνδρεια - ZED FC",
    "league": "Αίγυπτος - Premier League",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "17:00",
-   "match": "Γουίλιετ SC - Πέτρο Λουάντα",
-   "league": "Ανγκόλα - Girabola",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Έτιχαντ Κλαμπ (Γ) - Αλ Ορθοντόξι (Γ)",
-   "league": "Ιορδανία - Premier League (Γ)",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Άμπια Έιντζελς (Γ) - Ανταμάβα Κουίνς (Γ)",
-   "league": "Νιγηρία - Premier League (Γ)",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Μπαγιέλσα Κουίν (Γ) - Πέλικαν Σταρς (Γ)",
-   "league": "Νιγηρία - Premier League (Γ)",
+   "kickoff": "17:15",
+   "match": "Σίμπα SC - Μπεγιά Σίτι",
+   "league": "Τανζανία - Premier League",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "17:30",
-   "match": "ASF Μπόμπο Ντιουλάσο - AS Maya Bobo Dioulasso",
+   "match": "Καρμπαλάα - Ντιγιάλα",
+   "league": "Ιράκ - Stars League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:30",
+   "match": "Αλ Ταλάμπα - Ερμπίλ",
+   "league": "Ιράκ - Stars League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:30",
+   "match": "Φίτεσε - Σαλίτας",
    "league": "Μπουρκίνα Φάσο - Premiere Division",
    "status": "no_over_0_5",
    "line": null,
@@ -711,7 +359,7 @@
   },
   {
    "kickoff": "17:30",
-   "match": "Φόρσιζ Άρμιζ - Ράχιμο",
+   "match": "Cffeb - Φόκουσπορ FC",
    "league": "Μπουρκίνα Φάσο - Premiere Division",
    "status": "no_over_0_5",
    "line": null,
@@ -719,7 +367,7 @@
   },
   {
    "kickoff": "17:30",
-   "match": "Ρεάλ Ντου Φασό - Σπόρτινγκ Ντες Κασκάντες",
+   "match": "Σοναμπέλ - Ντουάν",
    "league": "Μπουρκίνα Φάσο - Premiere Division",
    "status": "no_over_0_5",
    "line": null,
@@ -727,7 +375,7 @@
   },
   {
    "kickoff": "17:30",
-   "match": "Ματζέστικ - ASFA Γένεγκα",
+   "match": "Κομόε - Καντιόγκο",
    "league": "Μπουρκίνα Φάσο - Premiere Division",
    "status": "no_over_0_5",
    "line": null,
@@ -735,7 +383,7 @@
   },
   {
    "kickoff": "17:30",
-   "match": "ASC Νιάρι Τάλι - Τεράνγκα SC",
+   "match": "ASFA - Ντακάρ",
    "league": "Σενεγάλη - League Cup",
    "status": "no_over_0_5",
    "line": null,
@@ -743,7 +391,7 @@
   },
   {
    "kickoff": "17:35",
-   "match": "Άιμαν - Αλ Βασλ",
+   "match": "Αλ Σαρίγια - Αλ Αΐν",
    "league": "Ηνωμένα Αραβικά Εμιράτα - Pro League",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
@@ -751,39 +399,47 @@
   },
   {
    "kickoff": "18:00",
-   "match": "Αλάνιασπορ - Χεκίμογλου Τραμπζόν",
+   "match": "Τράμπζονσπoρ - Σεμπάτ Γκενκλίκ Σπορ",
    "league": "Τουρκία - Κύπελλο",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Aλ Αχλί - Αλ Νασρ",
-   "league": "Σαουδική Αραβία - Super Cup",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "18:00",
-   "match": "Αλ Χουσεΐν - Σαμπάμπ Αλ Ορντόν",
-   "league": "Ιορδανία - Pro League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Κόρτου - Νίμπα Κβάντο",
-   "league": "Λιβερία - Second Division",
+   "match": "Μακάμπι Χολόν (Γ) - Μακ. Κισρονότ (Γ)",
+   "league": "Ισραήλ - Ligat Al (Γ)",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "18:00",
-   "match": "USFAS Μπαμάκο - Ρεάλ Μπαμάκο",
+   "match": "Χάποελ Ρανανά (Γ) - Χάποελ Τελ Αβίβ (Γ)",
+   "league": "Ισραήλ - Ligat Al (Γ)",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Κιριάτ Γκατ (Γ) - Χάποελ Ιερουσαλήμ (Γ)",
+   "league": "Ισραήλ - Ligat Al (Γ)",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Πανεπιστήμιο ASA Τελ Αβίβ (Γ) - Μπνοτ Νετάνια (Γ)",
+   "league": "Ισραήλ - Ligat Al (Γ)",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:00",
+   "match": "AS Μπακαριντγιάν - Centre Sportif de Bamako",
    "league": "Μάλι - Premier Division",
    "status": "no_over_0_5",
    "line": null,
@@ -791,71 +447,79 @@
   },
   {
    "kickoff": "18:00",
-   "match": "Μπερκάν - Γουάινταντ Τεμάρα",
-   "league": "Μαρόκο - Botola Pro",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Αλ Ιτιχάντ Μπαχρέιν - Ίσα Τάουν",
+   "match": "Μπούρι - Αλ Μπαχρέιν",
    "league": "Μπαχρέιν - Second Division",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "18:00",
-   "match": "Αλ Ταντάμουν Μπούρι - Αλ Σαμπάμ Μαναμά",
+   "kickoff": "18:30",
+   "match": "Καλαλί - Μπουντάιγια",
    "league": "Μπαχρέιν - Second Division",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "18:00",
-   "match": "AS Κιγκάλι - APR",
-   "league": "Ρουάντα - First Division",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:30",
-   "match": "Αρμντ Φόρσις - Ελίτ Γιουνάιτεντ",
-   "league": "Γκάμπια - GFF League Division Two",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:30",
-   "match": "Asm Athletics - Γιουνίκ Γκλόμπαλ FC",
-   "league": "Γκάμπια - GFF League Division Two",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "18:30",
-   "match": "Μπουσαϊτίν - Ουμ Αλ Χασάμ",
-   "league": "Μπαχρέιν - Second Division",
+   "kickoff": "18:45",
+   "match": "Κουβέιτ SC - Αλ Φαχαχέελ",
+   "league": "Κουβέιτ - Emir Cup",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "19:00",
-   "match": "ΠΑΟΚ - ΑΕΛ",
-   "league": "Ελλάδα - Κύπελλο",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "match": "Άραντ - Ιρόνι Ασκελόν",
+   "league": "Ισραήλ - Liga Bet",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Χάποελ Άκρε - Μακάμπι Άχι Ναζαρέτ",
+   "league": "Ισραήλ - State Cup",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Χάποελ Αζόρ - Μακάμπι Κιριάτ Γκατ",
+   "league": "Ισραήλ - State Cup",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Ιρόνι Νεσέρ - Μακάμπι Μπνέι Ραϊνά",
+   "league": "Ισραήλ - State Cup",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Μακάμπι Ιρόνι Κιριάτ Μαλάκχι - Ιρόνι Τιμπερίας",
+   "league": "Ισραήλ - State Cup",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Μακάμπι Γιαβνέ - Μακάμπι Χερζίλια",
+   "league": "Ισραήλ - State Cup",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "19:30",
-   "match": "Γαλατάσαραι - Μους Μουσπόρ",
+   "match": "Μπεσίκτας - Εσκισεχίρσπορ",
    "league": "Τουρκία - Κύπελλο",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
@@ -863,7 +527,7 @@
   },
   {
    "kickoff": "19:30",
-   "match": "Βλάζνια - Βορά",
+   "match": "FC Ντιναμό Σίτι - Τίρανα",
    "league": "Αλβανία - Kategoria Superiore",
    "status": "no_over_0_5",
    "line": null,
@@ -871,39 +535,31 @@
   },
   {
    "kickoff": "19:30",
-   "match": "AS Πικίνε - ΑΣ Ντακάρ Σάκρ Κέρ",
+   "match": "Τέουτα - Εγνατία",
+   "league": "Αλβανία - Kategoria Superiore",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:30",
+   "match": "Ντουάν - Ουακάμ",
    "league": "Σενεγάλη - League Cup",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "19:45",
-   "match": "SD Σολάρες Μέδιο Κουντέγιο U19 - Μπανσαντέρ U19",
-   "league": "Ισπανία - Division de Honor Juvenil",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "kickoff": "19:30",
+   "match": "Ντοντόμα Τζίτζι - Γιανγκ Άφρικανς",
+   "league": "Τανζανία - Premier League",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "20:00",
-   "match": "Ολυμπιακός - ΑΕΚ",
-   "league": "Ελλάδα - Stoiximan Super League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "20:00",
-   "match": "Πορτιμονένσε - Λουζιτάνια ντε Λουρόσα",
-   "league": "Πορτογαλία - Liga 2",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "20:00",
-   "match": "Ζάμαλεκ - Ελ Γκαΐς",
+   "match": "Κεράμικα Κλεοπάτρα - Αλ Αχλί Κάιρο",
    "league": "Αίγυπτος - Premier League",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
@@ -911,7 +567,7 @@
   },
   {
    "kickoff": "20:00",
-   "match": "Σμούχα - Πίραμιντς",
+   "match": "Πετροτζέτ Σουέζ SC - Μόντερν Σπορτ Κλαμπ",
    "league": "Αίγυπτος - Premier League",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
@@ -919,143 +575,55 @@
   },
   {
    "kickoff": "20:00",
-   "match": "Μάχρεμπ ντε Φες - Τετουάν",
+   "match": "Κφαρ Σάμπα - Σ.Κ. Ντιμόνα",
+   "league": "Ισραήλ - Liga Alef",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "20:00",
+   "match": "Ιρόνι Μπέιτ Νταγκάν - Μπεϊτάρ Ραμάτ Γκαν",
+   "league": "Ισραήλ - Liga Bet",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "20:00",
+   "match": "Ράζα ντε Καζαμπλάνκα - WAC Καζαμπλάνκα",
    "league": "Μαρόκο - Botola Pro",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "20:30",
-   "match": "Σεστάο Ρίβερ Β' - SD Ινταούτσου",
-   "league": "Ισπανία - Divisiones Regionales",
+   "kickoff": "20:15",
+   "match": "Μπεϊτάρ Κφαρ Σαμπά Σλόμι - Χάποελ Κιριάτ Όνο",
+   "league": "Ισραήλ - Liga Bet",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "20:30",
-   "match": "Μποταφόγκο PB - Κίνιο Φουτεμπόλ Κλουμπ",
-   "league": "Διεθνή Συλλόγων - Φιλικά Συλλόγων",
+   "match": "Χάκοαχ Μακάμπι Άμινταρ Ραμάρ Γκαν U19 - Χάποελ Χερζίλια U19",
+   "league": "Ισραήλ - League U19",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "20:30",
-   "match": "Σερτζίπε - Κορουρίπε",
-   "league": "Διεθνή Συλλόγων - Φιλικά Συλλόγων",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "20:30",
-   "match": "Σπορτ Ρεσίφε (Γ) - Πιριπίρι FC PI (Γ) (Γ)",
-   "league": "Βραζιλία - Copa Maria Bonita (Γ)",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "20:45",
-   "match": "Γκαλντακάο - Σαντούτσου",
-   "league": "Ισπανία - Divisiones Regionales",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "21:30",
-   "match": "Αρμπρόουθ - Ινβερνές",
-   "league": "Σκωτία - Championship",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "21:45",
-   "match": "Έιρ - Μόρτον",
-   "league": "Σκωτία - Championship",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "21:45",
-   "match": "Αλόα - Iστ Φάιφ",
-   "league": "Σκωτία - League One",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "21:45",
-   "match": "Ρος Κάουντι - Μοντρόουζ",
-   "league": "Σκωτία - League One",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "21:45",
-   "match": "Στρανράερ - Ανάν Αθλέτικ",
-   "league": "Σκωτία - League Two",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "21:45",
-   "match": "Έλγκιν Σίτι - Φόρφαρ Αθλέτικ",
-   "league": "Σκωτία - League Two",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "21:45",
-   "match": "Μάσελμπεργκ Αθλέτικ - Μπέργουικ",
-   "league": "Σκωτία - Lowland Football League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "21:45",
-   "match": "Γκαλά Φεριντίν - Τράνεντ Τζούνιορς",
-   "league": "Σκωτία - Lowland Football League",
+   "kickoff": "21:00",
+   "match": "FC Ιρόνι Άριελ - FC Τζόφι Χάιφα",
+   "league": "Ισραήλ - Liga Bet",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "22:00",
-   "match": "Φαρ Ραμπάτ - Αμάλ Τιζνίτ",
-   "league": "Μαρόκο - Botola Pro",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Στράθσπεϊ Θίστλ - Μπάνκς Ο'Ντι",
-   "league": "Σκωτία - Highland Football League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Χάντλι - Φορμαντίν Γιουνάιτεντ",
-   "league": "Σκωτία - Highland Football League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Πόρτμορ Γιουνάιτεντ - Καβαλίερ",
+   "match": "Ρέισινγκ Γιουνάιντεντ - Μάουντ Πλεζάν",
    "league": "Τζαμάικα - Premier League",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
@@ -1063,24 +631,16 @@
   },
   {
    "kickoff": "22:00",
-   "match": "Τίβολι Γκάρντενς - Τρέζουρ Μπιτς",
+   "match": "Ντανμπεχόλντεν - Αρνέτ Γκάρντενς",
    "league": "Τζαμάικα - Premier League",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "22:15",
-   "match": "Τοντέλα - Μπενφίκα Β'",
-   "league": "Πορτογαλία - Liga 2",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "23:00",
-   "match": "Ατλέτικο Σαν Λούις - Τζάιμπα Μπράβα",
-   "league": "Διεθνή Συλλόγων - Φιλικά Συλλόγων",
+   "kickoff": "22:00",
+   "match": "Τρου-Τζούης FC - Μοντέγκο Μπέι",
+   "league": "Τζαμάικα - Premier League",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
