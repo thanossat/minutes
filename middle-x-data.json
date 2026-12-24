@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-24",
   "time": "06:00",
-  "scanned": 79,
-  "updated": null
+  "scanned": 80,
+  "updated": "15:15"
  },
  "earlier": [],
  "config": {
@@ -471,14 +471,6 @@
   },
   {
    "kickoff": "19:00",
-   "match": "Άραντ - Ιρόνι Ασκελόν",
-   "league": "Ισραήλ - Liga Bet",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "19:00",
    "match": "Χάποελ Άκρε - Μακάμπι Άχι Ναζαρέτ",
    "league": "Ισραήλ - State Cup",
    "status": "no_over_0_5",
@@ -513,6 +505,14 @@
    "kickoff": "19:00",
    "match": "Μακάμπι Γιαβνέ - Μακάμπι Χερζίλια",
    "league": "Ισραήλ - State Cup",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Άραντ - Ιρόνι Ασκελόν",
+   "league": "Ισραήλ - Liga Bet",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
@@ -577,6 +577,14 @@
    "kickoff": "20:00",
    "match": "Κφαρ Σάμπα - Σ.Κ. Ντιμόνα",
    "league": "Ισραήλ - Liga Alef",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "20:00",
+   "match": "MS Τιράτ Χακαρμέλ - Μασάντ",
+   "league": "Ισραήλ - Liga Bet",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
