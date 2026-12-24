@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-24",
   "time": "06:00",
-  "scanned": 80,
-  "updated": "15:15"
+  "scanned": 81,
+  "updated": "18:15"
  },
  "earlier": [],
  "config": {
@@ -575,6 +575,14 @@
   },
   {
    "kickoff": "20:00",
+   "match": "Ράζα ντε Καζαμπλάνκα - WAC Καζαμπλάνκα",
+   "league": "Μαρόκο - Botola Pro",
+   "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "20:00",
    "match": "Κφαρ Σάμπα - Σ.Κ. Ντιμόνα",
    "league": "Ισραήλ - Liga Alef",
    "status": "no_over_0_5",
@@ -594,14 +602,6 @@
    "match": "Ιρόνι Μπέιτ Νταγκάν - Μπεϊτάρ Ραμάτ Γκαν",
    "league": "Ισραήλ - Liga Bet",
    "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "20:00",
-   "match": "Ράζα ντε Καζαμπλάνκα - WAC Καζαμπλάνκα",
-   "league": "Μαρόκο - Botola Pro",
-   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -650,6 +650,14 @@
    "match": "Τρου-Τζούης FC - Μοντέγκο Μπέι",
    "league": "Τζαμάικα - Premier League",
    "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "22:30",
+   "match": "Μολίνες Γιουνάιτεντ - Τσάπελτον Μάρονς",
+   "league": "Τζαμάικα - Premier League",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   }
