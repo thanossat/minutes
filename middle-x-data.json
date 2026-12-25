@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-25",
   "time": "06:00",
-  "scanned": 106,
-  "updated": null
+  "scanned": 109,
+  "updated": "15:15"
  },
  "earlier": [],
  "config": {
@@ -575,14 +575,6 @@
   },
   {
    "kickoff": "15:30",
-   "match": "JS Καμπιλί U20 - ΕΣ Μπεν Ακνούν U20",
-   "league": "Αλγερία - Ligue 1 U20",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:30",
    "match": "Χοπς (Γ) - Κίκσταρτ (Γ)",
    "league": "Ινδία - National Football Championship (Γ)",
    "status": "no_over_0_5",
@@ -599,8 +591,24 @@
   },
   {
    "kickoff": "15:30",
+   "match": "JS Καμπιλί U20 - ΕΣ Μπεν Ακνούν U20",
+   "league": "Αλγερία - Ligue 1 U20",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "15:30",
    "match": "Φούλαντ Κουζεστάν - Γκολ Γκοχάρ",
    "league": "Ιράν - Persian Gulf Pro League",
+   "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "16:00",
+   "match": "Ράμθα - Αλ Γουεχντάτ",
+   "league": "Ιορδανία - Pro League",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
@@ -726,17 +734,17 @@
    "p_high": null
   },
   {
-   "kickoff": "16:00",
-   "match": "Ράμθα - Αλ Γουεχντάτ",
-   "league": "Ιορδανία - Pro League",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "kickoff": "17:00",
+   "match": "Πόρτ Σίτι - Σβέντρου Ολ Μπλακς",
+   "league": "Γκάνα - Premier League",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "17:00",
-   "match": "Πόρτ Σίτι - Σβέντρου Ολ Μπλακς",
-   "league": "Γκάνα - Premier League",
+   "match": "Αλ Μίναα - Αλ Τζουλάν",
+   "league": "Ιράκ - Stars League",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
@@ -753,14 +761,6 @@
    "kickoff": "17:00",
    "match": "Νόρθερν Σίτι - Γουά Πάουερ",
    "league": "Γκάνα - Division One",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Αλ Μίναα - Αλ Τζουλάν",
-   "league": "Ιράκ - Stars League",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
@@ -801,6 +801,22 @@
    "kickoff": "17:45",
    "match": "Αλ Νασρ Σαλαλάχ - Φάντζα",
    "league": "Ομάν - Sultan Cup",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Όντι - Ιγκλς",
+   "league": "Μαλδίβες - Premier League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Σούπερ Λιόννες (Γ) - AS Tigresses de Bougouni (Γ)",
+   "league": "Μάλι - Ligue 1 (Γ)",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
@@ -849,6 +865,14 @@
    "kickoff": "19:00",
    "match": "Ντουάν Νουακσότ - Πολίς ASC",
    "league": "Μαυριτανία - 1η Κατηγορία",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "20:15",
+   "match": "Μάντε (Γ) - AS Σούντου Μπάμπα (Γ)",
+   "league": "Μάλι - Ligue 1 (Γ)",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
