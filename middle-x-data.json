@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-26",
   "time": "06:00",
-  "scanned": 303,
-  "updated": null
+  "scanned": 316,
+  "updated": "15:15"
  },
  "earlier": [],
  "config": {
@@ -1167,14 +1167,6 @@
   },
   {
    "kickoff": "17:00",
-   "match": "Κορτράικ - Σερκλ Μπριζ",
-   "league": "Βέλγιο - 1A Pro League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
    "match": "Φόλκερκ - Νταντί Γιουνάιτεντ",
    "league": "Σκωτία - Premiership",
    "status": "missing_or_ambiguous_goal_ladder",
@@ -1207,9 +1199,9 @@
   },
   {
    "kickoff": "17:00",
-   "match": "Άδαμα Σίτι - Μπαχίρ Νταρ Κένεμα",
-   "league": "Αιθιοπία - Premier League",
-   "status": "no_over_0_5",
+   "match": "Κορτράικ - Σερκλ Μπριζ",
+   "league": "Βέλγιο - 1A Pro League",
+   "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
   },
@@ -1306,6 +1298,22 @@
    "match": "MK Ντονς - Λέιτον Όριεντ",
    "league": "Αγγλία - League One",
    "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Άδαμα Σίτι - Μπαχίρ Νταρ Κένεμα",
+   "league": "Αιθιοπία - Premier League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Φλαμουρτάρι Βλόρε - Ορίκου",
+   "league": "Αλβανία - Kategoria e Pare A",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -1655,6 +1663,14 @@
   },
   {
    "kickoff": "17:00",
+   "match": "Στάλιμπριτζ Σέλτικ - Μόσλεϊ",
+   "league": "Αγγλία - Northern League - Division One West",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
    "match": "Λάνκαστερ Σίτι - Μπάμπερ Μπρίτζ",
    "league": "Αγγλία - Northern League - Premier Division",
    "status": "missing_or_ambiguous_goal_ladder",
@@ -1855,14 +1871,6 @@
   },
   {
    "kickoff": "17:00",
-   "match": "Φλαμουρτάρι Βλόρε - Ορίκου",
-   "league": "Αλβανία - Kategoria e Pare A",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
    "match": "Ινστιτιούτ - Στράμπεϊν Αθλέτικ",
    "league": "Βόρεια Ιρλανδία - Championship",
    "status": "missing_or_ambiguous_goal_ladder",
@@ -1906,6 +1914,22 @@
    "match": "Ραθφρίλαντ Ρέιτζερς - Αρντς",
    "league": "Βόρεια Ιρλανδία - Championship",
    "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Μπαλικλέρ Κόμρεϊντς - Πορτστιούαρτ",
+   "league": "Βόρεια Ιρλανδία - National Conference League Premier",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Μπαλιμακάς Ρέιντζερς - Κόαγκ Γιουνάιτεντ",
+   "league": "Βόρεια Ιρλανδία - National Conference League Premier",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -2047,6 +2071,22 @@
   },
   {
    "kickoff": "17:00",
+   "match": "Κλασνακούντιν - Ρόθες FC",
+   "league": "Σκωτία - Highland Football League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Ντεβέρονβέιλ - Invergordon FC",
+   "league": "Σκωτία - Highland Football League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
    "match": "Μπρόρα Ρέιντζερς - Μπάκι Θίστλ",
    "league": "Σκωτία - Highland Football League",
    "status": "no_over_0_5",
@@ -2098,6 +2138,38 @@
    "match": "Νταμπάρτον - Κλάιντ",
    "league": "Σκωτία - League Two",
    "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Κλάιντμπανκ - Κάμπερνόλντ Κόλτς",
+   "league": "Σκωτία - Lowland Football League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Λινλιθγκόου Ρόουζ - Μπρόξμπερν Αθλέτικ",
+   "league": "Σκωτία - Lowland Football League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Πανεπιστήμιο Στέρλινγκ - Μπόνιριγκ Ρόουζ",
+   "league": "Σκωτία - Lowland Football League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Ιστ Στέρλινγκσαϊρ - Μπόνες Γιουνάιτεντ",
+   "league": "Σκωτία - Lowland Football League",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -2265,6 +2337,38 @@
    "kickoff": "18:30",
    "match": "Γουαλιντάν - Τενγκέθ",
    "league": "Σενεγάλη - Ligue 1",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:30",
+   "match": "Πορτ Ότονομ - ASFA",
+   "league": "Σενεγάλη - Ligue 2",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:30",
+   "match": "Πανεπιστημιακό Κλαμπ Ντακάρ - ASC Νιάρι Τάλι",
+   "league": "Σενεγάλη - Ligue 2",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:30",
+   "match": "Γκέλεβαρς - Τεράνγκα SC",
+   "league": "Σενεγάλη - Ligue 2",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:30",
+   "match": "Όσλο FA - AS Κάφριν",
+   "league": "Σενεγάλη - Ligue 2",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
