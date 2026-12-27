@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-27",
   "time": "06:00",
-  "scanned": 131,
-  "updated": "15:15"
+  "scanned": 132,
+  "updated": "18:15"
  },
  "earlier": [],
  "config": {
@@ -943,6 +943,14 @@
   },
   {
    "kickoff": "20:00",
+   "match": "Φελγκέιρας 1932 - Ακαδέμικα",
+   "league": "Πορτογαλία - Liga 2",
+   "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "20:00",
    "match": "Πίραμιντς - Ζάμαλεκ",
    "league": "Αίγυπτος - Premier League",
    "status": "missing_or_ambiguous_goal_ladder",
@@ -977,14 +985,6 @@
    "kickoff": "20:00",
    "match": "Γουάινταντ Τεμάρα - Ιτιχάντ Τανγκέρ",
    "league": "Μαρόκο - Botola Pro",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "20:00",
-   "match": "Φελγκέιρας 1932 - Ακαδέμικα",
-   "league": "Πορτογαλία - Liga 2",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
    "p_high": null
@@ -1040,6 +1040,14 @@
   {
    "kickoff": "22:00",
    "match": "Τσάπελτον Μάρονς - Τίβολι Γκάρντενς",
+   "league": "Τζαμάικα - Premier League",
+   "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Τρέζουρ Μπιτς - Γουότερχαους",
    "league": "Τζαμάικα - Premier League",
    "status": "missing_or_ambiguous_goal_ladder",
    "line": null,
