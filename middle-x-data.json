@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-27",
   "time": "06:00",
-  "scanned": 129,
-  "updated": null
+  "scanned": 131,
+  "updated": "15:15"
  },
  "earlier": [],
  "config": {
@@ -502,6 +502,22 @@
    "p_high": null
   },
   {
+   "kickoff": "17:00",
+   "match": "Κολόμπ ντου Τζα ε Λόμπο - Πάνθερε Σπορτίβε",
+   "league": "Καμερούν - Elite One",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:30",
+   "match": "Αλ Σαλίγια - Μουαϊθέρ SC",
+   "league": "Κατάρ - QSL Cup",
+   "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
    "kickoff": "16:00",
    "match": "Κόβεντρι Σίτι - Τσέλσι",
    "league": "Αγγλία - Premier League",
@@ -638,6 +654,14 @@
    "p_high": null
   },
   {
+   "kickoff": "16:30",
+   "match": "Ολίμπικ Ντκέιρα - Στάντ Μαροκέν",
+   "league": "Μαρόκο - Botola 2",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
    "kickoff": "16:45",
    "match": "ASGNN - US Γκενταμέρι Νασιονάλ",
    "league": "Νίγηρας - Κύπελλο",
@@ -711,14 +735,6 @@
   },
   {
    "kickoff": "17:00",
-   "match": "Κολόμπ ντου Τζα ε Λόμπο - Πάνθερε Σπορτίβε",
-   "league": "Καμερούν - Elite One",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
    "match": "Ναταλίς ντε Ποντ-Νουάρ - B. Κλαμπ Μοκαντά",
    "league": "Κονγκό - Premier League",
    "status": "no_over_0_5",
@@ -759,14 +775,6 @@
   },
   {
    "kickoff": "17:30",
-   "match": "Αλ Σαλίγια - Μουαϊθέρ SC",
-   "league": "Κατάρ - QSL Cup",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:30",
    "match": "ADJE ντε Μποντό - Ρουαγιάλ",
    "league": "Μπουρκίνα Φάσο - Ligue 2",
    "status": "no_over_0_5",
@@ -794,6 +802,14 @@
    "match": "Αλ Νασρ - Αλ Βασλ",
    "league": "AFC Συλλόγων - AFC Champions League Elite",
    "status": "missing_or_ambiguous_goal_ladder",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Γκάμπια Πορτς Οθόριτι - TMT FC",
+   "league": "Γκάμπια - GFF League Division One",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
