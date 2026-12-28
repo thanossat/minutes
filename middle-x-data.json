@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-28",
   "time": "06:00",
-  "scanned": 137,
-  "updated": "12:01"
+  "scanned": 139,
+  "updated": "15:15"
  },
  "earlier": [],
  "config": {
@@ -1348,6 +1348,102 @@
    "p_high": null
   },
   {
+   "kickoff": "16:50",
+   "match": "Αλ Άνγουορ - Αλ Ραέντ",
+   "league": "Σαουδική Αραβία - First Division",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1772
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Χόρντσερτς - Μπόρεχαμ Γουντ",
+   "league": "Αγγλία - National League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1399
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Όλτρινχαμ - Μπάροου",
+   "league": "Αγγλία - National League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1263
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Καρλάιλ - Χάρτλπουλ",
+   "league": "Αγγλία - National League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1436
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Όξφορντ Σίτι - Χέρεφορντ",
+   "league": "Αγγλία - National League North",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Χέντνεσφορντ Τάουν - Τσόρλι",
+   "league": "Αγγλία - National League North",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1801
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Γουέστον Σούπερ Μάρε - Τρούρο Σίτι",
+   "league": "Αγγλία - National League South",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1642
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Χάμπτον & Ρίτσμοντ - Χέμελ Χέμπστεντ",
+   "league": "Αγγλία - National League South",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1952
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Ντάγκεναμ - Μέιντστοουν Γιουνάιτεντ",
+   "league": "Αγγλία - National League South",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1759
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Γιαπέι - Ντόρμα Γιούνιτι",
+   "league": "Γκάνα - Division One",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:30",
+   "match": "Αλ Καριτιγιάθ - Αλ Μπίντα",
+   "league": "Κατάρ - QSL Cup",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1935
+  },
+  {
+   "kickoff": "20:00",
+   "match": "Ελ Κανάχ - Πετροτζέτ Σουέζ SC",
+   "league": "Αίγυπτος - Premier League",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1377
+  },
+  {
    "kickoff": "15:30",
    "match": "Ιστ Μπενγκάλ (Γ) - Κίκσταρτ (Γ)",
    "league": "Ινδία - National Football Championship (Γ)",
@@ -1396,44 +1492,12 @@
    "p_high": null
   },
   {
-   "kickoff": "16:50",
-   "match": "Αλ Άνγουορ - Αλ Ραέντ",
-   "league": "Σαουδική Αραβία - First Division",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1772
-  },
-  {
    "kickoff": "17:00",
    "match": "Φάιλντ - Γκέιτσχεντ",
    "league": "Αγγλία - National League",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Χόρντσερτς - Μπόρεχαμ Γουντ",
-   "league": "Αγγλία - National League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1399
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Όλτρινχαμ - Μπάροου",
-   "league": "Αγγλία - National League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1263
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Καρλάιλ - Χάρτλπουλ",
-   "league": "Αγγλία - National League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1436
   },
   {
    "kickoff": "17:00",
@@ -1621,14 +1685,6 @@
   },
   {
    "kickoff": "17:00",
-   "match": "Όξφορντ Σίτι - Χέρεφορντ",
-   "league": "Αγγλία - National League North",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1874
-  },
-  {
-   "kickoff": "17:00",
    "match": "Τέλφορντ - Μάκλσφιλντ",
    "league": "Αγγλία - National League North",
    "status": "no_over_0_5",
@@ -1669,14 +1725,6 @@
   },
   {
    "kickoff": "17:00",
-   "match": "Χέντνεσφορντ Τάουν - Τσόρλι",
-   "league": "Αγγλία - National League North",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1801
-  },
-  {
-   "kickoff": "17:00",
    "match": "Σκάρμπορο - Γουόρκσοπ Τάουν",
    "league": "Αγγλία - National League North",
    "status": "no_over_0_5",
@@ -1706,30 +1754,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Γουέστον Σούπερ Μάρε - Τρούρο Σίτι",
-   "league": "Αγγλία - National League South",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1642
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Χάμπτον & Ρίτσμοντ - Χέμελ Χέμπστεντ",
-   "league": "Αγγλία - National League South",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1952
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Ντάγκεναμ - Μέιντστοουν Γιουνάιτεντ",
-   "league": "Αγγλία - National League South",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1759
   },
   {
    "kickoff": "17:00",
@@ -1821,14 +1845,6 @@
   },
   {
    "kickoff": "17:00",
-   "match": "Γιαπέι - Ντόρμα Γιούνιτι",
-   "league": "Γκάνα - Division One",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
    "match": "Αλ Ιτιχάντ Μισουράτα - Αλ Αχλί Τρίπολη",
    "league": "Λιβύη - Premier League",
    "status": "no_over_0_5",
@@ -1909,14 +1925,6 @@
   },
   {
    "kickoff": "17:30",
-   "match": "Αλ Καριτιγιάθ - Αλ Μπίντα",
-   "league": "Κατάρ - QSL Cup",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1935
-  },
-  {
-   "kickoff": "17:30",
    "match": "Αλ Σαχανίγια - Αλ Μεσαϊμέερ",
    "league": "Κατάρ - QSL Cup",
    "status": "no_over_0_5",
@@ -1941,7 +1949,23 @@
   },
   {
    "kickoff": "18:00",
+   "match": "Κόλει Σταρς - BST Γκάλαξι",
+   "league": "Γκάμπια - GFF League Division One",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:00",
    "match": "Χαρτ - Γκάμπιαν Ντατς Λάιονς",
+   "league": "Γκάμπια - GFF League Division One",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Κανάιφινγκ Ιστ FC - Mπρικάμα Γιουνάιτεντ",
    "league": "Γκάμπια - GFF League Division One",
    "status": "no_over_0_5",
    "line": null,
@@ -1978,14 +2002,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "20:00",
-   "match": "Ελ Κανάχ - Πετροτζέτ Σουέζ SC",
-   "league": "Αίγυπτος - Premier League",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1377
   },
   {
    "kickoff": "20:30",
