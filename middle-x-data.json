@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-28",
   "time": "06:00",
-  "scanned": 118,
-  "updated": null
+  "scanned": 137,
+  "updated": "12:01"
  },
  "earlier": [],
  "config": {
@@ -11,7 +11,1021 @@
   "MAX_P_HIGH": 0.12,
   "MIN_SWEET": 0.1
  },
- "candidates": [],
+ "candidates": [
+  {
+   "event_id": "97255597",
+   "match": "Αλ Μοκαουλούν - Άμπο Κιρ Σεμάντ",
+   "league": "Αίγυπτος - Premier League",
+   "kickoff": "17:00",
+   "flag": "OK",
+   "main_line": 1.5,
+   "over05": 1.14,
+   "x": 2.72,
+   "url": "https://www.stoiximan.gr/apodoseis/al-mokaouloun-abo-kir-semad/97255597/",
+   "chosen": {
+    "line": 4.5,
+    "under_odds": 1.05,
+    "over_line_odds": 8.0,
+    "stake_over": 0.69,
+    "stake_under": 7.11,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.25,
+    "draw": 0.8,
+    "high": -7.21,
+    "p_high": 0.116,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 3.5,
+    "under_odds": 1.15,
+    "over_line_odds": 4.7,
+    "stake_over": 1.31,
+    "stake_under": 6.49,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.96,
+    "draw": 1.5,
+    "high": -6.51,
+    "p_high": 0.1966,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.575,
+   "ev_stats": 0.107,
+   "stats": {
+    "flag": "OK",
+    "reasons": [],
+    "insight_flags": [],
+    "h2h": [
+     1,
+     3
+    ],
+    "exceed": 0,
+    "p_model": 0.0237,
+    "p_market": 0.116,
+    "warnings": [],
+    "v1": {
+     "flag": "OK",
+     "reasons": []
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      2,
+      4,
+      0,
+      3,
+      3
+     ],
+     "avg": 2.4,
+     "over25_rate": 0.6
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      0,
+      2,
+      1,
+      0,
+      1
+     ],
+     "avg": 0.8,
+     "over25_rate": 0.0
+    }
+   },
+   "home_name": "Αλ Μοκαουλούν",
+   "away_name": "Άμπο Κιρ Σεμάντ"
+  },
+  {
+   "event_id": "97550614",
+   "match": "Ζιλ Βισέντε - Αρούκα",
+   "league": "Πορτογαλία - Primeira Liga",
+   "kickoff": "20:45",
+   "flag": "OK",
+   "main_line": 2.5,
+   "over05": 1.08,
+   "x": 3.35,
+   "url": "https://www.stoiximan.gr/apodoseis/zil-visede-arouka/97550614/",
+   "chosen": {
+    "line": 5.5,
+    "under_odds": 1.04,
+    "over_line_odds": 11.75,
+    "stake_over": 0.75,
+    "stake_under": 7.05,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.14,
+    "draw": 0.81,
+    "high": -7.19,
+    "p_high": 0.0813,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 4.5,
+    "under_odds": 1.11,
+    "over_line_odds": 6.8,
+    "stake_over": 1.19,
+    "stake_under": 6.61,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.62,
+    "draw": 1.29,
+    "high": -6.71,
+    "p_high": 0.1403,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.362,
+   "ev_stats": -0.011,
+   "stats": {
+    "flag": "OK",
+    "reasons": [],
+    "insight_flags": [],
+    "h2h": [
+     4,
+     4,
+     2
+    ],
+    "exceed": 0,
+    "p_model": 0.0357,
+    "p_market": 0.0813,
+    "warnings": [],
+    "v1": {
+     "flag": "OK",
+     "reasons": []
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      1,
+      4,
+      1,
+      5,
+      3
+     ],
+     "avg": 2.8,
+     "over25_rate": 0.6
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      2,
+      2,
+      5,
+      0,
+      1
+     ],
+     "avg": 2.0,
+     "over25_rate": 0.2
+    }
+   },
+   "home_name": "Ζιλ Βισέντε",
+   "away_name": "Αρούκα"
+  },
+  {
+   "event_id": "97255553",
+   "match": "Αλ Αχλί Κάιρο - Αλ Ιτιχάντ Αλεξάνδρεια",
+   "league": "Αίγυπτος - Premier League",
+   "kickoff": "20:00",
+   "flag": "OK",
+   "main_line": 2.5,
+   "over05": 1.06,
+   "x": 4.2,
+   "url": "https://www.stoiximan.gr/apodoseis/al-axli-kairo-al-itixad-aleksandreia/97255553/",
+   "chosen": {
+    "line": 5.5,
+    "under_odds": 1.04,
+    "over_line_odds": 8.5,
+    "stake_over": 0.91,
+    "stake_under": 6.89,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.13,
+    "draw": 0.97,
+    "high": -7.04,
+    "p_high": 0.109,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 4.5,
+    "under_odds": 1.12,
+    "over_line_odds": 5.4,
+    "stake_over": 1.4,
+    "stake_under": 6.4,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.65,
+    "draw": 1.49,
+    "high": -6.52,
+    "p_high": 0.1718,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.587,
+   "ev_stats": -0.024,
+   "stats": {
+    "flag": "OK",
+    "reasons": [],
+    "insight_flags": [],
+    "h2h": [
+     3
+    ],
+    "exceed": 0,
+    "p_model": 0.042,
+    "p_market": 0.109,
+    "warnings": [],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.0 γκολ"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      4,
+      5,
+      3,
+      2,
+      1
+     ],
+     "avg": 3.0,
+     "over25_rate": 0.6
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      2,
+      2,
+      4,
+      2,
+      0
+     ],
+     "avg": 2.0,
+     "over25_rate": 0.2
+    }
+   },
+   "home_name": "Αλ Αχλί Κάιρο",
+   "away_name": "Αλ Ιτιχάντ Αλεξάνδρεια"
+  },
+  {
+   "event_id": "97593141",
+   "match": "Γουόρθινγκ - Όλντερσοτ",
+   "league": "Αγγλία - National League",
+   "kickoff": "17:00",
+   "flag": "OK",
+   "main_line": 3.5,
+   "over05": 1.02,
+   "x": 4.3,
+   "url": "https://www.stoiximan.gr/apodoseis/gouorthing-oldersot/97593141/",
+   "chosen": {
+    "line": 6.5,
+    "under_odds": 1.05,
+    "over_line_odds": 8.25,
+    "stake_over": 1.0,
+    "stake_under": 6.8,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.16,
+    "draw": 1.02,
+    "high": -6.98,
+    "p_high": 0.1129,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 5.5,
+    "under_odds": 1.14,
+    "over_line_odds": 5.2,
+    "stake_over": 1.53,
+    "stake_under": 6.27,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.71,
+    "draw": 1.57,
+    "high": -6.44,
+    "p_high": 0.1798,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.545,
+   "ev_stats": 0.04,
+   "stats": {
+    "flag": "OK",
+    "reasons": [
+     "φόρμα: 1 αγώνας/ες πάνω από 6.5"
+    ],
+    "insight_flags": [],
+    "h2h": [],
+    "exceed": 1,
+    "p_model": 0.0388,
+    "p_market": 0.1129,
+    "warnings": [
+     "φόρμα: 1 αγώνας/ες πάνω από 6.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "φιλοξενούμενη: μ.ό. 3.4 γκολ"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      1,
+      1,
+      6,
+      2,
+      4
+     ],
+     "avg": 2.8,
+     "over25_rate": 0.4
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      3,
+      5,
+      1,
+      7,
+      1
+     ],
+     "avg": 3.4,
+     "over25_rate": 0.6
+    }
+   },
+   "home_name": "Γουόρθινγκ",
+   "away_name": "Όλντερσοτ"
+  },
+  {
+   "event_id": "96558090",
+   "match": "Σάτον Γιουνάιτεντ - Σάουθεντ",
+   "league": "Αγγλία - National League",
+   "kickoff": "17:00",
+   "flag": "RISKY",
+   "main_line": 2.5,
+   "over05": 1.05,
+   "x": 3.75,
+   "url": "https://www.stoiximan.gr/apodoseis/saton-giounaited-saouthed/96558090/",
+   "chosen": {
+    "line": 5.5,
+    "under_odds": 1.06,
+    "over_line_odds": 7.9,
+    "stake_over": 0.96,
+    "stake_under": 6.84,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.26,
+    "draw": 1.01,
+    "high": -6.99,
+    "p_high": 0.1183,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 4.5,
+    "under_odds": 1.17,
+    "over_line_odds": 4.7,
+    "stake_over": 1.6,
+    "stake_under": 6.2,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.93,
+    "draw": 1.68,
+    "high": -6.32,
+    "p_high": 0.1993,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.519,
+   "ev_stats": -0.168,
+   "stats": {
+    "flag": "RISKY",
+    "reasons": [
+     "πιθ. high μοντέλο 7.4% / αγορά 11.8%"
+    ],
+    "insight_flags": [],
+    "h2h": [
+     3,
+     1,
+     2
+    ],
+    "exceed": 0,
+    "p_model": 0.0742,
+    "p_market": 0.1183,
+    "warnings": [],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: Over 2.5 σε 80%",
+      "φιλοξενούμενη: μ.ό. 3.2 γκολ",
+      "φιλοξενούμενη: Over 2.5 σε 80%"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      3,
+      3,
+      4,
+      3,
+      0
+     ],
+     "avg": 2.6,
+     "over25_rate": 0.8
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      3,
+      3,
+      5,
+      2,
+      3
+     ],
+     "avg": 3.2,
+     "over25_rate": 0.8
+    }
+   },
+   "home_name": "Σάτον Γιουνάιτεντ",
+   "away_name": "Σάουθεντ"
+  },
+  {
+   "event_id": "96558093",
+   "match": "Τάμγουορθ - Κιντερμίνστερ",
+   "league": "Αγγλία - National League",
+   "kickoff": "17:00",
+   "flag": "RISKY",
+   "main_line": 2.5,
+   "over05": 1.05,
+   "x": 3.45,
+   "url": "https://www.stoiximan.gr/apodoseis/tamgouorth-kiderminster/96558093/",
+   "chosen": {
+    "line": 5.5,
+    "under_odds": 1.06,
+    "over_line_odds": 8.0,
+    "stake_over": 0.9,
+    "stake_under": 6.9,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.26,
+    "draw": 0.95,
+    "high": -7.05,
+    "p_high": 0.117,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 4.5,
+    "under_odds": 1.16,
+    "over_line_odds": 4.8,
+    "stake_over": 1.49,
+    "stake_under": 6.31,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.88,
+    "draw": 1.57,
+    "high": -6.44,
+    "p_high": 0.1946,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.513,
+   "ev_stats": -0.388,
+   "stats": {
+    "flag": "RISKY",
+    "reasons": [
+     "πιθ. high μοντέλο 10.5% / αγορά 11.7%"
+    ],
+    "insight_flags": [],
+    "h2h": [],
+    "exceed": 0,
+    "p_model": 0.1054,
+    "p_market": 0.117,
+    "warnings": [],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.0 γκολ",
+      "φιλοξενούμενη: μ.ό. 3.4 γκολ",
+      "φιλοξενούμενη: Over 2.5 σε 80%"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      4,
+      2,
+      3,
+      2,
+      4
+     ],
+     "avg": 3.0,
+     "over25_rate": 0.6
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      4,
+      3,
+      4,
+      2,
+      4
+     ],
+     "avg": 3.4,
+     "over25_rate": 0.8
+    }
+   },
+   "home_name": "Τάμγουορθ",
+   "away_name": "Κιντερμίνστερ"
+  },
+  {
+   "event_id": "96796444",
+   "match": "Πόρτο - Νασιονάλ Μαδέιρα",
+   "league": "Πορτογαλία - Primeira Liga",
+   "kickoff": "22:45",
+   "flag": "RISKY",
+   "main_line": 3.5,
+   "over05": 1.02,
+   "x": 9.0,
+   "url": "https://www.stoiximan.gr/apodoseis/porto-nasional-madeira/96796444/",
+   "chosen": {
+    "line": 6.5,
+    "under_odds": 1.07,
+    "over_line_odds": 8.5,
+    "stake_over": 2.0,
+    "stake_under": 5.8,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.25,
+    "draw": 2.05,
+    "high": -5.96,
+    "p_high": 0.1118,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 5.5,
+    "under_odds": 1.17,
+    "over_line_odds": 5.0,
+    "stake_over": 2.5,
+    "stake_under": 5.3,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.75,
+    "draw": 2.55,
+    "high": -5.45,
+    "p_high": 0.1896,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.388,
+   "ev_stats": 0.292,
+   "stats": {
+    "flag": "RISKY",
+    "reasons": [
+     "πιθ. high μοντέλο 4.5% / αγορά 11.2%",
+     "φόρμα: 1 αγώνας/ες πάνω από 6.5",
+     "insights: τάση για πολλά γκολ"
+    ],
+    "insight_flags": [
+     "Σε 4 από τα 5 τελευταία ματς της Πόρτο στην Primeira Liga σημειώθηκαν over 2,5 γκολ."
+    ],
+    "h2h": [
+     1,
+     1,
+     3,
+     2
+    ],
+    "exceed": 1,
+    "p_model": 0.0446,
+    "p_market": 0.1118,
+    "warnings": [
+     "φόρμα: 1 αγώνας/ες πάνω από 6.5",
+     "insights: τάση για πολλά γκολ"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 4.2 γκολ",
+      "γηπεδούχος: Over 2.5 σε 80%"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      7,
+      5,
+      4,
+      2,
+      3
+     ],
+     "avg": 4.2,
+     "over25_rate": 0.8
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      2,
+      1,
+      4,
+      3,
+      1
+     ],
+     "avg": 2.2,
+     "over25_rate": 0.4
+    }
+   },
+   "home_name": "Πόρτο",
+   "away_name": "Νασιονάλ Μαδέιρα"
+  },
+  {
+   "event_id": "97196518",
+   "match": "Γουόκινγκ - Γέοβιλ",
+   "league": "Αγγλία - National League",
+   "kickoff": "17:00",
+   "flag": "RISKY",
+   "main_line": 3.5,
+   "over05": 1.03,
+   "x": 3.65,
+   "url": "https://www.stoiximan.gr/apodoseis/gouoking-geovil/97196518/",
+   "chosen": {
+    "line": 6.5,
+    "under_odds": 1.04,
+    "over_line_odds": 9.5,
+    "stake_over": 0.8,
+    "stake_under": 7.0,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.1,
+    "draw": 0.83,
+    "high": -7.18,
+    "p_high": 0.0987,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 5.5,
+    "under_odds": 1.1,
+    "over_line_odds": 6.2,
+    "stake_over": 1.19,
+    "stake_under": 6.61,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.5,
+    "draw": 1.23,
+    "high": -6.77,
+    "p_high": 0.1507,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.508,
+   "ev_stats": -0.184,
+   "stats": {
+    "flag": "RISKY",
+    "reasons": [
+     "πιθ. high μοντέλο 5.8% / αγορά 9.9%"
+    ],
+    "insight_flags": [],
+    "h2h": [
+     1,
+     1,
+     2
+    ],
+    "exceed": 0,
+    "p_model": 0.0579,
+    "p_market": 0.0987,
+    "warnings": [],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.6 γκολ",
+      "γηπεδούχος: Over 2.5 σε 100%",
+      "φιλοξενούμενη: μ.ό. 3.2 γκολ",
+      "φιλοξενούμενη: Over 2.5 σε 80%"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      3,
+      6,
+      3,
+      3,
+      3
+     ],
+     "avg": 3.6,
+     "over25_rate": 1.0
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      3,
+      4,
+      2,
+      3,
+      4
+     ],
+     "avg": 3.2,
+     "over25_rate": 0.8
+    }
+   },
+   "home_name": "Γουόκινγκ",
+   "away_name": "Γέοβιλ"
+  },
+  {
+   "event_id": "96558094",
+   "match": "Χάλιφαξ Τάουν - Σκάνθορπ",
+   "league": "Αγγλία - National League",
+   "kickoff": "17:00",
+   "flag": "RISKY",
+   "main_line": 3.5,
+   "over05": 1.025,
+   "x": 4.25,
+   "url": "https://www.stoiximan.gr/apodoseis/xalifaks-taoun-skanthorp/96558094/",
+   "chosen": {
+    "line": 6.5,
+    "under_odds": 1.05,
+    "over_line_odds": 8.75,
+    "stake_over": 0.99,
+    "stake_under": 6.81,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.17,
+    "draw": 1.02,
+    "high": -6.99,
+    "p_high": 0.1071,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 5.5,
+    "under_odds": 1.12,
+    "over_line_odds": 5.5,
+    "stake_over": 1.41,
+    "stake_under": 6.39,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.6,
+    "draw": 1.45,
+    "high": -6.55,
+    "p_high": 0.1692,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.5,
+   "ev_stats": -0.262,
+   "stats": {
+    "flag": "RISKY",
+    "reasons": [
+     "πιθ. high μοντέλο 8.2% / αγορά 10.7%",
+     "φόρμα: 1 αγώνας/ες πάνω από 6.5"
+    ],
+    "insight_flags": [],
+    "h2h": [
+     3,
+     2
+    ],
+    "exceed": 1,
+    "p_model": 0.0818,
+    "p_market": 0.1071,
+    "warnings": [
+     "φόρμα: 1 αγώνας/ες πάνω από 6.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.0 γκολ",
+      "φιλοξενούμενη: μ.ό. 4.4 γκολ",
+      "φιλοξενούμενη: Over 2.5 σε 80%"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      4,
+      3,
+      2,
+      4,
+      2
+     ],
+     "avg": 3.0,
+     "over25_rate": 0.6
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      3,
+      2,
+      9,
+      5,
+      3
+     ],
+     "avg": 4.4,
+     "over25_rate": 0.8
+    }
+   },
+   "home_name": "Χάλιφαξ Τάουν",
+   "away_name": "Σκάνθορπ"
+  },
+  {
+   "event_id": "97354895",
+   "match": "Mαρίτιμο - Μπράγκα",
+   "league": "Πορτογαλία - Primeira Liga",
+   "kickoff": "20:00",
+   "flag": "REJECT",
+   "main_line": 2.5,
+   "over05": 1.06,
+   "x": 4.0,
+   "url": "https://www.stoiximan.gr/apodoseis/maritimo-braga/97354895/",
+   "chosen": {
+    "line": 5.5,
+    "under_odds": 1.06,
+    "over_line_odds": 9.5,
+    "stake_over": 1.0,
+    "stake_under": 6.8,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.27,
+    "draw": 1.07,
+    "high": -6.94,
+    "p_high": 0.1004,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 4.5,
+    "under_odds": 1.16,
+    "over_line_odds": 5.3,
+    "stake_over": 1.59,
+    "stake_under": 6.21,
+    "stake_x": 0.2,
+    "zero": 0.0,
+    "sweet": 0.89,
+    "draw": 1.69,
+    "high": -6.31,
+    "p_high": 0.1796,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.368,
+   "ev_stats": -0.44,
+   "stats": {
+    "flag": "REJECT",
+    "reasons": [
+     "πιθ. high μοντέλο 11.7% / αγορά 10.0%"
+    ],
+    "insight_flags": [],
+    "h2h": [],
+    "exceed": 0,
+    "p_model": 0.1171,
+    "p_market": 0.1004,
+    "warnings": [],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.0 γκολ",
+      "φιλοξενούμενη: μ.ό. 3.6 γκολ"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      2,
+      3,
+      5,
+      3,
+      2
+     ],
+     "avg": 3.0,
+     "over25_rate": 0.6
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      5,
+      5,
+      5,
+      2,
+      1
+     ],
+     "avg": 3.6,
+     "over25_rate": 0.6
+    }
+   },
+   "home_name": "Mαρίτιμο",
+   "away_name": "Μπράγκα"
+  },
+  {
+   "event_id": "97543470",
+   "match": "Ελ Γκούνα - Γκαζ Ελ Μαχαλά",
+   "league": "Αίγυπτος - Premier League",
+   "kickoff": "17:00",
+   "flag": "REJECT",
+   "main_line": 1.5,
+   "over05": 1.14,
+   "x": 2.7,
+   "url": "https://www.stoiximan.gr/apodoseis/el-gouna-gaz-el-maxala/97543470/",
+   "chosen": {
+    "line": 4.5,
+    "under_odds": 1.04,
+    "over_line_odds": 8.5,
+    "stake_over": 0.62,
+    "stake_under": 7.18,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.17,
+    "draw": 0.71,
+    "high": -7.29,
+    "p_high": 0.109,
+    "passes": true,
+    "risk_ok": true
+   },
+   "alternative": {
+    "line": 3.5,
+    "under_odds": 1.13,
+    "over_line_odds": 5.0,
+    "stake_over": 1.19,
+    "stake_under": 6.61,
+    "stake_x": 0.2,
+    "zero": 0.01,
+    "sweet": 0.83,
+    "draw": 1.37,
+    "high": -6.64,
+    "p_high": 0.1843,
+    "passes": true,
+    "risk_ok": false
+   },
+   "ev_market": -0.591,
+   "ev_stats": -1.004,
+   "stats": {
+    "flag": "REJECT",
+    "reasons": [
+     "πιθ. high μοντέλο 16.8% / αγορά 10.9%",
+     "φόρμα: 1 αγώνας/ες πάνω από 4.5"
+    ],
+    "insight_flags": [],
+    "h2h": [
+     1,
+     0,
+     4
+    ],
+    "exceed": 1,
+    "p_model": 0.1682,
+    "p_market": 0.109,
+    "warnings": [
+     "φόρμα: 1 αγώνας/ες πάνω από 4.5"
+    ],
+    "v1": {
+     "flag": "REJECT",
+     "reasons": [
+      "γηπεδούχος: μ.ό. 3.4 γκολ"
+     ]
+    },
+    "criteria": "v2",
+    "home_form": {
+     "scope": "league",
+     "totals": [
+      7,
+      2,
+      3,
+      3,
+      2
+     ],
+     "avg": 3.4,
+     "over25_rate": 0.6
+    },
+    "away_form": {
+     "scope": "league",
+     "totals": [
+      2,
+      4,
+      3,
+      2,
+      1
+     ],
+     "avg": 2.4,
+     "over25_rate": 0.4
+    }
+   },
+   "home_name": "Ελ Γκούνα",
+   "away_name": "Γκαζ Ελ Μαχαλά"
+  }
+ ],
  "others": [
   {
    "kickoff": "08:00",
@@ -150,10 +1164,18 @@
    "p_high": null
   },
   {
+   "kickoff": "13:00",
+   "match": "Warin Chamrap FC - Ρομκλάο Γιουνάιτεντ",
+   "league": "Ταϊλάνδη - FA Cup",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
    "kickoff": "14:00",
    "match": "Μπόρνεο Σαμαρίντα - Μαντούρα Γιουνάιτεντ",
    "league": "Ινδονησία - Liga 1",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -191,17 +1213,25 @@
   },
   {
    "kickoff": "14:30",
-   "match": "Αλ Ταΐ - Αλ Τζεέλ",
-   "league": "Σαουδική Αραβία - First Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "match": "Σμούχα (Γ) - Νάσιοναλ Μπανκ (Γ)",
+   "league": "Αίγυπτος - Premier League (Γ)",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "14:30",
+   "match": "Αλ Ταΐ - Αλ Τζεέλ",
+   "league": "Σαουδική Αραβία - First Division",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1692
+  },
+  {
+   "kickoff": "14:30",
    "match": "Αλ Τζαντάλ - Αλ Ουλά",
    "league": "Σαουδική Αραβία - First Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -247,9 +1277,33 @@
   },
   {
    "kickoff": "15:00",
+   "match": "Κονκόρντ Ρέιντζερς - Κάνβεϊ Άιλαντ",
+   "league": "Αγγλία - Isthmian League - Division One North",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "15:00",
+   "match": "Μπάουερς Πίτσι - Χάσταγκ Γιουνάιτεντ",
+   "league": "Αγγλία - Isthmian League - Division One North",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "15:00",
+   "match": "Γουέστφιλντ - Ρέινς Παρκ Βέιλ",
+   "league": "Αγγλία - Isthmian League - Division One South Central",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "15:00",
    "match": "Στάνγουεϊ Ρόβερς - Μάλντον & Τίπτρι",
    "league": "Αγγλία - Isthmian League - Premier Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -265,7 +1319,7 @@
    "kickoff": "15:00",
    "match": "Αλ Αραμπί Ντόχα - Λουζαΐλ Σίτι",
    "league": "Κατάρ - QSL Cup",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -297,6 +1351,14 @@
    "kickoff": "15:30",
    "match": "Ιστ Μπενγκάλ (Γ) - Κίκσταρτ (Γ)",
    "league": "Ινδία - National Football Championship (Γ)",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "15:30",
+   "match": "Ολυμπίκ Αζαγουέα - Αλ Μαντίνα",
+   "league": "Λιβύη - Premier League",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
@@ -337,15 +1399,15 @@
    "kickoff": "16:50",
    "match": "Αλ Άνγουορ - Αλ Ραέντ",
    "league": "Σαουδική Αραβία - First Division",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1772
   },
   {
    "kickoff": "17:00",
    "match": "Φάιλντ - Γκέιτσχεντ",
    "league": "Αγγλία - National League",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -353,79 +1415,79 @@
    "kickoff": "17:00",
    "match": "Χόρντσερτς - Μπόρεχαμ Γουντ",
    "league": "Αγγλία - National League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1399
   },
   {
    "kickoff": "17:00",
    "match": "Όλτρινχαμ - Μπάροου",
    "league": "Αγγλία - National League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Σάτον Γιουνάιτεντ - Σάουθεντ",
-   "league": "Αγγλία - National League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Τάμγουορθ - Κιντερμίνστερ",
-   "league": "Αγγλία - National League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Χάλιφαξ Τάουν - Σκάνθορπ",
-   "league": "Αγγλία - National League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Γουόκινγκ - Γέοβιλ",
-   "league": "Αγγλία - National League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1263
   },
   {
    "kickoff": "17:00",
    "match": "Καρλάιλ - Χάρτλπουλ",
    "league": "Αγγλία - National League",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1436
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Τέικλι - Γουολθαμστόου",
+   "league": "Αγγλία - Isthmian League - Division One North",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "17:00",
-   "match": "Γουόρθινγκ - Όλντερσοτ",
-   "league": "Αγγλία - National League",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "match": "Γουίτχαμ Τάουν - Μπράιτλινγκσι",
+   "league": "Αγγλία - Isthmian League - Division One North",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "17:00",
-   "match": "Αλ Μοκαουλούν - Άμπο Κιρ Σεμάντ",
-   "league": "Αίγυπτος - Premier League",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "match": "Τίλμπουρι - Γκρέις",
+   "league": "Αγγλία - Isthmian League - Division One North",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
    "kickoff": "17:00",
-   "match": "Ελ Γκούνα - Γκαζ Ελ Μαχαλά",
-   "league": "Αίγυπτος - Premier League",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "match": "Νιού Μάρκετ Τάουν - Κέιμπριτζ Σίτι",
+   "league": "Αγγλία - Isthmian League - Division One North",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Ρέντμπριτζ - Μπακχέρστ Χιλ",
+   "league": "Αγγλία - Isthmian League - Division One North",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Λιτλχάμπτον Τάουν - Μάνεϊφιλντς",
+   "league": "Αγγλία - Isthmian League - Division One South Central",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Μπέντφοντ Σπορτς - Έγκχαμ Τάουν",
+   "league": "Αγγλία - Isthmian League - Division One South Central",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -439,9 +1501,41 @@
   },
   {
    "kickoff": "17:00",
+   "match": "Χέις & Γίντινγκ - Σούθολ",
+   "league": "Αγγλία - Isthmian League - Division One South Central",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Χέντον - Χάροου Μπόρο",
+   "league": "Αγγλία - Isthmian League - Division One South Central",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Άσκοτ Γιουνάιτεντ - Χάρτλεϊ Γουίντνεϊ",
+   "league": "Αγγλία - Isthmian League - Division One South Central",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Κινγκστόνιαν - Άσφορντ Τάουν",
+   "league": "Αγγλία - Isthmian League - Division One South Central",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
    "match": "Κρέι Γουόντερερς - Γουίτιλιφ",
    "league": "Αγγλία - Isthmian League - Premier Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -449,7 +1543,7 @@
    "kickoff": "17:00",
    "match": "Γουίνγκεϊτ - Σεντ Άλμπανς Σίτι",
    "league": "Αγγλία - Isthmian League - Premier Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -457,7 +1551,7 @@
    "kickoff": "17:00",
    "match": "Μπρέντγουντ Τάουν - Αβελέι",
    "league": "Αγγλία - Isthmian League - Premier Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -465,7 +1559,7 @@
    "kickoff": "17:00",
    "match": "Λέδερχεντ - Καρσάλτον Αθλέτικ",
    "league": "Αγγλία - Isthmian League - Premier Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -473,7 +1567,7 @@
    "kickoff": "17:00",
    "match": "Τσέσχαντ - Ένφιλντ Τάουν",
    "league": "Αγγλία - Isthmian League - Premier Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -481,7 +1575,7 @@
    "kickoff": "17:00",
    "match": "Ντάρτφορντ - Ντάλγουιτς Χάμλετ",
    "league": "Αγγλία - Isthmian League - Premier Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -489,7 +1583,7 @@
    "kickoff": "17:00",
    "match": "Λιουές - Γουέλινγκ Γιουνάιτεντ",
    "league": "Αγγλία - Isthmian League - Premier Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -497,7 +1591,7 @@
    "kickoff": "17:00",
    "match": "Ράμσγκεϊτ - Τσάταμ Τάουν",
    "league": "Αγγλία - Isthmian League - Premier Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -505,7 +1599,7 @@
    "kickoff": "17:00",
    "match": "Θρι Μπρίτζις - Μπέργκες Χιλ Τάουν",
    "league": "Αγγλία - Isthmian League - Premier Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -513,7 +1607,7 @@
    "kickoff": "17:00",
    "match": "Γουάιτχοκ - Ίστμπουρν Μπόρο",
    "league": "Αγγλία - Isthmian League - Premier Division",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -521,7 +1615,7 @@
    "kickoff": "17:00",
    "match": "Σπένιμουρ - Χέμπουρν",
    "league": "Αγγλία - National League North",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -529,15 +1623,15 @@
    "kickoff": "17:00",
    "match": "Όξφορντ Σίτι - Χέρεφορντ",
    "league": "Αγγλία - National League North",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
   },
   {
    "kickoff": "17:00",
    "match": "Τέλφορντ - Μάκλσφιλντ",
    "league": "Αγγλία - National League North",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -545,7 +1639,7 @@
    "kickoff": "17:00",
    "match": "Μέρτιρ Τάουν - Μπράκλι Τάουν",
    "league": "Αγγλία - National League North",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -553,7 +1647,7 @@
    "kickoff": "17:00",
    "match": "Σπάλντινγκ Γιουνάιτεντ - Χάρμπορο Τάουν",
    "league": "Αγγλία - National League North",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -561,7 +1655,7 @@
    "kickoff": "17:00",
    "match": "Μπέντφορντ - Κινγκς Λιν Τάουν",
    "league": "Αγγλία - National League North",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -569,7 +1663,7 @@
    "kickoff": "17:00",
    "match": "Σάουθπορτ - Τσέστερ",
    "league": "Αγγλία - National League North",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -577,15 +1671,15 @@
    "kickoff": "17:00",
    "match": "Χέντνεσφορντ Τάουν - Τσόρλι",
    "league": "Αγγλία - National League North",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1801
   },
   {
    "kickoff": "17:00",
    "match": "Σκάρμπορο - Γουόρκσοπ Τάουν",
    "league": "Αγγλία - National League North",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -593,7 +1687,7 @@
    "kickoff": "17:00",
    "match": "Μόρκαμ - Μαρίν",
    "league": "Αγγλία - National League North",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -601,7 +1695,7 @@
    "kickoff": "17:00",
    "match": "Μπάξτον - Ράντκλιφ",
    "league": "Αγγλία - National League North",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -609,7 +1703,7 @@
    "kickoff": "17:00",
    "match": "Μπρέιντρι - Φόλκεστοουν Ινβίκτα",
    "league": "Αγγλία - National League South",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -617,31 +1711,31 @@
    "kickoff": "17:00",
    "match": "Γουέστον Σούπερ Μάρε - Τρούρο Σίτι",
    "league": "Αγγλία - National League South",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1642
   },
   {
    "kickoff": "17:00",
    "match": "Χάμπτον & Ρίτσμοντ - Χέμελ Χέμπστεντ",
    "league": "Αγγλία - National League South",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1952
   },
   {
    "kickoff": "17:00",
    "match": "Ντάγκεναμ - Μέιντστοουν Γιουνάιτεντ",
    "league": "Αγγλία - National League South",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1759
   },
   {
    "kickoff": "17:00",
    "match": "Μέιντενχεντ Γιουνάιτεντ - Γουόλτον Χέρσχαμ",
    "league": "Αγγλία - National League South",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -649,7 +1743,7 @@
    "kickoff": "17:00",
    "match": "Μπιλερικέι - Τσέλμσφορντ Σίτι",
    "league": "Αγγλία - National League South",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -657,7 +1751,7 @@
    "kickoff": "17:00",
    "match": "Ντόβερ - Έμπσφλιτ",
    "league": "Αγγλία - National League South",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -665,7 +1759,7 @@
    "kickoff": "17:00",
    "match": "Χόρσαμ - Τόνμπριτζ Έιντζελς",
    "league": "Αγγλία - National League South",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -673,7 +1767,7 @@
    "kickoff": "17:00",
    "match": "Τότον - Φάρνμπορο",
    "league": "Αγγλία - National League South",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -681,7 +1775,7 @@
    "kickoff": "17:00",
    "match": "Τορκί - Σαλισμπέρι",
    "league": "Αγγλία - National League South",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -689,7 +1783,7 @@
    "kickoff": "17:00",
    "match": "Τσέσαμ - Σλαφ Τάουν",
    "league": "Αγγλία - National League South",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -697,7 +1791,7 @@
    "kickoff": "17:00",
    "match": "Φάρνχαμ - Ντόρκινγκ Γουόντερερς",
    "league": "Αγγλία - National League South",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -705,7 +1799,7 @@
    "kickoff": "17:00",
    "match": "Γουόρτσεστερ Σίτι - Χαλέσοβεν Τάουν",
    "league": "Αγγλία - Southern League - Premier Division Central",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -713,7 +1807,7 @@
    "kickoff": "17:00",
    "match": "Τσίτσεστερ Σίτι - Γκόσπορτ",
    "league": "Αγγλία - Southern League - Premier Division South",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -721,7 +1815,23 @@
    "kickoff": "17:00",
    "match": "Ούξμπριτζ - Τσέρτσι Τάουν",
    "league": "Αγγλία - Southern League - Premier Division South",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Γιαπέι - Ντόρμα Γιούνιτι",
+   "league": "Γκάνα - Division One",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Αλ Ιτιχάντ Μισουράτα - Αλ Αχλί Τρίπολη",
+   "league": "Λιβύη - Premier League",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -801,15 +1911,23 @@
    "kickoff": "17:30",
    "match": "Αλ Καριτιγιάθ - Αλ Μπίντα",
    "league": "Κατάρ - QSL Cup",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1935
   },
   {
    "kickoff": "17:30",
    "match": "Αλ Σαχανίγια - Αλ Μεσαϊμέερ",
    "league": "Κατάρ - QSL Cup",
-   "status": "missing_or_ambiguous_goal_ladder",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Νεκάξα - Ατλέτικο Μορέλια",
+   "league": "Διεθνή Συλλόγων - Φιλικά Συλλόγων",
+   "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
@@ -863,27 +1981,11 @@
   },
   {
    "kickoff": "20:00",
-   "match": "Mαρίτιμο - Μπράγκα",
-   "league": "Πορτογαλία - Primeira Liga",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "20:00",
-   "match": "Αλ Αχλί Κάιρο - Αλ Ιτιχάντ Αλεξάνδρεια",
-   "league": "Αίγυπτος - Premier League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "20:00",
    "match": "Ελ Κανάχ - Πετροτζέτ Σουέζ SC",
    "league": "Αίγυπτος - Premier League",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1377
   },
   {
    "kickoff": "20:30",
@@ -919,14 +2021,6 @@
   },
   {
    "kickoff": "20:45",
-   "match": "Ζιλ Βισέντε - Αρούκα",
-   "league": "Πορτογαλία - Primeira Liga",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "20:45",
    "match": "Μακάμπι Ασντόντ - Χάποελ Αζόρ",
    "league": "Ισραήλ - Liga Alef",
    "status": "no_1x2",
@@ -938,22 +2032,6 @@
    "match": "Μακάμπι Ασντόντ - Χάποελ Αζόρ",
    "league": "Ισραήλ - Liga Alef",
    "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "22:45",
-   "match": "Πόρτο - Νασιονάλ Μαδέιρα",
-   "league": "Πορτογαλία - Primeira Liga",
-   "status": "missing_or_ambiguous_goal_ladder",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "23:00",
-   "match": "Νεκάξα - Ατλέτικο Μορέλια",
-   "league": "Διεθνή Συλλόγων - Φιλικά Συλλόγων",
-   "status": "event_identity_mismatch",
    "line": null,
    "p_high": null
   }
