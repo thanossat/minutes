@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "time": "06:00",
   "scanned": 117,
-  "updated": "15:15"
+  "updated": "18:15"
  },
  "earlier": [],
  "config": {
@@ -3556,6 +3556,14 @@
    "p_high": null
   },
   {
+   "kickoff": "21:45",
+   "match": "Μπαλιμένα Γιουνάιτεντ - Μπανγκόρ",
+   "league": "Βόρεια Ιρλανδία - Premiership",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1874
+  },
+  {
    "kickoff": "18:30",
    "match": "AS Καμπερίν - Ντακάρ",
    "league": "Σενεγάλη - Ligue 2",
@@ -3602,14 +3610,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "21:45",
-   "match": "Μπαλιμένα Γιουνάιτεντ - Μπανγκόρ",
-   "league": "Βόρεια Ιρλανδία - Premiership",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1874
   },
   {
    "kickoff": "21:45",
