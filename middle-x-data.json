@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-30",
   "time": "06:00",
-  "scanned": 111,
-  "updated": null
+  "scanned": 113,
+  "updated": "15:15"
  },
  "earlier": [],
  "config": {
@@ -2160,6 +2160,102 @@
    "p_high": null
   },
   {
+   "kickoff": "17:45",
+   "match": "Αλ Τζαζίρα - Μπάνιγιας",
+   "league": "Ηνωμένα Αραβικά Εμιράτα - Pro League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1326
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Αλ Φαϊζάλι Αμμάν - Αλ Σαλτ",
+   "league": "Ιορδανία - Pro League",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1605
+  },
+  {
+   "kickoff": "18:00",
+   "match": "Γουάινταντ Τεμάρα - Ράζα ντε Καζαμπλάνκα",
+   "league": "Μαρόκο - Botola Pro",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1432
+  },
+  {
+   "kickoff": "19:45",
+   "match": "Χάποελ Χάιφα - Μακάμπι Νετάνια",
+   "league": "Ισραήλ - Ligat Ha'al",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.131
+  },
+  {
+   "kickoff": "20:00",
+   "match": "Τιχουάνα - Χουάρες",
+   "league": "Διεθνή Συλλόγων - Φιλικά Συλλόγων",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1906
+  },
+  {
+   "kickoff": "20:00",
+   "match": "WAC Καζαμπλάνκα - Φαρ Ραμπάτ",
+   "league": "Μαρόκο - Botola Pro",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1605
+  },
+  {
+   "kickoff": "20:00",
+   "match": "Φεϊρένσε - Τοντέλα",
+   "league": "Πορτογαλία - Liga 2",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1353
+  },
+  {
+   "kickoff": "20:30",
+   "match": "Μακάμπι Τελ Αβίβ - Χάποελ Μπέερ Σέβα",
+   "league": "Ισραήλ - Ligat Ha'al",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1679
+  },
+  {
+   "kickoff": "21:00",
+   "match": "Μπελουιζντάντ - CS Κονσταντίν",
+   "league": "Αλγερία - Ligue 1",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1366
+  },
+  {
+   "kickoff": "21:30",
+   "match": "Κόβεντρι Σίτι - Μπρέντφορντ",
+   "league": "Αγγλία - Premier League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1284
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Μπερκάν - FUS Ραμπάτ",
+   "league": "Μαρόκο - Botola Pro",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1413
+  },
+  {
+   "kickoff": "22:15",
+   "match": "Ίπσουιτς - Τσέλσι",
+   "league": "Αγγλία - Premier League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1203
+  },
+  {
    "kickoff": "15:30",
    "match": "Ρεάλ Τσερρετέζε - Μπελβεντέρε Κάλτσιο",
    "league": "Ιταλία - Εξελέντσα",
@@ -2187,9 +2283,9 @@
    "kickoff": "16:40",
    "match": "Αλ Ανταλάχ - Αλ Ζούλφι",
    "league": "Σαουδική Αραβία - First Division",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1952
   },
   {
    "kickoff": "17:00",
@@ -2216,12 +2312,12 @@
    "p_high": null
   },
   {
-   "kickoff": "17:45",
-   "match": "Αλ Τζαζίρα - Μπάνιγιας",
-   "league": "Ηνωμένα Αραβικά Εμιράτα - Pro League",
+   "kickoff": "18:00",
+   "match": "CD Cantoria - UD Σαν Πέδρο",
+   "league": "Ισπανία - Tercera Division RFEF",
    "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1326
+   "line": 4.5,
+   "p_high": 0.1559
   },
   {
    "kickoff": "18:00",
@@ -2233,11 +2329,11 @@
   },
   {
    "kickoff": "18:00",
-   "match": "Αλ Φαϊζάλι Αμμάν - Αλ Σαλτ",
-   "league": "Ιορδανία - Pro League",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1605
+   "match": "Γιουνίκ Γκλόμπαλ FC - Αρμντ Φόρσις",
+   "league": "Γκάμπια - GFF League Division Two",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
   },
   {
    "kickoff": "18:00",
@@ -2257,24 +2353,16 @@
   },
   {
    "kickoff": "18:00",
-   "match": "Γουάινταντ Τεμάρα - Ράζα ντε Καζαμπλάνκα",
-   "league": "Μαρόκο - Botola Pro",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1432
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Γιανγκ Άφρικανς - Αζάμ",
-   "league": "Τανζανία - Premier League",
+   "match": "USFAS Μπαμάκο (Γ) - Αμαζόνες (Γ)",
+   "league": "Μάλι - Ligue 1 (Γ)",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
   },
   {
-   "kickoff": "18:30",
-   "match": "Γιουνίκ Γκλόμπαλ FC - Αρμντ Φόρσις",
-   "league": "Γκάμπια - GFF League Division Two",
+   "kickoff": "18:00",
+   "match": "Γιανγκ Άφρικανς - Αζάμ",
+   "league": "Τανζανία - Premier League",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
@@ -2286,22 +2374,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "19:45",
-   "match": "Χάποελ Χάιφα - Μακάμπι Νετάνια",
-   "league": "Ισραήλ - Ligat Ha'al",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.131
-  },
-  {
-   "kickoff": "20:00",
-   "match": "Τιχουάνα - Χουάρες",
-   "league": "Διεθνή Συλλόγων - Φιλικά Συλλόγων",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1906
   },
   {
    "kickoff": "20:00",
@@ -2328,36 +2400,12 @@
    "p_high": null
   },
   {
-   "kickoff": "20:00",
-   "match": "WAC Καζαμπλάνκα - Φαρ Ραμπάτ",
-   "league": "Μαρόκο - Botola Pro",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1605
-  },
-  {
-   "kickoff": "20:00",
-   "match": "Φεϊρένσε - Τοντέλα",
-   "league": "Πορτογαλία - Liga 2",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1353
-  },
-  {
    "kickoff": "20:15",
    "match": "CSA - Αμέρικα Πρόπρια",
    "league": "Διεθνή Συλλόγων - Φιλικά Συλλόγων",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "20:30",
-   "match": "Μακάμπι Τελ Αβίβ - Χάποελ Μπέερ Σέβα",
-   "league": "Ισραήλ - Ligat Ha'al",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1679
   },
   {
    "kickoff": "21:00",
@@ -2369,17 +2417,9 @@
   },
   {
    "kickoff": "21:00",
-   "match": "Μπελουιζντάντ - CS Κονσταντίν",
-   "league": "Αλγερία - Ligue 1",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1366
-  },
-  {
-   "kickoff": "21:00",
    "match": "Αμέρικα Νατάλ - Σέρα Μπράνκα EC PB",
    "league": "Διεθνή Συλλόγων - Φιλικά Συλλόγων",
-   "status": "no_over_0_5",
+   "status": "no_1x2",
    "line": null,
    "p_high": null
   },
@@ -2390,14 +2430,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "21:30",
-   "match": "Κόβεντρι Σίτι - Μπρέντφορντ",
-   "league": "Αγγλία - Premier League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1284
   },
   {
    "kickoff": "21:45",
@@ -2425,27 +2457,11 @@
   },
   {
    "kickoff": "22:00",
-   "match": "Μπερκάν - FUS Ραμπάτ",
-   "league": "Μαρόκο - Botola Pro",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1413
-  },
-  {
-   "kickoff": "22:00",
    "match": "Ντανμπεχόλντεν - Μοντέγκο Μπέι",
    "league": "Τζαμάικα - Premier League",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "22:15",
-   "match": "Ίπσουιτς - Τσέλσι",
-   "league": "Αγγλία - Premier League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1203
   },
   {
    "kickoff": "23:30",
