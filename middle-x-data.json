@@ -2,8 +2,8 @@
  "meta": {
   "date": "2026-12-31",
   "time": "06:00",
-  "scanned": 54,
-  "updated": null
+  "scanned": 55,
+  "updated": "15:15"
  },
  "earlier": [],
  "config": {
@@ -576,22 +576,6 @@
    "p_high": null
   },
   {
-   "kickoff": "15:30",
-   "match": "Αλ Γκαράφ - Αλ Κάρμα",
-   "league": "Ιράκ - Stars League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "16:30",
-   "match": "Tζερούσαλεμ - Σίμσον Τελ Αβίβ",
-   "league": "Ισραήλ - Liga Alef",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
    "kickoff": "16:30",
    "match": "Άμανφορντ - Τρέφελιν",
    "league": "Ουαλία - Cymru Premier",
@@ -614,6 +598,38 @@
    "status": "p_high_too_high",
    "line": 4.5,
    "p_high": 0.189
+  },
+  {
+   "kickoff": "19:00",
+   "match": "Αλ Ιτιχάντ Τζέντα - Αλ Τααβούν",
+   "league": "Σαουδική Αραβία - Professional League",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1284
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Πόρτμορ Γιουνάιτεντ - Αρνέτ Γκάρντενς",
+   "league": "Τζαμάικα - Premier League",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1952
+  },
+  {
+   "kickoff": "15:30",
+   "match": "Αλ Γκαράφ - Αλ Κάρμα",
+   "league": "Ιράκ - Stars League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "16:30",
+   "match": "Tζερούσαλεμ - Σίμσον Τελ Αβίβ",
+   "league": "Ισραήλ - Liga Alef",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
   },
   {
    "kickoff": "17:00",
@@ -729,14 +745,6 @@
   },
   {
    "kickoff": "19:00",
-   "match": "ΜΣ Χάποελ Λοντ - Μακάμπι Άμισαβ",
-   "league": "Ισραήλ - Liga Bet",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "19:00",
    "match": "Νουακχότ Ακαντέμιε - Ντουάν Νουακσότ",
    "league": "Μαυριτανία - 1η Κατηγορία",
    "status": "no_over_0_5",
@@ -745,16 +753,24 @@
   },
   {
    "kickoff": "19:00",
-   "match": "Αλ Ιτιχάντ Τζέντα - Αλ Τααβούν",
-   "league": "Σαουδική Αραβία - Professional League",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1284
+   "match": "ΜΣ Χάποελ Λοντ - Μακάμπι Άμισαβ",
+   "league": "Ισραήλ - Liga Bet",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
   },
   {
    "kickoff": "19:15",
    "match": "Μλαντέγκε - Μασούτζα",
    "league": "Ζανζιβάρη - Mapinduzi Κύπελλο",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "20:15",
+   "match": "Μπεϊτάρ Κφαρ Σαμπά Σλόμι - Μπνέϊ Γιεχούντ",
+   "league": "Ισραήλ - Liga Bet",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
@@ -782,14 +798,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Πόρτμορ Γιουνάιτεντ - Αρνέτ Γκάρντενς",
-   "league": "Τζαμάικα - Premier League",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1952
   },
   {
    "kickoff": "22:00",
