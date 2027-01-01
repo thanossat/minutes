@@ -2,8 +2,8 @@
  "meta": {
   "date": "2027-01-01",
   "time": "06:00",
-  "scanned": 96,
-  "updated": null
+  "scanned": 97,
+  "updated": "15:15"
  },
  "earlier": [],
  "config": {
@@ -2279,38 +2279,6 @@
    "p_high": 0.1444
   },
   {
-   "kickoff": "15:30",
-   "match": "H&W Γουέλντερς - Γκλέναβον",
-   "league": "Βόρεια Ιρλανδία - Championship",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "15:30",
-   "match": "Γκαζ Αλ Σαμάλ - Ντιγιάλα",
-   "league": "Ιράκ - Stars League",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "16:30",
-   "match": "Νόβα Σταρ - Ντουμπάι Γιουνάιτεντ FC Β'",
-   "league": "Ηνωμένα Αραβικά Εμιράτα - Second Division",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "16:30",
-   "match": "AL Shaqab SC - Αλ Αράμπι Β'",
-   "league": "Κατάρ - Stars League 3",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
    "kickoff": "16:30",
    "match": "Φλιντ Τάουν - Γιάντουντνο",
    "league": "Ουαλία - Cymru Premier",
@@ -2341,22 +2309,6 @@
    "status": "p_high_too_high",
    "line": 6.5,
    "p_high": 0.1254
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Αλ Αχλί Κάιρο - Πετροτζέτ Σουέζ SC",
-   "league": "Αίγυπτος - Κύπελλο",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
-  },
-  {
-   "kickoff": "17:00",
-   "match": "Νιούινγκτον Yc - Άρμαγκ Σίτι",
-   "league": "Βόρεια Ιρλανδία - Championship",
-   "status": "no_over_0_5",
-   "line": null,
-   "p_high": null
   },
   {
    "kickoff": "17:00",
@@ -2471,9 +2423,89 @@
    "p_high": 0.1417
   },
   {
+   "kickoff": "18:00",
+   "match": "Αλ Καριτιγιάθ - Αλ Γουάμπ",
+   "league": "Κατάρ - Emir Cup",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1444
+  },
+  {
+   "kickoff": "19:15",
+   "match": "Κόλγουιν Μπέι - Καερναρφόν Τάουν",
+   "league": "Ουαλία - Cymru Premier",
+   "status": "p_high_too_high",
+   "line": 5.5,
+   "p_high": 0.1214
+  },
+  {
+   "kickoff": "22:00",
+   "match": "Λιντς - Έβερτον",
+   "league": "Αγγλία - Premier League",
+   "status": "p_high_too_high",
+   "line": 4.5,
+   "p_high": 0.1375
+  },
+  {
+   "kickoff": "15:30",
+   "match": "H&W Γουέλντερς - Γκλέναβον",
+   "league": "Βόρεια Ιρλανδία - Championship",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "15:30",
+   "match": "Γκαζ Αλ Σαμάλ - Ντιγιάλα",
+   "league": "Ιράκ - Stars League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "15:30",
+   "match": "Μόρπεθ Τάουν - Μπλιθ Σπάρτανς",
+   "league": "Αγγλία - Northern League - Division One East",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "16:30",
+   "match": "Νόβα Σταρ - Ντουμπάι Γιουνάιτεντ FC Β'",
+   "league": "Ηνωμένα Αραβικά Εμιράτα - Second Division",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "16:30",
+   "match": "AL Shaqab SC - Αλ Αράμπι Β'",
+   "league": "Κατάρ - Stars League 3",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Αλ Αχλί Κάιρο - Πετροτζέτ Σουέζ SC",
+   "league": "Αίγυπτος - Κύπελλο",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
    "kickoff": "17:00",
    "match": "Γέκα Σαμπ Σίτι - Άρμπα Μιντς Κένεμα",
    "league": "Αιθιοπία - Higher League",
+   "status": "no_over_0_5",
+   "line": null,
+   "p_high": null
+  },
+  {
+   "kickoff": "17:00",
+   "match": "Νιούινγκτον Yc - Άρμαγκ Σίτι",
+   "league": "Βόρεια Ιρλανδία - Championship",
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
@@ -2485,14 +2517,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "18:00",
-   "match": "Αλ Καριτιγιάθ - Αλ Γουάμπ",
-   "league": "Κατάρ - Emir Cup",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1444
   },
   {
    "kickoff": "18:00",
@@ -2511,14 +2535,6 @@
    "p_high": null
   },
   {
-   "kickoff": "19:15",
-   "match": "Κόλγουιν Μπέι - Καερναρφόν Τάουν",
-   "league": "Ουαλία - Cymru Premier",
-   "status": "p_high_too_high",
-   "line": 5.5,
-   "p_high": 0.1214
-  },
-  {
    "kickoff": "19:30",
    "match": "Νουακσότ Κινγκς - ASC Τεβράγκ Ζεΐν",
    "league": "Μαυριτανία - 1η Κατηγορία",
@@ -2533,14 +2549,6 @@
    "status": "no_over_0_5",
    "line": null,
    "p_high": null
-  },
-  {
-   "kickoff": "22:00",
-   "match": "Λιντς - Έβερτον",
-   "league": "Αγγλία - Premier League",
-   "status": "p_high_too_high",
-   "line": 4.5,
-   "p_high": 0.1375
   }
  ]
 }
